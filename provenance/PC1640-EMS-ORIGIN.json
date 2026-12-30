@@ -1,0 +1,34 @@
+{
+  "schema": "pc1640-ems-origin-v1",
+  "date": "2026-10-28",
+  "parent_base_commit": "d945d99",
+  "component": {
+    "url": "https://github.com/Palimbit/palimEMS",
+    "commit": "18f76e56ecfffc8a18055bf7d8e4b4d73e563f09",
+    "private": true,
+    "RTL_modified": false
+  },
+  "adapted_consumer_reference": {
+    "project": "pc1512-z8086-evaluation",
+    "files_sha256": {
+      "rtl/system/pc1512_cpu_bus48.sv": "bcd9480377ec590daa94858255ce51f5293167521a4a6ccfe63b4f264bd3bf9b",
+      "rtl/system/pc1512_dma_bus48.sv": "75c4e1ad0a3c1c8df8b0424acdd669e093bea7346465cbf3f605e4aa2e26d8b6",
+      "sim/ems_cpu_map_test.cpp": "bc348f6e7e1bea25dc8970b89cdb8b903642687667a63c44401bd3d831341361",
+      "sim/ems_dma_map_test.cpp": "d6c5798b624737f3b6d901da6b21368f1c6286a057436e23fd5fcc2f7147dbf7",
+      "tools/run_ems_dos.py": "dbbd641a789fc5237016686e8457a1ebeda822a98c31fee41684a3e282c6e374"
+    },
+    "scope": "EMS page latching in CPU/DMA adapters, MIT bus tests; no CPU RTL or PC1512 board/video imported"
+  },
+  "map": {
+    "guest_frame": "D0000-DFFFF",
+    "io": "260-263, 10-bit aliases",
+    "physical_bytes": "400000-5FFFFF",
+    "native_ram_bytes": 655360,
+    "parity": "native RAM only",
+    "VRAM_bytes": "200000-23FFFF",
+    "presentation_bytes": "800000-97FFFF"
+  },
+  "licenses": "EMS RTL and adapted bus tests MIT; original authors and upstream licenses retained in submodule",
+  "default": "Off, menu status bit15, change applied only during reset with bus and DMA idle",
+  "physical_tested": false
+}

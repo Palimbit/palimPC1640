@@ -1,0 +1,153 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-14",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "Drive sounds (palimDriveSound 888947e) on both boards, status bit 4; SiDi keeps two JTOPL shift registers in logic to free four M9K",
+ "manifest_sha256": "fc9b164b973e7f1550aeba6dbdc26a8adc18acea130649d35c74571c105e050a",
+ "components": {
+  "palim8086": "12d51ec54eaea92e6f3e2ef59ec570a2cb92bcc5",
+  "palimDriveSound": "888947e4c057fa859c5ac4d256bcee538cc9d34a",
+  "palimEMS": "dd698d738c250d0c34bc19b1df06c6d65654c2e4",
+  "palimPCPeripherals": "dd02e02b9a8c7b7a9a045eb6c16c598f6a00e223",
+  "palimPEGA1A": "4f45b66dd178f99cc365a1fdf1aca4226057402b",
+  "palimXT-HDC": "b45cbe3a6710f4a04e3dd8be2bdbede0c5cee9f0"
+ },
+ "baseline": "build-20261212.json (SiDi seed 1: 21,316 LE, 66 of 66 M9K; MiSTer seed 3: 23,613 ALM, 106 RAM blocks)",
+ "sidi": {
+  "device": "EP4CE22F17C8",
+  "seed_in_repository": 1,
+  "seeds": {
+   "1": {
+    "logic_elements": 21611,
+    "M9K": 65,
+    "timing_accepted": true,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.369,
+      "hold": 0.418
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -0.835,
+      "hold": 0.382
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.996,
+      "hold": 0.14
+     },
+     "worst_setup_other_than_SPI_DO_ns": 0.233
+    },
+    "rbf_sha256": "64b9cf9a6f1f28d40fd6b53cb7bba835b5b3ee02388e2dcf4a2db5f47bae2394"
+   },
+   "3": {
+    "logic_elements": 21620,
+    "M9K": 65,
+    "timing_accepted": false,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.381,
+      "hold": -0.162
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -0.845,
+      "hold": -0.276
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.99,
+      "hold": -0.284
+     },
+     "worst_setup_other_than_SPI_DO_ns": 0.233
+    },
+    "failing_path": "hold, source_initialized of the SDRAM stream bridge (PLL clock 0) to repeat_mode of the compact execution unit (cpu clock); also run_enable of the manager on the fast corner (-0.076). Placement dependent: the same sources pass on seeds 1 and 7."
+   },
+   "7": {
+    "logic_elements": 21586,
+    "M9K": 65,
+    "timing_accepted": true,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.366,
+      "hold": 0.405
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -0.833,
+      "hold": 0.383
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.997,
+      "hold": 0.137
+     },
+     "worst_setup_other_than_SPI_DO_ns": 0.233
+    },
+    "rbf_sha256": "4dbf57afa3a6557ebde78ff8ef4ecdf9f4268055aec403918aef24de26636881"
+   }
+  },
+  "areas_seed_1": {
+   "jtopl2": {
+    "logic_elements": 1553,
+    "M9K": 4,
+    "before": {
+     "logic_elements": 1333,
+     "M9K": 8
+    }
+   },
+   "palim_drive_sound_pcm": {
+    "logic_elements": 138,
+    "M9K": 3,
+    "memory_bits": 8448
+   },
+   "palim_fdc765_step_events": {
+    "logic_elements": 66
+   },
+   "pc1640_audio_mix": {
+    "logic_elements": 55,
+    "before": {
+     "logic_elements": 37
+    }
+   }
+  },
+  "jtopl_assignment": "AUTO_SHIFT_REGISTER_RECOGNITION OFF on jtopl_op:u_op (264-bit delay lines, 3 M9K) and jtopl_eg:u_eg|jtopl_sh_rst:u_egsh (130 bits, 1 M9K); jtopl_sh_rst:u_regch (928 bits, 2 M9K) stays in RAM",
+  "spi_miso_exception": "applied by the timing script (the negative setup above is SPI_DO)"
+ },
+ "mister": {
+  "device": "5CSEBA6U23I7",
+  "seed": 3,
+  "ALMs": 24191,
+  "registers": 25904,
+  "RAM_blocks": 109,
+  "block_memory_bits": 782691,
+  "timing_passed": true,
+  "worst_ns_by_corner": {
+   "7_slow_1100mv_100c": {
+    "setup": 0.648,
+    "hold": 0.163
+   },
+   "7_slow_1100mv_-40c": {
+    "setup": 0.533,
+    "hold": 0.131
+   },
+   "MIN_fast_1100mv_100c": {
+    "setup": 3.33,
+    "hold": 0.032
+   },
+   "MIN_fast_1100mv_-40c": {
+    "setup": 3.638,
+    "hold": 0.012
+   }
+  },
+  "areas_ALM": {
+   "palim_drive_sound_pcm": 57.1,
+   "palim_fdc765_step_events": 33.4,
+   "pc1640_audio_mix": 14.8,
+   "jtopl2": 529.3
+  },
+  "rbf_sha256": "021c79547e8327278c45b829f2bbf3b3e3f2e502d093e1d5368930da51196d55",
+  "note": "With the mixer saturating through two comparisons, Analysis and Synthesis stopped on an internal error (opt_arm_carry.cpp line 500, adder without fanout); the final mixer tests the three top bits of the sum and synthesizes."
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator 5.050 -Wall"
+ },
+ "physical_tested": false,
+ "publication_authorized": false
+}

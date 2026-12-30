@@ -1,0 +1,14 @@
+{
+  "schema": "pc1640-output-cdc-origin-v1",
+  "date": "2026-10-31",
+  "license": "MIT; existing PC1640 output source and per-file authorship retained",
+  "base_commit": "52086e72a6f1ed43096bce0a731b463de89e03fa",
+  "scope": "Qualify the held-payload crossings that failed SiDi static hold timing after the native T1 cache experiment. No historical CPU/IGA/memory-map changes.",
+  "authored_change": "Dedicated destination payload sample bank before the existing enabled consumers. Two toggle stages retained, with the sampled previous payload used at the subsequent destination edge. Frame22bits and line-job23bits use the same embedded pc1640_output_payload_rx helper.",
+  "sender_contract": "Payload/toggle launched together and held until returned acknowledgement. This remains the existing frame-publication and line-job protocol.",
+  "timing_contract": "Only actual first-stage asynchronous capture registers are excepted. Direct source-to-sample nets independently bounded to8ns and checked in each operating corner with report_net_delay. All later local-domain paths keep ordinary setup/hold/recovery/removal checks. No clock-domain group exclusion added; CPU, SDRAM and board IO budgets unchanged.",
+  "qualification": "Per-bit1..8ns flight delays and0.5ns toggle flight,30 phase/clock cases, async/sync reset, receiver stalls, returned ACK and a one-stage negative control. Simulation does not model analog metastability or establish physical-board qualification.",
+  "technical_reference": "Installed Intel Quartus Lite21.1.0 build842 official Tcl help for set_net_delay/report_net_delay and direct report experiments retained privately with the evidence; commands verified for this exact tool, not assumed from another FPGA vendor/version.",
+  "unchanged": ["8MHz CPU", "48MHz service", "96MHz SDRAM", "8284/8288", "4KiB cache/T1 algorithm", "PEGA1A", "Xebec", "EMS", "audio", "native video scheduling", "physical TV/VGA timing"],
+  "status": "See dated validation report for actual fit, timing, TOPBENCH and board status; no acceptance inferred from this origin record."
+}

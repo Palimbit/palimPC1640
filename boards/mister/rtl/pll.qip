@@ -1,0 +1,1 @@
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_mister_pll.sv

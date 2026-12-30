@@ -1,0 +1,66 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-19",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "MiSTer only: a change of Machine > 8087 (status bit 29) restarts the PC at once, as on the PC1512 and PC2086 cores (pc1640_ndp_option: one clock of restart per change, the socket takes the setting during that reset). The other board options still wait for the next reset. Socket wiring unchanged from build-20261219-mister-8087.json.",
+ "base_commit": "076f4b8",
+ "commit": "bf0b87c",
+ "manifest_sha256": "808b2dd90811a9720432ecba93a652769aac1046b4a2dea07307e061819afdce",
+ "physical_tested": false,
+ "status_bit": 29,
+ "builds": {
+  "mister": {
+   "device": "5CSEBA6U23I7",
+   "seed": 1,
+   "ALMs": 34744,
+   "registers": 34854,
+   "RAM_blocks": 115,
+   "DSP_blocks": 53,
+   "timing_passed": true,
+   "worst_ns_by_corner": {
+    "7_slow_1100mv_100c": {
+     "setup": 0.255,
+     "hold": 0.21
+    },
+    "7_slow_1100mv_-40c": {
+     "setup": 0.025,
+     "hold": 0.094
+    },
+    "MIN_fast_1100mv_100c": {
+     "setup": 3.213,
+     "hold": 0.133
+    },
+    "MIN_fast_1100mv_-40c": {
+     "setup": 3.723,
+     "hold": 0.097
+    }
+   },
+   "worst_setup_path": "pc1640_output_reader source_height -> req_width, video clock (0.025 ns, slow -40C)",
+   "build_date": "261219",
+   "rbf_sha256": "24f5094e4e9f4c2daaf41f90cfb475a4e9e861f4fa20ced92a46a8f0773a47e7",
+   "readme_sha256": "23985f933a0b30defa05a3ed1466b54d8f08926ddcd5fc850d397594ee66c1f9",
+   "notes": [
+    "Positive at every corner with the seed of the repository; no other seed tried."
+   ]
+  },
+  "sidi": {
+   "rebuilt": false,
+   "notes": [
+    "No SiDi input changed: prepare.py --verify-only sidi checks the same 119 files and hashes as build-20261219-mister-8087.json."
+   ]
+  }
+ },
+ "simulations": {
+  "test_menu_board": "passed, 47 checks (33 before): each change of the 8087 option gives one restart, a reset alone none, and the socket takes the setting only in reset",
+  "prepare_verify_only": "sidi (119 files) and mister (257 files) passed"
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator -Wall (tools/check_lint.py), no open inputs"
+ },
+ "open": [
+  "Not run on a board."
+ ],
+ "publication_authorized": false
+}

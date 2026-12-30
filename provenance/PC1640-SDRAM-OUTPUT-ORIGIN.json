@@ -1,0 +1,27 @@
+{
+  "scope": "Optional SiDi board presentation path, integrated behind OUTPUT_CONVERTER; simulation qualified separately from physical fit/timing and hardware",
+  "license": "MIT",
+  "references": [
+    {
+      "path": "vendor/pc1512-vdu/rtl/memory/pc1512_sdram_engine.sv",
+      "sha256": "5a3b27841c64920929e22d9eff1b82a1a6552da2390be800212cdc31b5785056"
+    },
+    {
+      "path": "vendor/pc1512-vdu/sim/sdram_command_model.sv",
+      "sha256": "5f7a11c186624d4119c7140dfa132b526c9137eac55356e47ff12799d8301dfe"
+    }
+  ],
+  "adaptation": "Own open-bank cache and BL2 streaming; retain original init/timing basis. Independent command checker supports queued BL2 reads with original timing rules retained. Not a new manufacturer analog model. No external CPU source used.",
+  "presentation": {
+    "authored_modules": "pc1640_output, output_capture, capture_blocks, output_reader, output_timing, output_line_ram, output_clock",
+    "osd": "Local MIT pc1512_mist_osd bitmap/protocol layout adapted into a separate dual-clock presentation overlay; original vendor copies unchanged",
+    "memory": "Three512KiB SDRAM presentation slots at byte8MiB; five M9K capture queues and three M9K scan lines. These allocations do not change guest-visible VRAM or motherboard memory.",
+    "native_iga": "Raster/status/IRQ/lightpen/register behavior and CPU/IGA clocks retained; only independent board presentation samples RGB/window and competes for SDRAM",
+    "timing_sources": [
+      "https://raw.githubusercontent.com/torvalds/linux/v6.12/drivers/gpu/drm/drm_edid.c (MIT header, DMT800x600 numeric timing only)",
+      "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1700-0-200502-I!!ZPF-E.zip (local-only standard reference; NTSC525/59.94 field structure)",
+      "Pinned local mist-devel/mist-firmware29495935cb91d61630844aa794d17d6a9caed159 user_io.h/c: UIO_BUT_SW0x01, CONF_SCANDOUBLER_DISABLE0x10"
+    ],
+    "limitations": "Active viewport capture only; no full analog overscan preservation or PAL625/50 profile claimed. Tested640/720-wide200/350-line modes; wider provisional IGA extensions remain unqualified. Interlace can flicker/comb. Hardware and exact installed ARM binary remain unverified."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "pc1640-menu-origin-v1",
+  "date": "2026-10-27",
+  "base_commit": "0620a03",
+  "source": "Original independent PC1640 FPGA project; no new peer RTL imported.",
+  "license": "Modified/authored project RTL and tests MIT; existing JTOPL/GPL and framework licenses retained.",
+  "primary_asset_ids": [
+    "pc1640-pc1640-tr-section1-html",
+    "pc1640-pc1640-tr-section2-html",
+    "pc1640-pc1640-service-manual-pdf"
+  ],
+  "claim_scope": "Documented LK1-3/IGA switches; observed native own-ROM guest reads and preservation. No new original ROS or physical execution.",
+  "brand_selector": "No documented PC1640 brand link established; CPC tables not applied.",
+  "owner_scope": "Initially SiDi/MiSTer; owner then deferred MiSTer and selected SiDi only.",
+  "shared_runtime_with_PC1512": false,
+  "firmware_modified": false,
+  "sidi_advanced_display_20261102": {
+    "owner_authorized": true,
+    "base_source_commit": "c837ec8f0a1e2807871e76a73c6f862b960938c1",
+    "physical_output": "firmware UIO_BUT_SW unchanged",
+    "advanced_page": [
+      "P1OAB",
+      "P1OCD"
+    ],
+    "saved_bits_values_file_positions_preserved": true,
+    "menu_bytes": 511,
+    "RBF_SHA256": "29a9890c39e1a834584fab622ff11cfd9e87b4efaad98f71cd49699ceafd3d39",
+    "derivation": "Qualified21bb6633, Quartus memory-content-only update; STA+assembly rerun, no resynthesis/refit",
+    "report": "docs/2026-11-02-sidi-menu-monitor.md",
+    "physical_hardware_tested": false
+  }
+}

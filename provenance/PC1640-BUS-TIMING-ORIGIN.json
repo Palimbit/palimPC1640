@@ -1,0 +1,38 @@
+{
+  "schema": "pc1640-bus-timing-origin-v1",
+  "date": "2026-10-31",
+  "source_revision": "243bd0595fef8059de13aa4de94993300702a27d",
+  "source_profile": "build/floppy-formats-20261030/profile/pc1512_cpu_bus48.sv",
+  "source_sha256": {
+    "rtl/system/pc1640_cpu_bus48.sv": "17e01f012bd9458547804901342dc06324f7ea89cc744352774a6ce6aaa65582",
+    "sim/pc1640_native_word_test.cpp": "d4843c40d94b61bbf20ee0ade849a4bed2241a9ec256a9b9fbfabb3fa3b5fba8",
+    "sim/pc1640_early_read_test.cpp": "bc7685216ecda02ffab9f910ef1233a45e1a785e445c69d23a030582466c3f59",
+    "tools/build_pc1640_sidi.py": "ba7ad00d6a3503ffdd5425d20f30f5afbe2ba8640426dfb3a292f001219be4f5",
+    "tools/check_pc1640_native_word.py": "d5d8244c5cdf416cd71eee1ee854e15ed9c5ea21b9761b222d6b08c3709cb299",
+    "tools/check_pc1640_early_read.py": "66cc90a5bed0b3214835df422357086a697193d3230bbb0874681f7f8692cc94",
+    "tools/pc1640_bus_timing_variant.py": "790c3bb25dc4594e8f479f5215acb078ffa3c771192f98547171325197575d1a",
+    "tools/analyze_pc1640_bus_timing.py": "b2e6d221f9cd043f83df97ae07e107fc887e4d24513c98d75fde91ecb6260c28",
+    "tools/compare_pc1640_topbench.py": "2f093bd927daee5a0e1d6cfba6bdeb7ed69636b9c5c2c14e3c02a58bf388ee1a",
+    "tools/run_pc1640_topbench.py": "bf580391814e62419e24debf178685150c91bc279ec62e3faa32cf5003fb8b65",
+    "tools/run_pc1640_platform.py": "51154b7fb3c6db7150f0cf736e96a9154c838b805ea4db1cc60f9564f4b93fa0"
+  },
+  "source_license": "MIT",
+  "source_copyright": "Copyright (c) 2026 PC1512 FPGA contributors",
+  "derived_files": [
+    "rtl/system/pc1640_cpu_bus48.sv"
+  ],
+  "adaptation": [
+    "VRAM counter from CPU physical ALE gates READY only; all memory replies drain normally.",
+    "PC1640 coverage A0000-BFFFF rather than PC1512 B8000-BBFFF.",
+    "No copying of PC1512 294-service-clocks calibration; 144 is an explicit empirical initial trial.",
+    "Early actual native RAM demand before MRDC is inspired by PC1512; implemented within the existing PC1640 T1 cache-probe state machine, restricted below A0000."
+  ],
+  "fidelity_limits": [
+    "Real PC1640 requires RAM parity; disabled here by explicit owner exception.",
+    "VRAM minimum is a calibration hypothesis, not a documented PEGA1A count.",
+    "This work changes no CPU clocks or SDRAM/video arbitration and does not redistribute CPU time between independent TOPBENCH suites."
+  ],
+  "unchanged_IP_pins": true,
+  "physical_tested": false,
+  "qualification_state_at_source_freeze": "Units, mutation tests, integrated CPU/DMA/peripherals and SiDi fit passed; full TOPBENCH matrix still in progress. Final measurements will have a separate results receipt."
+}

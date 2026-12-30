@@ -1,0 +1,39 @@
+{
+  "scope": "Native SiDi measurement harness and snapshot-only native-word experiment; no benchmark or firmware bytes distributed",
+  "physical_reference": {
+    "page": "https://www.dosdays.co.uk/topics/amstrad_pc1640_pt2.php",
+    "table": "https://www.dosdays.co.uk/topics/amstrad_pc1640_pt3.php",
+    "capture": "https://www.dosdays.co.uk/media/amstrad/pc1512_1640/topbench.png",
+    "selection": "Upper current-system results; lower PC-20 database match is not the measured machine identity",
+    "timings_us": {"MemTest": 2015, "MemEA": 1024, "Opcodes": 788, "VidMem": 1930, "3DGames": 879},
+    "score": 7,
+    "limits": "One third-party observation. Caption says 0.38; executable hash/suffix and exact OS are undisclosed. Capture precedes the later motherboard replacement in the narrative."
+  },
+  "author_development_reference": {
+    "repository": "https://github.com/MobyGamer/TOPBENCH",
+    "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+    "license": "MIT; retained with the local source intake",
+    "limits": "Current author source explains the metric families; not asserted identical to the undisclosed binary used in the physical capture"
+  },
+  "private_measurement_input": {
+    "version": "TOPBENCH 0.38a, owner input",
+    "sha256": "4428fc27d5c2987e5bd177540843190ebb33f31ca6ddacc6e9f8fb994076e63d",
+    "bytes": 86248,
+    "distribution": "local-only",
+    "execution": "Only inside the scanned hash-bound disposable DOS derivative"
+  },
+  "native_word_adaptation": {
+    "reference": "PC1512 rtl/system/pc1512_cpu_bus48.sv working tree, MIT",
+    "working_reference_sha256": "369b077b69143948d20b374a792267a233f948f3a9368e541f052d01d8e76ed8",
+    "HEAD_context_not_reference_commit": "243bd0595fef8059de13aa4de94993300702a27d",
+    "used": "Aligned native RAM/ROS packed word request and response idea only; exact reference retained privately",
+    "limits": "Experiment changes a snapshot only. No production CPU, clocks, parity, VRAM, EMS or peripheral-byte path changed."
+  },
+  "private_media_recipe": {
+    "reference": "PC1512 tools/run_ems_dos.py working tree",
+    "reference_sha256": "dbbd641a789fc5237016686e8457a1ebeda822a98c31fee41684a3e282c6e374",
+    "adapted_file": "tools/pc1640_topbench_media.py",
+    "license": "GPL-3.0-or-later",
+    "recipe": "Preserve original DOS boot sector and system-file chains; add unchanged supplied benchmark and authored completion COM to a new disposable FAT12 derivative. Never alter an original."
+  }
+}

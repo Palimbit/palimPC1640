@@ -1,0 +1,19 @@
+{
+  "schema": "pc1640-t1-cache-origin-v1",
+  "date": "2026-10-31",
+  "license": "MIT; existing per-file authorship and origin receipts retained",
+  "base_commit": "8ddf569e1e08024aec6a59eef5520bda02fa1387",
+  "owner_scope": "Keep 4 KiB/96 MHz and optimize actual cache/bus/READY latency after the 8 KiB capacity-only trial showed no overall gain.",
+  "implementation": "PC1640-specific cache-only probe of native RAM/ROS during ALE/T1 using existing maximum-mode S2:S0. READY requires actual cached data. Misses have no backing access, allocation or parity fault; normal MRDC executes the real read. Writes and DMA/loader invalidation remain serialized.",
+  "native_word_path": "Previously qualified PC1512-derived MIT snapshot recipe promoted to a NATIVE_WORDS parameter, disabled by default; origin retained in existing receipts and Git history.",
+  "reviewed_reference": {
+    "file": "pc1512_read_reservation.sv",
+    "sha256": "5e505e8bab357eaccfbbe99248b484b67760194964f8b5e69ae77486c6816ac5",
+    "custody": "Previously retained reviewed-pc1512 qualified source; PC1640-MEMORY96-ORIGIN.json records context and all hashes",
+    "use": "Read-only review of the bounded-backend credit pattern. That promise is not used here: PC1640 has independent video contention. New early READY is gated by actual coherent cache-hit data. No edits or compilation of PC1512."
+  },
+  "unchanged": ["palim8086 pinned revision and physical-pin interface", "8284 two-stage READY qualification", "8288", "8 MHz CPU", "48 MHz service", "96 MHz SDRAM", "4 KiB cache organization", "640 KiB native RAM with parity", "PEGA1A and video scheduling", "all optional peripherals"],
+  "default_parameters": {"NATIVE_WORDS": 0, "EARLY_NATIVE_PROBE": 0, "FAST_HIT_REPLY": 0},
+  "selection": "Explicit frozen build/simulation flags only; no board or SD programmed",
+  "claims": "Simulation and FPGA implementation evidence must be distinguished from historical hardware and physical board qualification. See dated result report."
+}

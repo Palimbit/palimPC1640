@@ -1,0 +1,12 @@
+{
+  "license": "MIT",
+  "authorship": "PC1640 project, 2026-11-01",
+  "base_commit": "80fafeb076702f446be0d30134e3e4df4cda8d6b",
+  "external_code_introduced": false,
+  "scope": "Optional bijective physical page layout at existing shared memory-owner boundary. Native CPU/DMA/loader/cache/EMS/IGA/HD maps, clocks, CAS/refresh/timings/priority unchanged. Passive model peeks and original BDA fixture follow same mapping; no new fixture state.",
+  "qualification": "Directed 16-address/all-bank/old-bank-bit write/read test, five-owner 1200/200/200 stream regression and wrong-map mutant passed; full platform, TOPBENCH and SiDi fit pending.",
+  "source_sha256": {
+    "rtl/system/pc1640_sdram_output_bus.sv": "4132f51ba1cce83fe4db7414d06eb0d2b91a67f1c21d6ce0fb512db01d9cf38f",
+    "tools/pc1640_bank_pages_variant.py": "9fc25a13619c13bdeb044fedc7bd17cc2672ca3c2b765ae1b462a08c4b470c8f"
+  }
+}

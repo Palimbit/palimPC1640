@@ -1,0 +1,20 @@
+{
+  "schema": "pc1640-floppy160-origin-v1",
+  "date": "2026-11-02",
+  "owner_request": "Incorporate single-sided floppy support and consult PC1512 on cells; then pause for today",
+  "base_commit": "5cd2ca41dc5cc24ace3e85ddc35c67f7cf5d126b",
+  "source_reference": {
+    "MIT_reference": "pc1512-z8086-evaluation\\tools\\floppy_single_sided_variant.py",
+    "reference_sha256": "bc4182123e45e08fa7a6661fb60dc3948314332c7bbbdcbfa5299433d8f4787c",
+    "manager_reference": "pc1512-z8086-evaluation\\rtl\\system\\pc1512_sidi_manager.sv",
+    "manager_reference_sha256": "0038ca8b1bfa6e519c8f69b178abff6df040c7ea4e8c6bfe9d71dc553acb1b1e",
+    "note": "Independent copy; PC1512 not modified. Single-sided FDC replacements preserved, interface wiring adapted; 25-bit size guard from existing PC1512 manager."
+  },
+  "license": "MIT notices retained; existing combined GPL expansion licensing unchanged",
+  "adaptation": "Single-sided FDC replacements copied independently, wiring adapted toPC1640;25bit host-size guard strengthened to preserve invalid geometry outputs. NoPC1512edits.",
+  "RTC_reference_sha256": "b571439b257c87578adf90b27b0081e6ee339323e975f276aa96e4d182d474ad",
+  "state": "paused-functional-tests-pass-fit-failed-no-RBF",
+  "report": "docs/2026-11-02-sidi-floppy160-pause.md",
+  "MiSTer": "Transport unchanged,constantinputforAPIcompatibilityonly;notvalidated",
+  "physical_tested": false
+}

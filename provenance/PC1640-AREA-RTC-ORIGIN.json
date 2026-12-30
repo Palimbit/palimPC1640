@@ -1,0 +1,39 @@
+{
+  "schema": "pc1640-area-rtc-origin-v1",
+  "date": "2026-10-26",
+  "base_commit": "32491046f4bd4a3acea185ff6781f4c3cc62bd81",
+  "peer_base_commit": "243bd0595fef8059de13aa4de94993300702a27d",
+  "peer_uncommitted_snapshot": true,
+  "license": "MIT for RTC and tests",
+  "shared_runtime_dependency": false,
+  "source_sha256": {
+    "rtl/system/pc1512_rtc146818.sv": "bd43b8e44546ee34b7b001c69fb08239ff5c0d9c8a658a193a90d2728a859601",
+    "sim/rtc_equivalence_lab.sv": "9090807e706d03f32f549bf2a1f886d3e745e0274b2e9ab8b5e57ec8fbf27c51",
+    "sim/rtc_equivalence_test.cpp": "0ab0d43eb24d5dc713d2ae52f4806510fe8c512e3a9822071ed3e32ce71fe59b",
+    "sim/rtc_conversion_lab.sv": "65a23816f2f843c37f3427d44128561992a99249e793f6518e65901d602e010c",
+    "sim/rtc_conversion_test.cpp": "198b9f5f0e3360c23595c455253988500ab89348fb66400b39f492634f799efb",
+    "tools/check_rtc_equivalence.py": "cdb95bc3c8412471105517957759b009ee03a53964019bf59126ea4a130e035e",
+    "tools/check_rtc_conversions.py": "8196500ef7a8d33d06b7f0b9f7af76716d509af85e9d8ec4acecb0c6fbae17eb",
+    "verification/8086/rtc-calendar.json": "982ee89fb186232dee5da2af8a7513b099577b73c6639c63834bf44e6d6c4a68",
+    "evidence/rtc-calendar-20261026/summary.json": "b88833875ca474d9070067c0e4e9aad334fa65015e4dcc1c9d666c10559b56fd",
+    "docs/sidi-expansion-plan.md": "8c44d1745a596b8597f1a4212af09c4ddeb54777f50d5c24fc986f6c5713be2b",
+    "sim/cpu_rtc_test.cpp": "a843b4cf25bcfcbb3090441d8e2c6d2f055c59d505f49bb457c9d2d1559dcc59",
+    "tools/run_cpu_rtc.py": "903b726fa75a979edcf67409ccaa0b4008d359dc74473473eea4b5cd166fa849"
+  },
+  "reference_sha256": "129310f881314e6d0bdd9f0b4b9313166988af97441023f8b7572b9f4245cb2c",
+  "owner_authorization": "Independently reuse smaller PC1512 modules to make expansion room, preserving PC1640 fidelity.",
+  "additional_reviewed_files": {
+    "tools/build_sidi_pc.py": "6be5edfeba4f712d044a0b16261652a1cfb664ec36686efabe6dce9dbb855815",
+    "tools/sidi-pc-timing.tcl": "54097de96156767ef4c7a6dedf7616b0953d26d61900baff379f648ad6836e93",
+    "rtl/experimental/pc1512_xebec.sv": "e78ec1b8851cecc604934b5e7901f603b7d522450791733dd71499d324b35eef",
+    "rtl/experimental/pc1512_audio_budget_probe.sv": "6864bf173eddf607fe12964b8b4c6dbf12fb2c47c11e299d60098021d87276ab"
+  },
+  "additional_adaptation": "Independent builder Area settings and trial classification, MIT. Unchanged external SDC; only setup tx_bit-to-SPI_DO can qualify as experimental.",
+  "own_font_cache_optimization": {
+    "base_commit": "32491046f4bd4a3acea185ff6781f4c3cc62bd81",
+    "reference_sha256": "9275f6c633a8886195373c85d2e177a3a7bbda46fe08843d59396d711f4a5730",
+    "candidate_sha256": "ee97c3c2c623971b6070bff4bf5b0d28451feab95f16c5d5bf892718df0c5a0a",
+    "license": "MIT",
+    "recipe": "Store per-glyph valid flags in spare metadata RAM bits; sweep both256-entry metadata banks after reset; queue renderer pulses and gate CPU writes until done. Backing VRAM/data rows retained."
+  }
+}

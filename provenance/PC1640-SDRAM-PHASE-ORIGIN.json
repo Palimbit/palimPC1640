@@ -1,0 +1,17 @@
+{
+  "schema": "pc1640-sdram-phase-origin-v1",
+  "native_clock_change": false,
+  "service_MHz": 48,
+  "forwarded_ps": 9259,
+  "forwarded_degrees": 160,
+  "source": "Independent parameterized MIT copy of immutable vendor/pc1512-board/pc1512_sidi_pll.sv; original SHA19403b71bfe0d46d88c53aaf2dd7038c22cc6f69ed4a1f1b7837239f136c660f preserved",
+  "command_change": "Register remaining read-CAS count, preserving BL2 command/data cycle sequence; removes variable subtract from command/address pin path",
+  "pin_checker_source": "vendor/pc1512-board/sdram_pin_model.sv SHA62c628bbc1fa8971e2ecae63ca6dff4627e503d2d41ce9cfb0e8145f387fcf92; queued extension recipe tools/derive_pc1640_sdram_pins.py",
+  "prior185deg_window_85C_ns": {
+    "input_setup": -0.87,
+    "output_setup": 1.019,
+    "input_hold": 15.915,
+    "output_hold": 10.633
+  },
+  "qualification": "1152 stream cases and registered-PHY delayed CL2 pin checker pass; all SDRAM timing passes routed original constraints. Not a manufacturer analog model or physical board test."
+}

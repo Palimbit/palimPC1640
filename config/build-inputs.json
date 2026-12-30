@@ -1,0 +1,2740 @@
+{
+ "schema": "palimPC1640-portable-compiler-inputs-v3",
+ "components": {
+  "palim8086": {
+   "path": "vendor/palim8086"
+  },
+  "palimPCPeripherals": {
+   "path": "vendor/palimPCPeripherals"
+  },
+  "palimEMS": {
+   "path": "vendor/palimEMS"
+  },
+  "palimXT-HDC": {
+   "path": "vendor/palimXT-HDC"
+  },
+  "palimPEGA1A": {
+   "path": "vendor/palimPEGA1A"
+  },
+  "palimDriveSound": {
+   "path": "vendor/palimDriveSound"
+  },
+  "palimSoundBlaster": {
+   "path": "vendor/palimSoundBlaster"
+  },
+  "palim8087": {
+   "path": "vendor/palim8087"
+  }
+ },
+ "boards": {
+  "sidi": {
+   "profile": {
+    "CPU_MHz": 8,
+    "cache_KiB": 4,
+    "SDRAM_MHz": 96,
+    "AdLib": "original JTOPL",
+    "seed": 2
+   },
+   "inputs": [
+    {
+     "destination": "pc1640.qpf",
+     "kind": "source",
+     "source": "boards/sidi/pc1640.qpf",
+     "source_sha256": "b420b6283f17f0237fefac57fcf24ef5ecb89bce9068dab02a12cdf39b346750",
+     "compiled_sha256": "b420b6283f17f0237fefac57fcf24ef5ecb89bce9068dab02a12cdf39b346750"
+    },
+    {
+     "destination": "pc1640.qsf",
+     "kind": "source",
+     "source": "boards/sidi/pc1640.qsf",
+     "source_sha256": "ea981906b0aa58e2f7cb7fca1281962baa4176e3d2d2c61ce0d2e12dca65e00d",
+     "compiled_sha256": "ea981906b0aa58e2f7cb7fca1281962baa4176e3d2d2c61ce0d2e12dca65e00d"
+    },
+    {
+     "destination": "source/jtopl.v",
+     "kind": "source",
+     "source": "rtl/jtopl.v",
+     "source_sha256": "c3242da910b22f80faf2d94a6eed28c940ecad6223b207dcaafe135fb5f58aa6",
+     "compiled_sha256": "c3242da910b22f80faf2d94a6eed28c940ecad6223b207dcaafe135fb5f58aa6"
+    },
+    {
+     "destination": "source/jtopl2.v",
+     "kind": "source",
+     "source": "rtl/jtopl2.v",
+     "source_sha256": "46150f3c01593222ed11bf9d454b7fd10a7543c4566a98ae142d26f892ceb348",
+     "compiled_sha256": "46150f3c01593222ed11bf9d454b7fd10a7543c4566a98ae142d26f892ceb348"
+    },
+    {
+     "destination": "source/jtopl_acc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_acc.v",
+     "source_sha256": "139c45329a0b05fa24dbc191d353e040f984a52ea6f92bf4d04aee564f83345a",
+     "compiled_sha256": "139c45329a0b05fa24dbc191d353e040f984a52ea6f92bf4d04aee564f83345a"
+    },
+    {
+     "destination": "source/jtopl_csr.v",
+     "kind": "source",
+     "source": "rtl/jtopl_csr.v",
+     "source_sha256": "4ed86ec02e18a08a092c825e499baa35166ea8e294dd24261db5a881d8d0eead",
+     "compiled_sha256": "4ed86ec02e18a08a092c825e499baa35166ea8e294dd24261db5a881d8d0eead"
+    },
+    {
+     "destination": "source/jtopl_div.v",
+     "kind": "source",
+     "source": "rtl/jtopl_div.v",
+     "source_sha256": "0cc7f619e05e52da73dc581add4ab59e898a13b81ecb781427aba41d472bb6cb",
+     "compiled_sha256": "0cc7f619e05e52da73dc581add4ab59e898a13b81ecb781427aba41d472bb6cb"
+    },
+    {
+     "destination": "source/jtopl_eg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg.v",
+     "source_sha256": "2da44aa5d490ac53fcd8d9195d6042744af7e88a4b74e5e2e2047ed68a23b9cb",
+     "compiled_sha256": "2da44aa5d490ac53fcd8d9195d6042744af7e88a4b74e5e2e2047ed68a23b9cb"
+    },
+    {
+     "destination": "source/jtopl_eg_cnt.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_cnt.v",
+     "source_sha256": "18472f8675af76101f870cdb37fbcf8d6c385369f2b889484c2289aa1e764ec2",
+     "compiled_sha256": "18472f8675af76101f870cdb37fbcf8d6c385369f2b889484c2289aa1e764ec2"
+    },
+    {
+     "destination": "source/jtopl_eg_comb.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_comb.v",
+     "source_sha256": "9f0b0fa20eb8f8e5e90d1513276ec592a1c953a1483b4de0cddc5a9dd50c035f",
+     "compiled_sha256": "9f0b0fa20eb8f8e5e90d1513276ec592a1c953a1483b4de0cddc5a9dd50c035f"
+    },
+    {
+     "destination": "source/jtopl_eg_ctrl.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_ctrl.v",
+     "source_sha256": "412847e399a65aa2953b8e367e5e87d7c87a69ac35a931a61d5ffb1fc650d4c1",
+     "compiled_sha256": "412847e399a65aa2953b8e367e5e87d7c87a69ac35a931a61d5ffb1fc650d4c1"
+    },
+    {
+     "destination": "source/jtopl_eg_final.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_final.v",
+     "source_sha256": "0985340d8ebac8d6bbb6b0927506307e9d012a09cc9df57b092d1b179c8ced25",
+     "compiled_sha256": "0985340d8ebac8d6bbb6b0927506307e9d012a09cc9df57b092d1b179c8ced25"
+    },
+    {
+     "destination": "source/jtopl_eg_pure.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_pure.v",
+     "source_sha256": "d34d2055ca75981498bb663b301fce2c423c2b728c7e97877a3f920d48b17f1c",
+     "compiled_sha256": "d34d2055ca75981498bb663b301fce2c423c2b728c7e97877a3f920d48b17f1c"
+    },
+    {
+     "destination": "source/jtopl_eg_step.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_step.v",
+     "source_sha256": "59f50de326ac1932ae32bc954a98cad05bdc3bdd26c38289d9e27a2d5bee84d5",
+     "compiled_sha256": "59f50de326ac1932ae32bc954a98cad05bdc3bdd26c38289d9e27a2d5bee84d5"
+    },
+    {
+     "destination": "source/jtopl_exprom.v",
+     "kind": "source",
+     "source": "rtl/jtopl_exprom.v",
+     "source_sha256": "bf4a7bee0d3757a7ed79c807aa0f195b9ac184aa21d5d973fceb5745b15212f6",
+     "compiled_sha256": "bf4a7bee0d3757a7ed79c807aa0f195b9ac184aa21d5d973fceb5745b15212f6"
+    },
+    {
+     "destination": "source/jtopl_lfo.v",
+     "kind": "source",
+     "source": "rtl/jtopl_lfo.v",
+     "source_sha256": "c7b6b3994902c01fe3597f77f0679522e7be4f67e8078c944f345c91f603a0fb",
+     "compiled_sha256": "c7b6b3994902c01fe3597f77f0679522e7be4f67e8078c944f345c91f603a0fb"
+    },
+    {
+     "destination": "source/jtopl_logsin.v",
+     "kind": "source",
+     "source": "rtl/jtopl_logsin.v",
+     "source_sha256": "05bae110e49a71054de737dcc0e695a9bff1c3111b9a5d796297937a9df7e88e",
+     "compiled_sha256": "05bae110e49a71054de737dcc0e695a9bff1c3111b9a5d796297937a9df7e88e"
+    },
+    {
+     "destination": "source/jtopl_mmr.v",
+     "kind": "source",
+     "source": "rtl/jtopl_mmr.v",
+     "source_sha256": "fafbf45c16f85d50f3d29f116be44e3c92ae6673a20f3aab562c21360d9b6570",
+     "compiled_sha256": "fafbf45c16f85d50f3d29f116be44e3c92ae6673a20f3aab562c21360d9b6570"
+    },
+    {
+     "destination": "source/jtopl_noise.v",
+     "kind": "source",
+     "source": "rtl/jtopl_noise.v",
+     "source_sha256": "6c33914185bc267cb4366595d6084b61dae548c956e97305a4b73175a888afc3",
+     "compiled_sha256": "6c33914185bc267cb4366595d6084b61dae548c956e97305a4b73175a888afc3"
+    },
+    {
+     "destination": "source/jtopl_op.v",
+     "kind": "source",
+     "source": "rtl/jtopl_op.v",
+     "source_sha256": "727eadd90d57d4f57ad3e064857869e83f0e64620c10324b907fad72dbca182f",
+     "compiled_sha256": "727eadd90d57d4f57ad3e064857869e83f0e64620c10324b907fad72dbca182f"
+    },
+    {
+     "destination": "source/jtopl_pg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg.v",
+     "source_sha256": "0ee7a3ca877b77645a0188e3f532ee2f1fcc6410fe455da3859a24bf245f7aac",
+     "compiled_sha256": "0ee7a3ca877b77645a0188e3f532ee2f1fcc6410fe455da3859a24bf245f7aac"
+    },
+    {
+     "destination": "source/jtopl_pg_comb.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_comb.v",
+     "source_sha256": "167df427b0ba3df89e198dfda6af05c1e03142e43a535657fe75b8c7164ffcbd",
+     "compiled_sha256": "167df427b0ba3df89e198dfda6af05c1e03142e43a535657fe75b8c7164ffcbd"
+    },
+    {
+     "destination": "source/jtopl_pg_inc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_inc.v",
+     "source_sha256": "7a192c134c95b33845ce188d9f938e2d71757f1c51d8f3b42b816b41472b4d4f",
+     "compiled_sha256": "7a192c134c95b33845ce188d9f938e2d71757f1c51d8f3b42b816b41472b4d4f"
+    },
+    {
+     "destination": "source/jtopl_pg_rhy.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_rhy.v",
+     "source_sha256": "9b5be651c5e7522996a7f47c452f43b008982cbc852fb3248c5a9dd045d5b6bd",
+     "compiled_sha256": "9b5be651c5e7522996a7f47c452f43b008982cbc852fb3248c5a9dd045d5b6bd"
+    },
+    {
+     "destination": "source/jtopl_pg_sum.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_sum.v",
+     "source_sha256": "e7e4593590ca8ed672af4992506b90cf52c60e517ebf31b34ba4123cb7067084",
+     "compiled_sha256": "e7e4593590ca8ed672af4992506b90cf52c60e517ebf31b34ba4123cb7067084"
+    },
+    {
+     "destination": "source/jtopl_pm.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pm.v",
+     "source_sha256": "c80eceeefbe1a51eaa53ad73e45b3716bdf40ab00bfbc2a531aed8887d8229e0",
+     "compiled_sha256": "c80eceeefbe1a51eaa53ad73e45b3716bdf40ab00bfbc2a531aed8887d8229e0"
+    },
+    {
+     "destination": "source/jtopl_reg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_reg.v",
+     "source_sha256": "b11f99dfece18805a8bf9d8b6ae22c1566b0771dde207745006e09a7d42b1fc9",
+     "compiled_sha256": "b11f99dfece18805a8bf9d8b6ae22c1566b0771dde207745006e09a7d42b1fc9"
+    },
+    {
+     "destination": "source/jtopl_reg_ch.v",
+     "kind": "source",
+     "source": "rtl/jtopl_reg_ch.v",
+     "source_sha256": "376a6a51ac4175e4235ad2b5bdd61f998e2926fe5f6b5aec71dfdaeea936d62a",
+     "compiled_sha256": "376a6a51ac4175e4235ad2b5bdd61f998e2926fe5f6b5aec71dfdaeea936d62a"
+    },
+    {
+     "destination": "source/jtopl_sh.v",
+     "kind": "source",
+     "source": "rtl/jtopl_sh.v",
+     "source_sha256": "550e1a29dd8ecd4092f143b6915b4b33acbd1c8e37da3f020a532d1a59fca430",
+     "compiled_sha256": "550e1a29dd8ecd4092f143b6915b4b33acbd1c8e37da3f020a532d1a59fca430"
+    },
+    {
+     "destination": "source/jtopl_sh_rst.v",
+     "kind": "source",
+     "source": "rtl/jtopl_sh_rst.v",
+     "source_sha256": "c0255afde78a5f4021f702a7038eb48b805af7d5531c4ddde56da21d34b83e02",
+     "compiled_sha256": "c0255afde78a5f4021f702a7038eb48b805af7d5531c4ddde56da21d34b83e02"
+    },
+    {
+     "destination": "source/jtopl_single_acc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_single_acc.v",
+     "source_sha256": "3d6008a5f63ddfd3ebc229ea0c950c567b925b6180c4362f53c644f3a8e8f0f7",
+     "compiled_sha256": "3d6008a5f63ddfd3ebc229ea0c950c567b925b6180c4362f53c644f3a8e8f0f7"
+    },
+    {
+     "destination": "source/jtopl_slot_cnt.v",
+     "kind": "source",
+     "source": "rtl/jtopl_slot_cnt.v",
+     "source_sha256": "bcc687082c5eb04ee3b236a212aaf5276b9e27a1335930f2100015161a5cd835",
+     "compiled_sha256": "bcc687082c5eb04ee3b236a212aaf5276b9e27a1335930f2100015161a5cd835"
+    },
+    {
+     "destination": "source/jtopl_timers.v",
+     "kind": "source",
+     "source": "rtl/jtopl_timers.v",
+     "source_sha256": "802bf7b9f25c9510e736b812305c5a254af42417de6570e900ab3ed035844131",
+     "compiled_sha256": "802bf7b9f25c9510e736b812305c5a254af42417de6570e900ab3ed035844131"
+    },
+    {
+     "destination": "source/palim8086_biu.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_biu.sv",
+     "source_sha256": "fa2a4c11fe91e774e2cd6fb245978d3cb4941eb221159d8070d3c728bd2194b8",
+     "compiled_sha256": "fa2a4c11fe91e774e2cd6fb245978d3cb4941eb221159d8070d3c728bd2194b8"
+    },
+    {
+     "destination": "source/palim8086_eu.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_eu.sv",
+     "source_sha256": "ae9b5989984d937444322d50f1d676694045cb501b8d8f8ee852de645a091395",
+     "compiled_sha256": "ae9b5989984d937444322d50f1d676694045cb501b8d8f8ee852de645a091395"
+    },
+    {
+     "destination": "source/palim8086_frontend.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_frontend.sv",
+     "source_sha256": "3226d30e6387ced5d03c839c7c6a50285804a4b9bcd859c100b20dbc0a1c5fc0",
+     "compiled_sha256": "3226d30e6387ced5d03c839c7c6a50285804a4b9bcd859c100b20dbc0a1c5fc0"
+    },
+    {
+     "destination": "source/palim8086_inputs.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_inputs.sv",
+     "source_sha256": "20ef2b73bf36e1851a58cb0c9e324c19b0adf2c36fd55f18b52ffe3b8629b97c",
+     "compiled_sha256": "20ef2b73bf36e1851a58cb0c9e324c19b0adf2c36fd55f18b52ffe3b8629b97c"
+    },
+    {
+     "destination": "source/palim8086_isolated.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_isolated.sv",
+     "source_sha256": "f24e77ae49c35e6ec31e9135abb2b4cb8f030b0b6648d49a3a42c4453e21a02c",
+     "compiled_sha256": "f24e77ae49c35e6ec31e9135abb2b4cb8f030b0b6648d49a3a42c4453e21a02c"
+    },
+    {
+     "destination": "source/palim8086_maximum.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_maximum.sv",
+     "source_sha256": "01f3c08449e7dc522fe441f12f5ee78a19b4444a9d99a41e9089833bd5f55a6f",
+     "compiled_sha256": "01f3c08449e7dc522fe441f12f5ee78a19b4444a9d99a41e9089833bd5f55a6f"
+    },
+    {
+     "destination": "source/palim8086_minimal.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_minimal.sv",
+     "source_sha256": "080475c89db7482be26b84a990bc910f40be635e637310e07b2f714d3cde21aa",
+     "compiled_sha256": "080475c89db7482be26b84a990bc910f40be635e637310e07b2f714d3cde21aa"
+    },
+    {
+     "destination": "source/palim8086_queue.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_queue.sv",
+     "source_sha256": "4fb2599ea12c137db42ea5833b2b445100fd6f84461db42a130f6338424bb5e6",
+     "compiled_sha256": "4fb2599ea12c137db42ea5833b2b445100fd6f84461db42a130f6338424bb5e6"
+    },
+    {
+     "destination": "source/palim8284.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8284.sv",
+     "source_sha256": "3589e5fb413bd675d9d539f6b928d4906c8c9735bccec068a709c6220268e81c",
+     "compiled_sha256": "3589e5fb413bd675d9d539f6b928d4906c8c9735bccec068a709c6220268e81c"
+    },
+    {
+     "destination": "source/palim8288.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8288.sv",
+     "source_sha256": "4e60cf261ac93e8628aae869cf1e16a5c946bd96a2f71bf443ce7590dbcec6fe",
+     "compiled_sha256": "4e60cf261ac93e8628aae869cf1e16a5c946bd96a2f71bf443ce7590dbcec6fe"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_keyboard.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_keyboard.sv",
+     "source_sha256": "1d2525b0f927b08d200c9a5108fc0bdfeebf3b2be7e9f446c05656ba1287d653",
+     "compiled_sha256": "1d2525b0f927b08d200c9a5108fc0bdfeebf3b2be7e9f446c05656ba1287d653"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_keyboard_rx.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_keyboard_rx.sv",
+     "source_sha256": "f58dc12c64bf73ad917b654e5628fc1ac4ef60a25479fbc60a0941f29720d499",
+     "compiled_sha256": "f58dc12c64bf73ad917b654e5628fc1ac4ef60a25479fbc60a0941f29720d499"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_mouse.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_mouse.sv",
+     "source_sha256": "910cb7449c63850e07686dcc723242472d7c8256459cbdc8d811972c1ccfa801",
+     "compiled_sha256": "910cb7449c63850e07686dcc723242472d7c8256459cbdc8d811972c1ccfa801"
+    },
+    {
+     "destination": "source/palim_dma8237.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_dma8237.sv",
+     "source_sha256": "b5a4504f05bc45f79ea9d897c36287142f82006ff20ee37a1eaee193808dd2c6",
+     "compiled_sha256": "b5a4504f05bc45f79ea9d897c36287142f82006ff20ee37a1eaee193808dd2c6"
+    },
+    {
+     "destination": "source/palim_ems.sv",
+     "kind": "component",
+     "source": "vendor/palimEMS/rtl/palim_ems.sv",
+     "source_sha256": "f6885cbff8c46334e41a6a3f3c0e1d22278d7061f5f6d29d13992e28a8cdf996",
+     "compiled_sha256": "f6885cbff8c46334e41a6a3f3c0e1d22278d7061f5f6d29d13992e28a8cdf996"
+    },
+    {
+     "destination": "source/palim_fdc765_seek_delay.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_fdc765_seek_delay.sv",
+     "source_sha256": "42717a45e32c45766b8177f3eb9e81803c23b678eb328c04a0afcb7d2837b2ed",
+     "compiled_sha256": "42717a45e32c45766b8177f3eb9e81803c23b678eb328c04a0afcb7d2837b2ed"
+    },
+    {
+     "destination": "source/palim_pega1a_cells.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_cells.sv",
+     "source_sha256": "0688b57799cf2a49cff28182c4b99bb71d94b2327bdd2d30b6e2b7850099eefa",
+     "compiled_sha256": "0688b57799cf2a49cff28182c4b99bb71d94b2327bdd2d30b6e2b7850099eefa"
+    },
+    {
+     "destination": "source/palim_pega1a_device.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_device.sv",
+     "source_sha256": "26bbe1d29eee4f3cf7acb8e8e7c4aaed430d95051068572ddfe7fea12d119725",
+     "compiled_sha256": "26bbe1d29eee4f3cf7acb8e8e7c4aaed430d95051068572ddfe7fea12d119725"
+    },
+    {
+     "destination": "source/palim_pega1a_font_cache.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_font_cache.sv",
+     "source_sha256": "80b4d386f98d6814510b88d84aeb2d7391b2d5245b8af7f4bf69f61de167483c",
+     "compiled_sha256": "80b4d386f98d6814510b88d84aeb2d7391b2d5245b8af7f4bf69f61de167483c"
+    },
+    {
+     "destination": "source/palim_pega1a_font_shadow.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_font_shadow.sv",
+     "source_sha256": "d94ccfd5d958326ef107df4fad92da3bcbbbfc93f2aac91ef5b3779de4cb1b2e",
+     "compiled_sha256": "d94ccfd5d958326ef107df4fad92da3bcbbbfc93f2aac91ef5b3779de4cb1b2e"
+    },
+    {
+     "destination": "source/palim_pega1a_iga.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_iga.sv",
+     "source_sha256": "ee20e781742db602b8c2c45450565d66ed82cb1e3ed2f9df43ee9bcf039d3be9",
+     "compiled_sha256": "ee20e781742db602b8c2c45450565d66ed82cb1e3ed2f9df43ee9bcf039d3be9"
+    },
+    {
+     "destination": "source/palim_pega1a_mapper.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_mapper.sv",
+     "source_sha256": "978f23d91ee1923326122bda6a22ffe8d854cf7f076e12324677acf4fcdf2e7f",
+     "compiled_sha256": "978f23d91ee1923326122bda6a22ffe8d854cf7f076e12324677acf4fcdf2e7f"
+    },
+    {
+     "destination": "source/palim_pega1a_planar.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_planar.sv",
+     "source_sha256": "6ee24429173a98cf9c50cfa919fbc347398e38888123cfc8c6e61be3166460f4",
+     "compiled_sha256": "6ee24429173a98cf9c50cfa919fbc347398e38888123cfc8c6e61be3166460f4"
+    },
+    {
+     "destination": "source/palim_pega1a_registers.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_registers.sv",
+     "source_sha256": "92e6fd00d565c2ef54487fa22ed67250ee14c024b5331004b62e851b974dc260",
+     "compiled_sha256": "92e6fd00d565c2ef54487fa22ed67250ee14c024b5331004b62e851b974dc260"
+    },
+    {
+     "destination": "source/palim_pega1a_renderer.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_renderer.sv",
+     "source_sha256": "b1cdf66dfd50f6d172a9c95f2d1350e989099cc0fca417d5de1d1f1039f1107b",
+     "compiled_sha256": "b1cdf66dfd50f6d172a9c95f2d1350e989099cc0fca417d5de1d1f1039f1107b"
+    },
+    {
+     "destination": "source/palim_pega1a_timing.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_timing.sv",
+     "source_sha256": "b3ddc9faa66223f46761fcaebfa6093a75137b634d77d41f75ef0daaab091314",
+     "compiled_sha256": "b3ddc9faa66223f46761fcaebfa6093a75137b634d77d41f75ef0daaab091314"
+    },
+    {
+     "destination": "source/palim_pic8259.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pic8259.sv",
+     "source_sha256": "38e5d7f2277891d4f665b9292099e9cdf64fc226e6dc77e2346a8f949bb09d5c",
+     "compiled_sha256": "38e5d7f2277891d4f665b9292099e9cdf64fc226e6dc77e2346a8f949bb09d5c"
+    },
+    {
+     "destination": "source/palim_pit8253.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pit8253.sv",
+     "source_sha256": "22e5134edfcbfa0d08e022670a8a6890800976b19e64022336ad6b6690c060d6",
+     "compiled_sha256": "22e5134edfcbfa0d08e022670a8a6890800976b19e64022336ad6b6690c060d6"
+    },
+    {
+     "destination": "source/palim_pit_channel.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pit_channel.sv",
+     "source_sha256": "1bce58831ddb980f7d03bc82154bbe0f021bd8a4afbc2a011b279ce17966aec9",
+     "compiled_sha256": "1bce58831ddb980f7d03bc82154bbe0f021bd8a4afbc2a011b279ce17966aec9"
+    },
+    {
+     "destination": "source/palim_rtc146818.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_rtc146818.sv",
+     "source_sha256": "d8a8ddf6555cebca9bb6ccd92a4c7360525fe27cb58a1ea99f2dc88ee21c049e",
+     "compiled_sha256": "d8a8ddf6555cebca9bb6ccd92a4c7360525fe27cb58a1ea99f2dc88ee21c049e"
+    },
+    {
+     "destination": "source/palim_rtc_clock48.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_rtc_clock48.sv",
+     "source_sha256": "4d040d37d149a0fb0ec1ea76ac1046422671087de232ac5e4ea1808ba665b671",
+     "compiled_sha256": "4d040d37d149a0fb0ec1ea76ac1046422671087de232ac5e4ea1808ba665b671"
+    },
+    {
+     "destination": "source/palim_battery_rtc.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/storage/palim_battery_rtc.sv",
+     "source_sha256": "12c11a01d2d0e3aac7af2c82206587bf578d1b8d97972beb11c0920ebd2a2bc1",
+     "compiled_sha256": "12c11a01d2d0e3aac7af2c82206587bf578d1b8d97972beb11c0920ebd2a2bc1"
+    },
+    {
+     "destination": "source/palim_battery_media.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/storage/palim_battery_media.sv",
+     "source_sha256": "21b30932446d5f0fbbc468c61b5d365195306ee711024dd0f72904d7a7af6cbe",
+     "compiled_sha256": "21b30932446d5f0fbbc468c61b5d365195306ee711024dd0f72904d7a7af6cbe"
+    },
+    {
+     "destination": "source/palim_uart8250.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_uart8250.sv",
+     "source_sha256": "74810aa104a99ee2767ea87bd6abf32af7ecb10ac469e4076bd609f970613e61",
+     "compiled_sha256": "74810aa104a99ee2767ea87bd6abf32af7ecb10ac469e4076bd609f970613e61"
+    },
+    {
+     "destination": "source/palim_uart_clock48.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_uart_clock48.sv",
+     "source_sha256": "c793ce3938c7fde63f716107cf20376ba8b04b9f2be94349718b86e706e601e8",
+     "compiled_sha256": "c793ce3938c7fde63f716107cf20376ba8b04b9f2be94349718b86e706e601e8"
+    },
+    {
+     "destination": "source/palim_xt_fixed_disk.sv",
+     "kind": "component",
+     "source": "vendor/palimXT-HDC/rtl/palim_xt_fixed_disk.sv",
+     "source_sha256": "e67e59715cda82fff74efa7667a23b520600c239bafb690bc4c82b860dfbe732",
+     "compiled_sha256": "e67e59715cda82fff74efa7667a23b520600c239bafb690bc4c82b860dfbe732"
+    },
+    {
+     "destination": "source/palim_fdc765_step_events.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_fdc765_step_events.sv",
+     "source_sha256": "c853d7ebd01fa75746ca7fc63709ead17bd6fb77cf72ee52acdf817bc6d036eb",
+     "compiled_sha256": "c853d7ebd01fa75746ca7fc63709ead17bd6fb77cf72ee52acdf817bc6d036eb"
+    },
+    {
+     "destination": "source/palim_drive_sound_pcm.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_drive_sound_pcm.sv",
+     "source_sha256": "18ef9ed3acd1f59d05f638b1475b33de0f8fcb9e30dba230c13e4124bcbfd7a2",
+     "compiled_sha256": "18ef9ed3acd1f59d05f638b1475b33de0f8fcb9e30dba230c13e4124bcbfd7a2"
+    },
+    {
+     "destination": "source/palim_drive_sound_floppy.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_drive_sound_floppy.sv",
+     "source_sha256": "b67980f885162fabda7e8329f7363761a8300c9184ace62efa3966825cb441bf",
+     "compiled_sha256": "b67980f885162fabda7e8329f7363761a8300c9184ace62efa3966825cb441bf"
+    },
+    {
+     "destination": "floppy.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/floppy.hex",
+     "source_sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+     "compiled_sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678"
+    },
+    {
+     "destination": "floppy35.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/floppy35.hex",
+     "source_sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+     "compiled_sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74"
+    },
+    {
+     "destination": "hd.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/hd.hex",
+     "source_sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+     "compiled_sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021"
+    },
+    {
+     "destination": "motor.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/motor.hex",
+     "source_sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+     "compiled_sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973"
+    },
+    {
+     "destination": "motor35.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/motor35.hex",
+     "source_sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db",
+     "compiled_sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+    },
+    {
+     "destination": "source/pc1640_dma_rqgt.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_dma_rqgt.sv",
+     "source_sha256": "38912a6499a05f70a49dc7397d05d824b326836205321b63e7108cc87d139d5c",
+     "compiled_sha256": "38912a6499a05f70a49dc7397d05d824b326836205321b63e7108cc87d139d5c"
+    },
+    {
+     "destination": "source/pc1640_mist_osd.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_mist_osd.sv",
+     "source_sha256": "f367cc9bb5a4d5060c4d8ebbbe3bddd0b74a3bd2bb7ffc0342030410bf1f2c1f",
+     "compiled_sha256": "f367cc9bb5a4d5060c4d8ebbbe3bddd0b74a3bd2bb7ffc0342030410bf1f2c1f"
+    },
+    {
+     "destination": "source/pc1640_sdram_engine.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_engine.sv",
+     "source_sha256": "6be0427e12781931e15ff0c2829176d26455cff5face5cdeb68f93728461c54a",
+     "compiled_sha256": "6be0427e12781931e15ff0c2829176d26455cff5face5cdeb68f93728461c54a"
+    },
+    {
+     "destination": "source/pc1640_sdram_multiport.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_multiport.sv",
+     "source_sha256": "303c87a80b7b10ea9ac47c3e3a6e27f540f2508d643a58d5aef4305ec541a13b",
+     "compiled_sha256": "303c87a80b7b10ea9ac47c3e3a6e27f540f2508d643a58d5aef4305ec541a13b"
+    },
+    {
+     "destination": "source/pc1640_sdram_phy.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_phy.sv",
+     "source_sha256": "eb63ea32e8b757fe6e02130e31a88006c7d1ffe56318cc2854db89fed99da9c4",
+     "compiled_sha256": "eb63ea32e8b757fe6e02130e31a88006c7d1ffe56318cc2854db89fed99da9c4"
+    },
+    {
+     "destination": "source/pc1640_sidi_pll.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sidi_pll.sv",
+     "source_sha256": "2d9cb07f7294df7c563e77eba9a4105f2bae07d6f3d9930b560451516287e76c",
+     "compiled_sha256": "2d9cb07f7294df7c563e77eba9a4105f2bae07d6f3d9930b560451516287e76c"
+    },
+    {
+     "destination": "source/pc1640-board.sdc",
+     "kind": "source",
+     "source": "boards/sidi/pc1640-board.sdc",
+     "source_sha256": "00044f1cfef9fe28b490196e380a799d48e308b4509122c9edd22cc7e7e2db84",
+     "compiled_sha256": "00044f1cfef9fe28b490196e380a799d48e308b4509122c9edd22cc7e7e2db84"
+    },
+    {
+     "destination": "source/pc1640-output.sdc",
+     "kind": "source",
+     "source": "boards/sidi/pc1640-output.sdc",
+     "source_sha256": "599e07838b784dbb256511c36a2dcc3e9f41406e7eedb074520405c567d59aef",
+     "compiled_sha256": "599e07838b784dbb256511c36a2dcc3e9f41406e7eedb074520405c567d59aef"
+    },
+    {
+     "destination": "source/pc1640-pins.qsf",
+     "kind": "source",
+     "source": "boards/sidi/pc1640-pins.qsf",
+     "source_sha256": "bc19f8998ffd8b194157819a9c9e0d5acebc771f8a0457079624099987362baf",
+     "compiled_sha256": "bc19f8998ffd8b194157819a9c9e0d5acebc771f8a0457079624099987362baf"
+    },
+    {
+     "destination": "source/pc1640-sidi-output-timing.tcl",
+     "kind": "source",
+     "source": "tools/timing/pc1640-sidi-output-timing.tcl",
+     "source_sha256": "c2d9a92d0097d0227bb3b447800ae51f6760e7470e1112c19a0f93b1c1d8ef8b",
+     "compiled_sha256": "c2d9a92d0097d0227bb3b447800ae51f6760e7470e1112c19a0f93b1c1d8ef8b"
+    },
+    {
+     "destination": "source/pc1640-sidi-timing.tcl",
+     "kind": "source",
+     "source": "tools/timing/pc1640-sidi-timing.tcl",
+     "source_sha256": "c42abe0aa7e4d020605176ff9eafa3b6c4351ffcd752ef4abbbdd28c1d99aee2",
+     "compiled_sha256": "c42abe0aa7e4d020605176ff9eafa3b6c4351ffcd752ef4abbbdd28c1d99aee2"
+    },
+    {
+     "destination": "source/pc1640_adlib.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_adlib.sv",
+     "source_sha256": "ee119f2b42c93b352e1067dd5610d831312f9fd54a3ff5c1ea6474ead6ea9b4b",
+     "compiled_sha256": "ee119f2b42c93b352e1067dd5610d831312f9fd54a3ff5c1ea6474ead6ea9b4b"
+    },
+    {
+     "destination": "source/pc1640_audio_mix.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_audio_mix.sv",
+     "source_sha256": "3e8f31da43b618e27125dfd5eadae1f2835c568bf78d7550e58d7cb89d199229",
+     "compiled_sha256": "3e8f31da43b618e27125dfd5eadae1f2835c568bf78d7550e58d7cb89d199229"
+    },
+    {
+     "destination": "source/pc1640_capture_blocks.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_capture_blocks.sv",
+     "source_sha256": "c420df9772883eeb7ee907100ae9fc7eb8b59201b3ee369a740017b74e610a96",
+     "compiled_sha256": "c420df9772883eeb7ee907100ae9fc7eb8b59201b3ee369a740017b74e610a96"
+    },
+    {
+     "destination": "source/pc1640_code_read_ahead.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_code_read_ahead.sv",
+     "source_sha256": "e322b3bfb8e48e1bdf802e2f47e3825365c7227edcf039723fb7c6445bf44a9c",
+     "compiled_sha256": "e322b3bfb8e48e1bdf802e2f47e3825365c7227edcf039723fb7c6445bf44a9c"
+    },
+    {
+     "destination": "source/pc1640_core.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_core.sv",
+     "source_sha256": "9a0a2af62efa5547ecdadf840904383908f3d0be83e1a3704ed44bf408534ca8",
+     "compiled_sha256": "9a0a2af62efa5547ecdadf840904383908f3d0be83e1a3704ed44bf408534ca8"
+    },
+    {
+     "destination": "source/pc1640_cpu_bus48.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_cpu_bus48.sv",
+     "source_sha256": "5b7e25f5218edf7acbd3fbea1cc9343c0b0ee8d6d1d08949f2267890cecf28f4",
+     "compiled_sha256": "5b7e25f5218edf7acbd3fbea1cc9343c0b0ee8d6d1d08949f2267890cecf28f4"
+    },
+    {
+     "destination": "source/pc1640_dma_bus48.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_dma_bus48.sv",
+     "source_sha256": "f10ca3cb418f96304ffef153258f5394550d903c3af4e111504907b2454d2cef",
+     "compiled_sha256": "f10ca3cb418f96304ffef153258f5394550d903c3af4e111504907b2454d2cef"
+    },
+    {
+     "destination": "source/palim_fdc765.sv",
+     "kind": "source",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_fdc765.sv",
+     "source_sha256": "3554677d8ef49522ceb99ab83ae3e8a8bd67febed94e8174efc2faca7d414a4c",
+     "compiled_sha256": "3554677d8ef49522ceb99ab83ae3e8a8bd67febed94e8174efc2faca7d414a4c"
+    },
+    {
+     "destination": "source/pc1640_menu_board.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_menu_board.sv",
+     "source_sha256": "3a7c3192f72ccde9cc89e0f26160fbf058bfcc2bef83627e313280bde5993688",
+     "compiled_sha256": "3a7c3192f72ccde9cc89e0f26160fbf058bfcc2bef83627e313280bde5993688"
+    },
+    {
+     "destination": "source/pc1640_mist_inputs.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_mist_inputs.sv",
+     "source_sha256": "1feda71c54efe19204e4d349c038cefb1fcd05db0181f49a0cdf16ffa3bca99a",
+     "compiled_sha256": "1feda71c54efe19204e4d349c038cefb1fcd05db0181f49a0cdf16ffa3bca99a"
+    },
+    {
+     "destination": "source/pc1640_mist_spi.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_mist_spi.sv",
+     "source_sha256": "6b374f90013313a91ee0ed95bec0eb0e995af1acd5335f45bbacfef4fc904a62",
+     "compiled_sha256": "6b374f90013313a91ee0ed95bec0eb0e995af1acd5335f45bbacfef4fc904a62"
+    },
+    {
+     "destination": "source/pc1640_monitor_colour.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_monitor_colour.sv",
+     "source_sha256": "77d6dcb792cc23a31eba9d704a508b3798975874181d993992f67eb46cd0cb3c",
+     "compiled_sha256": "77d6dcb792cc23a31eba9d704a508b3798975874181d993992f67eb46cd0cb3c"
+    },
+    {
+     "destination": "source/pc1640_output.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output.sv",
+     "source_sha256": "a774bed4491a0c8e9ff11f51e550c4b599aa29660e1b30b3985f0e7ccea526c2",
+     "compiled_sha256": "a774bed4491a0c8e9ff11f51e550c4b599aa29660e1b30b3985f0e7ccea526c2"
+    },
+    {
+     "destination": "source/pc1640_output_capture.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_capture.sv",
+     "source_sha256": "61bf8503d131c63b7cb2c9759878ecd70391efdd8458d1a3e2cca82da39cb4cb",
+     "compiled_sha256": "61bf8503d131c63b7cb2c9759878ecd70391efdd8458d1a3e2cca82da39cb4cb"
+    },
+    {
+     "destination": "source/pc1640_output_clock.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_clock.sv",
+     "source_sha256": "fb2f181639650ecc48f271caf0b11f2147a785c56b6535f979ec47a7faace285",
+     "compiled_sha256": "fb2f181639650ecc48f271caf0b11f2147a785c56b6535f979ec47a7faace285"
+    },
+    {
+     "destination": "source/pc1640_output_line_ram.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_line_ram.sv",
+     "source_sha256": "266b4a8c355341b075fa33d4196399b645858327fcd4b46ec361805eb609da8e",
+     "compiled_sha256": "266b4a8c355341b075fa33d4196399b645858327fcd4b46ec361805eb609da8e"
+    },
+    {
+     "destination": "source/pc1640_output_osd.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_osd.sv",
+     "source_sha256": "b744378618a67dd4c9dcd315889935419d2e8c0d877c4e6b6f85254a704e8df1",
+     "compiled_sha256": "b744378618a67dd4c9dcd315889935419d2e8c0d877c4e6b6f85254a704e8df1"
+    },
+    {
+     "destination": "source/pc1640_output_reader.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_reader.sv",
+     "source_sha256": "946c6ef6a569906880be1a2178256ff13855cb3b24ae0c8f46de88ded6d756cd",
+     "compiled_sha256": "946c6ef6a569906880be1a2178256ff13855cb3b24ae0c8f46de88ded6d756cd"
+    },
+    {
+     "destination": "source/pc1640_output_timing.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_timing.sv",
+     "source_sha256": "c16541e6f8c7779370c7a6e91ba0a87baf866f96508d216d8201a7ff44100562",
+     "compiled_sha256": "c16541e6f8c7779370c7a6e91ba0a87baf866f96508d216d8201a7ff44100562"
+    },
+    {
+     "destination": "source/pc1640_parallel.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_parallel.sv",
+     "source_sha256": "4b12a8a9286856ca59406ac8325c018b2e789408636ee9004bcb456d8b0f7faf",
+     "compiled_sha256": "4b12a8a9286856ca59406ac8325c018b2e789408636ee9004bcb456d8b0f7faf"
+    },
+    {
+     "destination": "source/pc1640_parity_memory.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_parity_memory.sv",
+     "source_sha256": "4ba0f6c21252b3f1cfcfd96a3a0c8cfcfdce8eea2505510923ef7b57c692b666",
+     "compiled_sha256": "4ba0f6c21252b3f1cfcfd96a3a0c8cfcfdce8eea2505510923ef7b57c692b666"
+    },
+    {
+     "destination": "source/pc1640_posted_writes.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_posted_writes.sv",
+     "source_sha256": "093d27309766217e18b83d21c4c245913d20ef5124de47989b091ade45f43b78",
+     "compiled_sha256": "093d27309766217e18b83d21c4c245913d20ef5124de47989b091ade45f43b78"
+    },
+    {
+     "destination": "source/pc1640_sdram_core.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_core.sv",
+     "source_sha256": "e41475a31fd70653a696c2973c69717eff76944d37af3f68ea7f59036e00f8c8",
+     "compiled_sha256": "e41475a31fd70653a696c2973c69717eff76944d37af3f68ea7f59036e00f8c8"
+    },
+    {
+     "destination": "source/pc1640_sdram_output_bus.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_output_bus.sv",
+     "source_sha256": "481b31ec3b8c8540cd0cf53c2d3ac5993dde2605525c9b1283f7c056e9f7239e",
+     "compiled_sha256": "481b31ec3b8c8540cd0cf53c2d3ac5993dde2605525c9b1283f7c056e9f7239e"
+    },
+    {
+     "destination": "source/pc1640_sdram_stream.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_stream.sv",
+     "source_sha256": "9f08b671b77868b1a7935f38c43578f455b388435cc74a80d4efd207d48a58cb",
+     "compiled_sha256": "9f08b671b77868b1a7935f38c43578f455b388435cc74a80d4efd207d48a58cb"
+    },
+    {
+     "destination": "source/pc1640_sdram_stream_bridge.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_stream_bridge.sv",
+     "source_sha256": "5c4614a8c4d2abb22610625d1ee88ad3a4ccc3a067a960afa836690f473e10e8",
+     "compiled_sha256": "5c4614a8c4d2abb22610625d1ee88ad3a4ccc3a067a960afa836690f473e10e8"
+    },
+    {
+     "destination": "source/pc1640_sidi_manager.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sidi_manager.sv",
+     "source_sha256": "873aadef04fc4d01b64eb5f31f67cb21acf712089e32898d46c28d5c5b293a9f",
+     "compiled_sha256": "873aadef04fc4d01b64eb5f31f67cb21acf712089e32898d46c28d5c5b293a9f"
+    },
+    {
+     "destination": "source/pc1640_sidi_pc_top.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sidi_pc_top.sv",
+     "source_sha256": "5bd75c240c24a148f1c9cd5de3c26160421cafb813ef7ad1f42e0448555b5380",
+     "compiled_sha256": "5bd75c240c24a148f1c9cd5de3c26160421cafb813ef7ad1f42e0448555b5380"
+    },
+    {
+     "destination": "source/pc1640_sidi_pll.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sidi_pll.sv",
+     "source_sha256": "2d9cb07f7294df7c563e77eba9a4105f2bae07d6f3d9930b560451516287e76c",
+     "compiled_sha256": "2d9cb07f7294df7c563e77eba9a4105f2bae07d6f3d9930b560451516287e76c"
+    },
+    {
+     "destination": "source/pc1640_sidi_service.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sidi_service.sv",
+     "source_sha256": "2a9ada3d7deb74f9c189bcce736f4c5350729cad82a7bfb80bc142929e202b64",
+     "compiled_sha256": "2a9ada3d7deb74f9c189bcce736f4c5350729cad82a7bfb80bc142929e202b64"
+    },
+    {
+     "destination": "source/pc1640_spi_rx_clock.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_spi_rx_clock.sv",
+     "source_sha256": "f6e3db5b86de2e8cb02d752ac8374dc974719788ea6a57edb3dcd94e209d0763",
+     "compiled_sha256": "f6e3db5b86de2e8cb02d752ac8374dc974719788ea6a57edb3dcd94e209d0763"
+    },
+    {
+     "destination": "source/pc1640_system_control.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_system_control.sv",
+     "source_sha256": "3d99a054005fa01b4d3ee06e001dbfb0e7cac91cd77f4b55e95824731465e601",
+     "compiled_sha256": "3d99a054005fa01b4d3ee06e001dbfb0e7cac91cd77f4b55e95824731465e601"
+    },
+    {
+     "destination": "source/pc1640_about.vh",
+     "kind": "source",
+     "source": "rtl/pc1640_about.vh",
+     "source_sha256": "8574a825f3251f04201ee3afd301b7cc8a09d754afc6ae32d17d3295d14862b3",
+     "compiled_sha256": "8574a825f3251f04201ee3afd301b7cc8a09d754afc6ae32d17d3295d14862b3"
+    },
+    {
+     "destination": "source/palim8086_eu_compact.sv",
+     "kind": "source",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_eu_compact.sv",
+     "source_sha256": "18013b334e41fe2d7ef924ebd84cd40f5a90cda9b55272698e07dde1d04cbe12",
+     "compiled_sha256": "18013b334e41fe2d7ef924ebd84cd40f5a90cda9b55272698e07dde1d04cbe12"
+    }
+   ],
+   "project": "pc1640",
+   "timing_script": "source/pc1640-sidi-output-timing.tcl",
+   "bitstream": "reports/pc1640.rbf"
+  },
+  "mister": {
+   "profile": {
+    "CPU_MHz": 8,
+    "cache_KiB": 4,
+    "SDRAM_MHz": 48,
+    "AdLib": "original JTOPL",
+    "seed": 1
+   },
+   "inputs": [
+    {
+     "destination": "PC1640.qpf",
+     "kind": "source",
+     "source": "boards/mister/PC1640.qpf",
+     "source_sha256": "7f6070a881089f3d03d4b05b387a27f90adeec8b55a794b969b76369568d0e30",
+     "compiled_sha256": "7f6070a881089f3d03d4b05b387a27f90adeec8b55a794b969b76369568d0e30"
+    },
+    {
+     "destination": "PC1640.qsf",
+     "kind": "source",
+     "source": "boards/mister/PC1640.qsf",
+     "source_sha256": "0c502ff434f6adfcddccfa1106167ff228a9b5c46e4ca3a2ba686e732af97e59",
+     "compiled_sha256": "0c502ff434f6adfcddccfa1106167ff228a9b5c46e4ca3a2ba686e732af97e59"
+    },
+    {
+     "destination": "files.qip",
+     "kind": "source",
+     "source": "boards/mister/files.qip",
+     "source_sha256": "3402aefd098c62c365bd232660387ec03587f9776dc3c24fdd6510678972ff26",
+     "compiled_sha256": "3402aefd098c62c365bd232660387ec03587f9776dc3c24fdd6510678972ff26"
+    },
+    {
+     "destination": "pc1640-complete.sdc",
+     "kind": "source",
+     "source": "boards/mister/pc1640-complete.sdc",
+     "source_sha256": "ac38a0691d6ba4bd23abcae8d0bbcbc48525df6a13b73c17829c6d9f5b7e4be2",
+     "compiled_sha256": "ac38a0691d6ba4bd23abcae8d0bbcbc48525df6a13b73c17829c6d9f5b7e4be2"
+    },
+    {
+     "destination": "rtl/pll.qip",
+     "kind": "source",
+     "source": "boards/mister/rtl/pll.qip",
+     "source_sha256": "bc50b80d063a2ffb3f588716e6fcc6c244bf2c64a4542c9d37faee1f75d6eb15",
+     "compiled_sha256": "bc50b80d063a2ffb3f588716e6fcc6c244bf2c64a4542c9d37faee1f75d6eb15"
+    },
+    {
+     "destination": "source/jtopl.v",
+     "kind": "source",
+     "source": "rtl/jtopl.v",
+     "source_sha256": "c3242da910b22f80faf2d94a6eed28c940ecad6223b207dcaafe135fb5f58aa6",
+     "compiled_sha256": "c3242da910b22f80faf2d94a6eed28c940ecad6223b207dcaafe135fb5f58aa6"
+    },
+    {
+     "destination": "source/jtopl2.v",
+     "kind": "source",
+     "source": "rtl/jtopl2.v",
+     "source_sha256": "46150f3c01593222ed11bf9d454b7fd10a7543c4566a98ae142d26f892ceb348",
+     "compiled_sha256": "46150f3c01593222ed11bf9d454b7fd10a7543c4566a98ae142d26f892ceb348"
+    },
+    {
+     "destination": "source/jtopl_acc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_acc.v",
+     "source_sha256": "139c45329a0b05fa24dbc191d353e040f984a52ea6f92bf4d04aee564f83345a",
+     "compiled_sha256": "139c45329a0b05fa24dbc191d353e040f984a52ea6f92bf4d04aee564f83345a"
+    },
+    {
+     "destination": "source/jtopl_csr.v",
+     "kind": "source",
+     "source": "rtl/jtopl_csr.v",
+     "source_sha256": "4ed86ec02e18a08a092c825e499baa35166ea8e294dd24261db5a881d8d0eead",
+     "compiled_sha256": "4ed86ec02e18a08a092c825e499baa35166ea8e294dd24261db5a881d8d0eead"
+    },
+    {
+     "destination": "source/jtopl_div.v",
+     "kind": "source",
+     "source": "rtl/jtopl_div.v",
+     "source_sha256": "0cc7f619e05e52da73dc581add4ab59e898a13b81ecb781427aba41d472bb6cb",
+     "compiled_sha256": "0cc7f619e05e52da73dc581add4ab59e898a13b81ecb781427aba41d472bb6cb"
+    },
+    {
+     "destination": "source/jtopl_eg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg.v",
+     "source_sha256": "2da44aa5d490ac53fcd8d9195d6042744af7e88a4b74e5e2e2047ed68a23b9cb",
+     "compiled_sha256": "2da44aa5d490ac53fcd8d9195d6042744af7e88a4b74e5e2e2047ed68a23b9cb"
+    },
+    {
+     "destination": "source/jtopl_eg_cnt.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_cnt.v",
+     "source_sha256": "18472f8675af76101f870cdb37fbcf8d6c385369f2b889484c2289aa1e764ec2",
+     "compiled_sha256": "18472f8675af76101f870cdb37fbcf8d6c385369f2b889484c2289aa1e764ec2"
+    },
+    {
+     "destination": "source/jtopl_eg_comb.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_comb.v",
+     "source_sha256": "9f0b0fa20eb8f8e5e90d1513276ec592a1c953a1483b4de0cddc5a9dd50c035f",
+     "compiled_sha256": "9f0b0fa20eb8f8e5e90d1513276ec592a1c953a1483b4de0cddc5a9dd50c035f"
+    },
+    {
+     "destination": "source/jtopl_eg_ctrl.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_ctrl.v",
+     "source_sha256": "412847e399a65aa2953b8e367e5e87d7c87a69ac35a931a61d5ffb1fc650d4c1",
+     "compiled_sha256": "412847e399a65aa2953b8e367e5e87d7c87a69ac35a931a61d5ffb1fc650d4c1"
+    },
+    {
+     "destination": "source/jtopl_eg_final.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_final.v",
+     "source_sha256": "0985340d8ebac8d6bbb6b0927506307e9d012a09cc9df57b092d1b179c8ced25",
+     "compiled_sha256": "0985340d8ebac8d6bbb6b0927506307e9d012a09cc9df57b092d1b179c8ced25"
+    },
+    {
+     "destination": "source/jtopl_eg_pure.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_pure.v",
+     "source_sha256": "d34d2055ca75981498bb663b301fce2c423c2b728c7e97877a3f920d48b17f1c",
+     "compiled_sha256": "d34d2055ca75981498bb663b301fce2c423c2b728c7e97877a3f920d48b17f1c"
+    },
+    {
+     "destination": "source/jtopl_eg_step.v",
+     "kind": "source",
+     "source": "rtl/jtopl_eg_step.v",
+     "source_sha256": "59f50de326ac1932ae32bc954a98cad05bdc3bdd26c38289d9e27a2d5bee84d5",
+     "compiled_sha256": "59f50de326ac1932ae32bc954a98cad05bdc3bdd26c38289d9e27a2d5bee84d5"
+    },
+    {
+     "destination": "source/jtopl_exprom.v",
+     "kind": "source",
+     "source": "rtl/jtopl_exprom.v",
+     "source_sha256": "bf4a7bee0d3757a7ed79c807aa0f195b9ac184aa21d5d973fceb5745b15212f6",
+     "compiled_sha256": "bf4a7bee0d3757a7ed79c807aa0f195b9ac184aa21d5d973fceb5745b15212f6"
+    },
+    {
+     "destination": "source/jtopl_lfo.v",
+     "kind": "source",
+     "source": "rtl/jtopl_lfo.v",
+     "source_sha256": "c7b6b3994902c01fe3597f77f0679522e7be4f67e8078c944f345c91f603a0fb",
+     "compiled_sha256": "c7b6b3994902c01fe3597f77f0679522e7be4f67e8078c944f345c91f603a0fb"
+    },
+    {
+     "destination": "source/jtopl_logsin.v",
+     "kind": "source",
+     "source": "rtl/jtopl_logsin.v",
+     "source_sha256": "05bae110e49a71054de737dcc0e695a9bff1c3111b9a5d796297937a9df7e88e",
+     "compiled_sha256": "05bae110e49a71054de737dcc0e695a9bff1c3111b9a5d796297937a9df7e88e"
+    },
+    {
+     "destination": "source/jtopl_mmr.v",
+     "kind": "source",
+     "source": "rtl/jtopl_mmr.v",
+     "source_sha256": "fafbf45c16f85d50f3d29f116be44e3c92ae6673a20f3aab562c21360d9b6570",
+     "compiled_sha256": "fafbf45c16f85d50f3d29f116be44e3c92ae6673a20f3aab562c21360d9b6570"
+    },
+    {
+     "destination": "source/jtopl_noise.v",
+     "kind": "source",
+     "source": "rtl/jtopl_noise.v",
+     "source_sha256": "6c33914185bc267cb4366595d6084b61dae548c956e97305a4b73175a888afc3",
+     "compiled_sha256": "6c33914185bc267cb4366595d6084b61dae548c956e97305a4b73175a888afc3"
+    },
+    {
+     "destination": "source/jtopl_op.v",
+     "kind": "source",
+     "source": "rtl/jtopl_op.v",
+     "source_sha256": "727eadd90d57d4f57ad3e064857869e83f0e64620c10324b907fad72dbca182f",
+     "compiled_sha256": "727eadd90d57d4f57ad3e064857869e83f0e64620c10324b907fad72dbca182f"
+    },
+    {
+     "destination": "source/jtopl_pg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg.v",
+     "source_sha256": "0ee7a3ca877b77645a0188e3f532ee2f1fcc6410fe455da3859a24bf245f7aac",
+     "compiled_sha256": "0ee7a3ca877b77645a0188e3f532ee2f1fcc6410fe455da3859a24bf245f7aac"
+    },
+    {
+     "destination": "source/jtopl_pg_comb.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_comb.v",
+     "source_sha256": "167df427b0ba3df89e198dfda6af05c1e03142e43a535657fe75b8c7164ffcbd",
+     "compiled_sha256": "167df427b0ba3df89e198dfda6af05c1e03142e43a535657fe75b8c7164ffcbd"
+    },
+    {
+     "destination": "source/jtopl_pg_inc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_inc.v",
+     "source_sha256": "7a192c134c95b33845ce188d9f938e2d71757f1c51d8f3b42b816b41472b4d4f",
+     "compiled_sha256": "7a192c134c95b33845ce188d9f938e2d71757f1c51d8f3b42b816b41472b4d4f"
+    },
+    {
+     "destination": "source/jtopl_pg_rhy.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_rhy.v",
+     "source_sha256": "9b5be651c5e7522996a7f47c452f43b008982cbc852fb3248c5a9dd045d5b6bd",
+     "compiled_sha256": "9b5be651c5e7522996a7f47c452f43b008982cbc852fb3248c5a9dd045d5b6bd"
+    },
+    {
+     "destination": "source/jtopl_pg_sum.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pg_sum.v",
+     "source_sha256": "e7e4593590ca8ed672af4992506b90cf52c60e517ebf31b34ba4123cb7067084",
+     "compiled_sha256": "e7e4593590ca8ed672af4992506b90cf52c60e517ebf31b34ba4123cb7067084"
+    },
+    {
+     "destination": "source/jtopl_pm.v",
+     "kind": "source",
+     "source": "rtl/jtopl_pm.v",
+     "source_sha256": "c80eceeefbe1a51eaa53ad73e45b3716bdf40ab00bfbc2a531aed8887d8229e0",
+     "compiled_sha256": "c80eceeefbe1a51eaa53ad73e45b3716bdf40ab00bfbc2a531aed8887d8229e0"
+    },
+    {
+     "destination": "source/jtopl_reg.v",
+     "kind": "source",
+     "source": "rtl/jtopl_reg.v",
+     "source_sha256": "b11f99dfece18805a8bf9d8b6ae22c1566b0771dde207745006e09a7d42b1fc9",
+     "compiled_sha256": "b11f99dfece18805a8bf9d8b6ae22c1566b0771dde207745006e09a7d42b1fc9"
+    },
+    {
+     "destination": "source/jtopl_reg_ch.v",
+     "kind": "source",
+     "source": "rtl/jtopl_reg_ch.v",
+     "source_sha256": "376a6a51ac4175e4235ad2b5bdd61f998e2926fe5f6b5aec71dfdaeea936d62a",
+     "compiled_sha256": "376a6a51ac4175e4235ad2b5bdd61f998e2926fe5f6b5aec71dfdaeea936d62a"
+    },
+    {
+     "destination": "source/jtopl_sh.v",
+     "kind": "source",
+     "source": "rtl/jtopl_sh.v",
+     "source_sha256": "550e1a29dd8ecd4092f143b6915b4b33acbd1c8e37da3f020a532d1a59fca430",
+     "compiled_sha256": "550e1a29dd8ecd4092f143b6915b4b33acbd1c8e37da3f020a532d1a59fca430"
+    },
+    {
+     "destination": "source/jtopl_sh_rst.v",
+     "kind": "source",
+     "source": "rtl/jtopl_sh_rst.v",
+     "source_sha256": "c0255afde78a5f4021f702a7038eb48b805af7d5531c4ddde56da21d34b83e02",
+     "compiled_sha256": "c0255afde78a5f4021f702a7038eb48b805af7d5531c4ddde56da21d34b83e02"
+    },
+    {
+     "destination": "source/jtopl_single_acc.v",
+     "kind": "source",
+     "source": "rtl/jtopl_single_acc.v",
+     "source_sha256": "3d6008a5f63ddfd3ebc229ea0c950c567b925b6180c4362f53c644f3a8e8f0f7",
+     "compiled_sha256": "3d6008a5f63ddfd3ebc229ea0c950c567b925b6180c4362f53c644f3a8e8f0f7"
+    },
+    {
+     "destination": "source/jtopl_slot_cnt.v",
+     "kind": "source",
+     "source": "rtl/jtopl_slot_cnt.v",
+     "source_sha256": "bcc687082c5eb04ee3b236a212aaf5276b9e27a1335930f2100015161a5cd835",
+     "compiled_sha256": "bcc687082c5eb04ee3b236a212aaf5276b9e27a1335930f2100015161a5cd835"
+    },
+    {
+     "destination": "source/jtopl_timers.v",
+     "kind": "source",
+     "source": "rtl/jtopl_timers.v",
+     "source_sha256": "802bf7b9f25c9510e736b812305c5a254af42417de6570e900ab3ed035844131",
+     "compiled_sha256": "802bf7b9f25c9510e736b812305c5a254af42417de6570e900ab3ed035844131"
+    },
+    {
+     "destination": "source/mister_key_stream.sv",
+     "kind": "source",
+     "source": "boards/mister/source/mister_key_stream.sv",
+     "source_sha256": "98a2470af2f46c44e419baedfb71e231b14ee4d50f4dd8e1e0461b9576093cac",
+     "compiled_sha256": "98a2470af2f46c44e419baedfb71e231b14ee4d50f4dd8e1e0461b9576093cac"
+    },
+    {
+     "destination": "source/mister_sdram_pins.sv",
+     "kind": "source",
+     "source": "boards/mister/source/mister_sdram_pins.sv",
+     "source_sha256": "4db0d283957ca4a23aaab96bb0b13f72ccfa4006051810c7abf912d8ebabee0b",
+     "compiled_sha256": "4db0d283957ca4a23aaab96bb0b13f72ccfa4006051810c7abf912d8ebabee0b"
+    },
+    {
+     "destination": "source/palim8086_biu.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_biu.sv",
+     "source_sha256": "fa2a4c11fe91e774e2cd6fb245978d3cb4941eb221159d8070d3c728bd2194b8",
+     "compiled_sha256": "fa2a4c11fe91e774e2cd6fb245978d3cb4941eb221159d8070d3c728bd2194b8"
+    },
+    {
+     "destination": "source/palim8086_eu.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_eu.sv",
+     "source_sha256": "ae9b5989984d937444322d50f1d676694045cb501b8d8f8ee852de645a091395",
+     "compiled_sha256": "ae9b5989984d937444322d50f1d676694045cb501b8d8f8ee852de645a091395"
+    },
+    {
+     "destination": "source/palim8086_frontend.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_frontend.sv",
+     "source_sha256": "3226d30e6387ced5d03c839c7c6a50285804a4b9bcd859c100b20dbc0a1c5fc0",
+     "compiled_sha256": "3226d30e6387ced5d03c839c7c6a50285804a4b9bcd859c100b20dbc0a1c5fc0"
+    },
+    {
+     "destination": "source/palim8086_inputs.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_inputs.sv",
+     "source_sha256": "20ef2b73bf36e1851a58cb0c9e324c19b0adf2c36fd55f18b52ffe3b8629b97c",
+     "compiled_sha256": "20ef2b73bf36e1851a58cb0c9e324c19b0adf2c36fd55f18b52ffe3b8629b97c"
+    },
+    {
+     "destination": "source/palim8086_isolated.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_isolated.sv",
+     "source_sha256": "f24e77ae49c35e6ec31e9135abb2b4cb8f030b0b6648d49a3a42c4453e21a02c",
+     "compiled_sha256": "f24e77ae49c35e6ec31e9135abb2b4cb8f030b0b6648d49a3a42c4453e21a02c"
+    },
+    {
+     "destination": "source/palim8086_maximum.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_maximum.sv",
+     "source_sha256": "01f3c08449e7dc522fe441f12f5ee78a19b4444a9d99a41e9089833bd5f55a6f",
+     "compiled_sha256": "01f3c08449e7dc522fe441f12f5ee78a19b4444a9d99a41e9089833bd5f55a6f"
+    },
+    {
+     "destination": "source/palim8086_minimal.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_minimal.sv",
+     "source_sha256": "080475c89db7482be26b84a990bc910f40be635e637310e07b2f714d3cde21aa",
+     "compiled_sha256": "080475c89db7482be26b84a990bc910f40be635e637310e07b2f714d3cde21aa"
+    },
+    {
+     "destination": "source/palim8086_queue.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8086_queue.sv",
+     "source_sha256": "4fb2599ea12c137db42ea5833b2b445100fd6f84461db42a130f6338424bb5e6",
+     "compiled_sha256": "4fb2599ea12c137db42ea5833b2b445100fd6f84461db42a130f6338424bb5e6"
+    },
+    {
+     "destination": "source/palim8284.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8284.sv",
+     "source_sha256": "3589e5fb413bd675d9d539f6b928d4906c8c9735bccec068a709c6220268e81c",
+     "compiled_sha256": "3589e5fb413bd675d9d539f6b928d4906c8c9735bccec068a709c6220268e81c"
+    },
+    {
+     "destination": "source/palim8288.sv",
+     "kind": "component",
+     "source": "vendor/palim8086/rtl/cpu/palim8288.sv",
+     "source_sha256": "4e60cf261ac93e8628aae869cf1e16a5c946bd96a2f71bf443ce7590dbcec6fe",
+     "compiled_sha256": "4e60cf261ac93e8628aae869cf1e16a5c946bd96a2f71bf443ce7590dbcec6fe"
+    },
+    {
+     "destination": "source/palim8087_arithmetic.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_arithmetic.sv",
+     "source_sha256": "018bb69b22b28069afbeb8b5c9239b3a40b4d836bc76d65db13baa8bde85f599",
+     "compiled_sha256": "018bb69b22b28069afbeb8b5c9239b3a40b4d836bc76d65db13baa8bde85f599"
+    },
+    {
+     "destination": "source/palim8087_arithmetic_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_arithmetic_decode.sv",
+     "source_sha256": "928bad80a6b0bd350e5ce80c8da1dc3ff7a781d3b09cf06b2fae4e02980249cc",
+     "compiled_sha256": "928bad80a6b0bd350e5ce80c8da1dc3ff7a781d3b09cf06b2fae4e02980249cc"
+    },
+    {
+     "destination": "source/palim8087_arithmetic_special.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_arithmetic_special.sv",
+     "source_sha256": "b7b10af335130fa845b0e9c1a5e5a1ea87c1fa1be5290411608db832da430d6a",
+     "compiled_sha256": "b7b10af335130fa845b0e9c1a5e5a1ea87c1fa1be5290411608db832da430d6a"
+    },
+    {
+     "destination": "source/palim8087_compare.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_compare.sv",
+     "source_sha256": "527ce4dec473804afdcebd94d1beca656065648da07c56645ed39cd9367f03d8",
+     "compiled_sha256": "527ce4dec473804afdcebd94d1beca656065648da07c56645ed39cd9367f03d8"
+    },
+    {
+     "destination": "source/palim8087_compare_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_compare_decode.sv",
+     "source_sha256": "f322778b24882122de701c03e42e941b21c1daa7eb7e180d1944fa0d543d6483",
+     "compiled_sha256": "f322778b24882122de701c03e42e941b21c1daa7eb7e180d1944fa0d543d6483"
+    },
+    {
+     "destination": "source/palim8087_context_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_context_decode.sv",
+     "source_sha256": "8cbe61ab4c91b2a41de56a12028869a1acbc8ffcc7a2f84faa5ccf6c3c7d6cd8",
+     "compiled_sha256": "8cbe61ab4c91b2a41de56a12028869a1acbc8ffcc7a2f84faa5ccf6c3c7d6cd8"
+    },
+    {
+     "destination": "source/palim8087_context_header_check.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_context_header_check.sv",
+     "source_sha256": "9fa9a05525f189c51c221ab7090f8b973615d7d6a7ad01f13aea0cc63c067024",
+     "compiled_sha256": "9fa9a05525f189c51c221ab7090f8b973615d7d6a7ad01f13aea0cc63c067024"
+    },
+    {
+     "destination": "source/palim8087_context_memory_transfer.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_context_memory_transfer.sv",
+     "source_sha256": "84a5093e7315f1d7cb0e1c6115d7e2234f73eb85beb33f121560920d6e4b17ad",
+     "compiled_sha256": "84a5093e7315f1d7cb0e1c6115d7e2234f73eb85beb33f121560920d6e4b17ad"
+    },
+    {
+     "destination": "source/palim8087_context_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_context_slice.sv",
+     "source_sha256": "5bc1a421932b9c0b9b9bba0ebc18c23b61a6efbbaafd25591c85329dfe9834a2",
+     "compiled_sha256": "5bc1a421932b9c0b9b9bba0ebc18c23b61a6efbbaafd25591c85329dfe9834a2"
+    },
+    {
+     "destination": "source/palim8087_context_transfer.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_context_transfer.sv",
+     "source_sha256": "ed592edceb638a12f2e55928a352d2f9de2305b4e3242c79a25255cdedd49658",
+     "compiled_sha256": "ed592edceb638a12f2e55928a352d2f9de2305b4e3242c79a25255cdedd49658"
+    },
+    {
+     "destination": "source/palim8087_control_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_control_decode.sv",
+     "source_sha256": "276e59379cc43d34482a562726416e7d5ea5701cdb543bc76f75539432385a7d",
+     "compiled_sha256": "276e59379cc43d34482a562726416e7d5ea5701cdb543bc76f75539432385a7d"
+    },
+    {
+     "destination": "source/palim8087_control_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_control_slice.sv",
+     "source_sha256": "85007efa5bf86c7a606f60535b4c9368ad9cf1e9623c75545a0a0de4182eaaae",
+     "compiled_sha256": "85007efa5bf86c7a606f60535b4c9368ad9cf1e9623c75545a0a0de4182eaaae"
+    },
+    {
+     "destination": "source/palim8087_control_state.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_control_state.sv",
+     "source_sha256": "14183ab578f3242e0851e5b7ce2f72bb763a4b4b1a072b6ea091fbfba4ccabb8",
+     "compiled_sha256": "14183ab578f3242e0851e5b7ce2f72bb763a4b4b1a072b6ea091fbfba4ccabb8"
+    },
+    {
+     "destination": "source/palim8087_cpu_bus_capture.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_cpu_bus_capture.sv",
+     "source_sha256": "ed684c485eb9e2e7005ed07e9f6ad04c87bd96bdc40ef3171f101556365550f6",
+     "compiled_sha256": "ed684c485eb9e2e7005ed07e9f6ad04c87bd96bdc40ef3171f101556365550f6"
+    },
+    {
+     "destination": "source/palim8087_cpu_first_word.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_cpu_first_word.sv",
+     "source_sha256": "89270b07f7c45503b9a7d39a7e30e20e80cab30519a5b42475e8c437bffccb21",
+     "compiled_sha256": "89270b07f7c45503b9a7d39a7e30e20e80cab30519a5b42475e8c437bffccb21"
+    },
+    {
+     "destination": "source/palim8087_cpu_pin_sampler.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_cpu_pin_sampler.sv",
+     "source_sha256": "db78c0da912b45c2e21c14c2f320ef4d69dc6a630d24d6fe9d8002d5782bf65e",
+     "compiled_sha256": "db78c0da912b45c2e21c14c2f320ef4d69dc6a630d24d6fe9d8002d5782bf65e"
+    },
+    {
+     "destination": "source/palim8087_cpu_tracker.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_cpu_tracker.sv",
+     "source_sha256": "77dde348eaf5fa4e0bb423d38a7887f1dfd6957c16be4b99ff82b9296911db2d",
+     "compiled_sha256": "77dde348eaf5fa4e0bb423d38a7887f1dfd6957c16be4b99ff82b9296911db2d"
+    },
+    {
+     "destination": "source/palim8087_cpu_tracking_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_cpu_tracking_slice.sv",
+     "source_sha256": "23a0085217aec552e4878a7d6d47b60e8d83e9ebc955aab1e8f386cfad612ce2",
+     "compiled_sha256": "23a0085217aec552e4878a7d6d47b60e8d83e9ebc955aab1e8f386cfad612ce2"
+    },
+    {
+     "destination": "source/palim8087_environment_codec.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_environment_codec.sv",
+     "source_sha256": "e397d9ee423445e4ca841fda9d0736bd03fdc0177293613fe678bc39d713663f",
+     "compiled_sha256": "e397d9ee423445e4ca841fda9d0736bd03fdc0177293613fe678bc39d713663f"
+    },
+    {
+     "destination": "source/palim8087_extract.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_extract.sv",
+     "source_sha256": "083baecf6aa7ffdcfeada32542ac00f14620563351bab2f93ea61c0755fc4e20",
+     "compiled_sha256": "083baecf6aa7ffdcfeada32542ac00f14620563351bab2f93ea61c0755fc4e20"
+    },
+    {
+     "destination": "source/palim8087_fpatan_pc64_general.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_fpatan_pc64_general.sv",
+     "source_sha256": "3f96825ea0dad3d0e9289a34ac2841e9490acf5267f88e1628ef0e04eb35b56b",
+     "compiled_sha256": "3f96825ea0dad3d0e9289a34ac2841e9490acf5267f88e1628ef0e04eb35b56b"
+    },
+    {
+     "destination": "source/palim8087_grs_add.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_grs_add.sv",
+     "source_sha256": "046953273cc22dff9296529ccd9ffc6b5937706e94bfd54970e90438a2e8572d",
+     "compiled_sha256": "046953273cc22dff9296529ccd9ffc6b5937706e94bfd54970e90438a2e8572d"
+    },
+    {
+     "destination": "source/palim8087_grs_shift.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_grs_shift.sv",
+     "source_sha256": "1c87edf79cca40a41cef4b32b50c7e478bdf99d8454dfdc989943c81a9ab4b5a",
+     "compiled_sha256": "1c87edf79cca40a41cef4b32b50c7e478bdf99d8454dfdc989943c81a9ab4b5a"
+    },
+    {
+     "destination": "source/palim8087_load_convert.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_load_convert.sv",
+     "source_sha256": "d8d393adb40c76f1cb3ab4ffb4d390aeaca4dad9662c923e8e4b1e0f6b76e3a7",
+     "compiled_sha256": "d8d393adb40c76f1cb3ab4ffb4d390aeaca4dad9662c923e8e4b1e0f6b76e3a7"
+    },
+    {
+     "destination": "source/palim8087_load_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_load_decode.sv",
+     "source_sha256": "806dce802e6dc6c1a4d8ee28d0ef2ca89db874842fde4b79647a0c4d662018e3",
+     "compiled_sha256": "806dce802e6dc6c1a4d8ee28d0ef2ca89db874842fde4b79647a0c4d662018e3"
+    },
+    {
+     "destination": "source/palim8087_logarithm.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_logarithm.sv",
+     "source_sha256": "edb1da071e48e2d86f1f33c3f6633bca34b382b61ba8997ee6d9aa6922dff61c",
+     "compiled_sha256": "edb1da071e48e2d86f1f33c3f6633bca34b382b61ba8997ee6d9aa6922dff61c"
+    },
+    {
+     "destination": "source/palim8087_memory_arbiter.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_memory_arbiter.sv",
+     "source_sha256": "9ef8442e5d2f78fa9c96883860fefde1b9e2e1b397e5ca8145f8e03202134b7b",
+     "compiled_sha256": "9ef8442e5d2f78fa9c96883860fefde1b9e2e1b397e5ca8145f8e03202134b7b"
+    },
+    {
+     "destination": "source/palim8087_memory_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_memory_decode.sv",
+     "source_sha256": "8bda84749afc7529be51d26afb5e480444d0f1be6d4011a8e31da3f3a40d49e0",
+     "compiled_sha256": "8bda84749afc7529be51d26afb5e480444d0f1be6d4011a8e31da3f3a40d49e0"
+    },
+    {
+     "destination": "source/palim8087_memory_word_port.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_memory_word_port.sv",
+     "source_sha256": "15e3da40a025a12c7fa7f6296dc05f172184e5bf65f4d7e77d5a12645ae4d071",
+     "compiled_sha256": "15e3da40a025a12c7fa7f6296dc05f172184e5bf65f4d7e77d5a12645ae4d071"
+    },
+    {
+     "destination": "source/palim8087_numeric_context_memory_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_numeric_context_memory_slice.sv",
+     "source_sha256": "bb8baac5e204867c1594a5225f1d7c300673bab86f19b7d604ff43eef376e6fd",
+     "compiled_sha256": "bb8baac5e204867c1594a5225f1d7c300673bab86f19b7d604ff43eef376e6fd"
+    },
+    {
+     "destination": "source/palim8087_numeric_memory_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_numeric_memory_slice.sv",
+     "source_sha256": "c7ca7d5157c73385aeb2769afd2dee63bbd6ce74bc6745efac3774379183e474",
+     "compiled_sha256": "c7ca7d5157c73385aeb2769afd2dee63bbd6ce74bc6745efac3774379183e474"
+    },
+    {
+     "destination": "source/palim8087_numeric_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_numeric_slice.sv",
+     "source_sha256": "f0ab161455663b62c7e8f18a04f2dfffe4a92112cfe7f5c9666d286b253da28e",
+     "compiled_sha256": "f0ab161455663b62c7e8f18a04f2dfffe4a92112cfe7f5c9666d286b253da28e"
+    },
+    {
+     "destination": "source/palim8087_operand_memory_transfer.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_operand_memory_transfer.sv",
+     "source_sha256": "c3ab35dee7b7996234647666051addb0bf85b5d21f1b6d8d177b6142892ef5d4",
+     "compiled_sha256": "c3ab35dee7b7996234647666051addb0bf85b5d21f1b6d8d177b6142892ef5d4"
+    },
+    {
+     "destination": "source/palim8087_pin_burst_bridge.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pin_burst_bridge.sv",
+     "source_sha256": "ef5c1e43fa99b480666dccc0f96b26624eb6fede5e9c345dbb83053cb5696bfb",
+     "compiled_sha256": "ef5c1e43fa99b480666dccc0f96b26624eb6fede5e9c345dbb83053cb5696bfb"
+    },
+    {
+     "destination": "source/palim8087_pin_odd_bridge.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pin_odd_bridge.sv",
+     "source_sha256": "05de8dd879fa59320af5ac475434a051b048de22583c6ce054eece580d8a3a5d",
+     "compiled_sha256": "05de8dd879fa59320af5ac475434a051b048de22583c6ce054eece580d8a3a5d"
+    },
+    {
+     "destination": "source/palim8087_pin_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pin_slice.sv",
+     "source_sha256": "4fec6feb91db9758b5a90158ff7d9eaa7e2bcf2fccb0e43c2f80c289a576f87a",
+     "compiled_sha256": "4fec6feb91db9758b5a90158ff7d9eaa7e2bcf2fccb0e43c2f80c289a576f87a"
+    },
+    {
+     "destination": "source/palim8087_pin_word_bridge.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pin_word_bridge.sv",
+     "source_sha256": "851527d4ec3ec2073265838efa8ffa11473e8a681837a6b700ed04a9b768cda5",
+     "compiled_sha256": "851527d4ec3ec2073265838efa8ffa11473e8a681837a6b700ed04a9b768cda5"
+    },
+    {
+     "destination": "source/palim8087_pin_word_master.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pin_word_master.sv",
+     "source_sha256": "6cb165fa5e776e57a7ae395885c5ab950298ecbf53b3d918cf689b4ebe04f3d0",
+     "compiled_sha256": "6cb165fa5e776e57a7ae395885c5ab950298ecbf53b3d918cf689b4ebe04f3d0"
+    },
+    {
+     "destination": "source/palim8087_pointer_state.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_pointer_state.sv",
+     "source_sha256": "d41161fa1b373fe410c027e4da90df73581ad052e7814e5163330867b5b42fe6",
+     "compiled_sha256": "d41161fa1b373fe410c027e4da90df73581ad052e7814e5163330867b5b42fe6"
+    },
+    {
+     "destination": "source/palim8087_register_file.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_register_file.sv",
+     "source_sha256": "2ad501c75a38a91be6380a5e9ed884854a32e185e12d0911d9fe4a6f1c2bb359",
+     "compiled_sha256": "2ad501c75a38a91be6380a5e9ed884854a32e185e12d0911d9fe4a6f1c2bb359"
+    },
+    {
+     "destination": "source/palim8087_remainder.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_remainder.sv",
+     "source_sha256": "92f75e645da42ec079b9bf2f542c4c901a89685fcc8d0b200c0a253c518dbf86",
+     "compiled_sha256": "92f75e645da42ec079b9bf2f542c4c901a89685fcc8d0b200c0a253c518dbf86"
+    },
+    {
+     "destination": "source/palim8087_round.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_round.sv",
+     "source_sha256": "1c64c6ce742090e6dd426c633d9932c77a034eea947f5c3b7c143b19f3d164f1",
+     "compiled_sha256": "1c64c6ce742090e6dd426c633d9932c77a034eea947f5c3b7c143b19f3d164f1"
+    },
+    {
+     "destination": "source/palim8087_round_port.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_round_port.sv",
+     "source_sha256": "1c79f5deb6b57df171690d35ab8475c5b33663cb9c1ecfc192659c21bd9b4385",
+     "compiled_sha256": "1c79f5deb6b57df171690d35ab8475c5b33663cb9c1ecfc192659c21bd9b4385"
+    },
+    {
+     "destination": "source/palim8087_rqgt.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_rqgt.sv",
+     "source_sha256": "e38bbf6e7cf4cbdcddb104e4a6476a17f8db54d8f24e5486bfe6daf0ad0c6448",
+     "compiled_sha256": "e38bbf6e7cf4cbdcddb104e4a6476a17f8db54d8f24e5486bfe6daf0ad0c6448"
+    },
+    {
+     "destination": "source/palim8087_scale_round.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_scale_round.sv",
+     "source_sha256": "5c6987311c309cb1d84c2b7848572fa3b82586aa7f506af79523698741a9abfc",
+     "compiled_sha256": "5c6987311c309cb1d84c2b7848572fa3b82586aa7f506af79523698741a9abfc"
+    },
+    {
+     "destination": "source/palim8087_serial_control_slice.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_serial_control_slice.sv",
+     "source_sha256": "ddff4f7f41c93717768af5c6ce2a5db96dc86bfde8ec1b5f0711b3da737045ee",
+     "compiled_sha256": "ddff4f7f41c93717768af5c6ce2a5db96dc86bfde8ec1b5f0711b3da737045ee"
+    },
+    {
+     "destination": "source/palim8087_serial_register_file.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_serial_register_file.sv",
+     "source_sha256": "6261794974f00fb553e75774b1bad4347e70dc82fa53cbefcab9f6f2c79ca26f",
+     "compiled_sha256": "6261794974f00fb553e75774b1bad4347e70dc82fa53cbefcab9f6f2c79ca26f"
+    },
+    {
+     "destination": "source/palim8087_sqrt.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_sqrt.sv",
+     "source_sha256": "f67f3565bba5271a93a645ea35bf2d51a0d92051a759d45e714d1512fc5d74c7",
+     "compiled_sha256": "f67f3565bba5271a93a645ea35bf2d51a0d92051a759d45e714d1512fc5d74c7"
+    },
+    {
+     "destination": "source/palim8087_store_convert.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_store_convert.sv",
+     "source_sha256": "92aad273effe19bdfcf769d6a28e0f0ae6ad6de8a066c4e7a94bb3c2a1e844d4",
+     "compiled_sha256": "92aad273effe19bdfcf769d6a28e0f0ae6ad6de8a066c4e7a94bb3c2a1e844d4"
+    },
+    {
+     "destination": "source/palim8087_store_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_store_decode.sv",
+     "source_sha256": "ae6e002982082c5982280fe195a3b5b47df0376e596819c0d80a2ab0be0987c9",
+     "compiled_sha256": "ae6e002982082c5982280fe195a3b5b47df0376e596819c0d80a2ab0be0987c9"
+    },
+    {
+     "destination": "source/palim8087_temporary64.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_temporary64.sv",
+     "source_sha256": "f3fe40a44bc61313f7abf1831050007252cc0f368154ddf79948a4e4c3472c5f",
+     "compiled_sha256": "f3fe40a44bc61313f7abf1831050007252cc0f368154ddf79948a4e4c3472c5f"
+    },
+    {
+     "destination": "source/palim8087_transcendental_pack.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_transcendental_pack.sv",
+     "source_sha256": "fd7637f18af46747b945fa192d46ad24085808de2b474137c1f0333bb7dadcbc",
+     "compiled_sha256": "fd7637f18af46747b945fa192d46ad24085808de2b474137c1f0333bb7dadcbc"
+    },
+    {
+     "destination": "source/palim8087_transcendental_product.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_transcendental_product.sv",
+     "source_sha256": "4fe7f4024a1cca3082ee66b0609bfda005ee14e8b705f24ee68bceb1a39d7e49",
+     "compiled_sha256": "4fe7f4024a1cca3082ee66b0609bfda005ee14e8b705f24ee68bceb1a39d7e49"
+    },
+    {
+     "destination": "source/palim8087_transfer_decode.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/palim8087_transfer_decode.sv",
+     "source_sha256": "960306972dfeae11d64c181de7564fd2c6d80542bddc21c4e7e90b3cb34649f5",
+     "compiled_sha256": "960306972dfeae11d64c181de7564fd2c6d80542bddc21c4e7e90b3cb34649f5"
+    },
+    {
+     "destination": "source/palim8087_fbstp_fractional.sv",
+     "kind": "component",
+     "source": "vendor/palim8087/rtl/experimental/palim8087_fbstp_fractional.sv",
+     "source_sha256": "3a1b126ca95c9fbbd1f03daa93086937c60aa44f7d80517eb57c2f848f7887f6",
+     "compiled_sha256": "3a1b126ca95c9fbbd1f03daa93086937c60aa44f7d80517eb57c2f848f7887f6"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_keyboard.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_keyboard.sv",
+     "source_sha256": "1d2525b0f927b08d200c9a5108fc0bdfeebf3b2be7e9f446c05656ba1287d653",
+     "compiled_sha256": "1d2525b0f927b08d200c9a5108fc0bdfeebf3b2be7e9f446c05656ba1287d653"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_keyboard_rx.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_keyboard_rx.sv",
+     "source_sha256": "f58dc12c64bf73ad917b654e5628fc1ac4ef60a25479fbc60a0941f29720d499",
+     "compiled_sha256": "f58dc12c64bf73ad917b654e5628fc1ac4ef60a25479fbc60a0941f29720d499"
+    },
+    {
+     "destination": "source/palim_amstrad_xt_mouse.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/amstrad/palim_amstrad_xt_mouse.sv",
+     "source_sha256": "910cb7449c63850e07686dcc723242472d7c8256459cbdc8d811972c1ccfa801",
+     "compiled_sha256": "910cb7449c63850e07686dcc723242472d7c8256459cbdc8d811972c1ccfa801"
+    },
+    {
+     "destination": "source/palim_dma8237.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_dma8237.sv",
+     "source_sha256": "b5a4504f05bc45f79ea9d897c36287142f82006ff20ee37a1eaee193808dd2c6",
+     "compiled_sha256": "b5a4504f05bc45f79ea9d897c36287142f82006ff20ee37a1eaee193808dd2c6"
+    },
+    {
+     "destination": "source/palim_ems.sv",
+     "kind": "component",
+     "source": "vendor/palimEMS/rtl/palim_ems.sv",
+     "source_sha256": "f6885cbff8c46334e41a6a3f3c0e1d22278d7061f5f6d29d13992e28a8cdf996",
+     "compiled_sha256": "f6885cbff8c46334e41a6a3f3c0e1d22278d7061f5f6d29d13992e28a8cdf996"
+    },
+    {
+     "destination": "source/palim_fdc765_seek_delay.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_fdc765_seek_delay.sv",
+     "source_sha256": "42717a45e32c45766b8177f3eb9e81803c23b678eb328c04a0afcb7d2837b2ed",
+     "compiled_sha256": "42717a45e32c45766b8177f3eb9e81803c23b678eb328c04a0afcb7d2837b2ed"
+    },
+    {
+     "destination": "source/palim_pega1a_cells.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_cells.sv",
+     "source_sha256": "0688b57799cf2a49cff28182c4b99bb71d94b2327bdd2d30b6e2b7850099eefa",
+     "compiled_sha256": "0688b57799cf2a49cff28182c4b99bb71d94b2327bdd2d30b6e2b7850099eefa"
+    },
+    {
+     "destination": "source/palim_pega1a_device.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_device.sv",
+     "source_sha256": "26bbe1d29eee4f3cf7acb8e8e7c4aaed430d95051068572ddfe7fea12d119725",
+     "compiled_sha256": "26bbe1d29eee4f3cf7acb8e8e7c4aaed430d95051068572ddfe7fea12d119725"
+    },
+    {
+     "destination": "source/palim_pega1a_font_cache.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_font_cache.sv",
+     "source_sha256": "80b4d386f98d6814510b88d84aeb2d7391b2d5245b8af7f4bf69f61de167483c",
+     "compiled_sha256": "80b4d386f98d6814510b88d84aeb2d7391b2d5245b8af7f4bf69f61de167483c"
+    },
+    {
+     "destination": "source/palim_pega1a_font_shadow.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_font_shadow.sv",
+     "source_sha256": "d94ccfd5d958326ef107df4fad92da3bcbbbfc93f2aac91ef5b3779de4cb1b2e",
+     "compiled_sha256": "d94ccfd5d958326ef107df4fad92da3bcbbbfc93f2aac91ef5b3779de4cb1b2e"
+    },
+    {
+     "destination": "source/palim_pega1a_iga.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_iga.sv",
+     "source_sha256": "ee20e781742db602b8c2c45450565d66ed82cb1e3ed2f9df43ee9bcf039d3be9",
+     "compiled_sha256": "ee20e781742db602b8c2c45450565d66ed82cb1e3ed2f9df43ee9bcf039d3be9"
+    },
+    {
+     "destination": "source/palim_pega1a_mapper.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_mapper.sv",
+     "source_sha256": "978f23d91ee1923326122bda6a22ffe8d854cf7f076e12324677acf4fcdf2e7f",
+     "compiled_sha256": "978f23d91ee1923326122bda6a22ffe8d854cf7f076e12324677acf4fcdf2e7f"
+    },
+    {
+     "destination": "source/palim_pega1a_planar.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_planar.sv",
+     "source_sha256": "6ee24429173a98cf9c50cfa919fbc347398e38888123cfc8c6e61be3166460f4",
+     "compiled_sha256": "6ee24429173a98cf9c50cfa919fbc347398e38888123cfc8c6e61be3166460f4"
+    },
+    {
+     "destination": "source/palim_pega1a_registers.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_registers.sv",
+     "source_sha256": "92e6fd00d565c2ef54487fa22ed67250ee14c024b5331004b62e851b974dc260",
+     "compiled_sha256": "92e6fd00d565c2ef54487fa22ed67250ee14c024b5331004b62e851b974dc260"
+    },
+    {
+     "destination": "source/palim_pega1a_renderer.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_renderer.sv",
+     "source_sha256": "b1cdf66dfd50f6d172a9c95f2d1350e989099cc0fca417d5de1d1f1039f1107b",
+     "compiled_sha256": "b1cdf66dfd50f6d172a9c95f2d1350e989099cc0fca417d5de1d1f1039f1107b"
+    },
+    {
+     "destination": "source/palim_pega1a_timing.sv",
+     "kind": "component",
+     "source": "vendor/palimPEGA1A/rtl/palim_pega1a_timing.sv",
+     "source_sha256": "b3ddc9faa66223f46761fcaebfa6093a75137b634d77d41f75ef0daaab091314",
+     "compiled_sha256": "b3ddc9faa66223f46761fcaebfa6093a75137b634d77d41f75ef0daaab091314"
+    },
+    {
+     "destination": "source/palim_pic8259.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pic8259.sv",
+     "source_sha256": "38e5d7f2277891d4f665b9292099e9cdf64fc226e6dc77e2346a8f949bb09d5c",
+     "compiled_sha256": "38e5d7f2277891d4f665b9292099e9cdf64fc226e6dc77e2346a8f949bb09d5c"
+    },
+    {
+     "destination": "source/palim_pit8253.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pit8253.sv",
+     "source_sha256": "22e5134edfcbfa0d08e022670a8a6890800976b19e64022336ad6b6690c060d6",
+     "compiled_sha256": "22e5134edfcbfa0d08e022670a8a6890800976b19e64022336ad6b6690c060d6"
+    },
+    {
+     "destination": "source/palim_pit_channel.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_pit_channel.sv",
+     "source_sha256": "1bce58831ddb980f7d03bc82154bbe0f021bd8a4afbc2a011b279ce17966aec9",
+     "compiled_sha256": "1bce58831ddb980f7d03bc82154bbe0f021bd8a4afbc2a011b279ce17966aec9"
+    },
+    {
+     "destination": "source/palim_rtc146818.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_rtc146818.sv",
+     "source_sha256": "d8a8ddf6555cebca9bb6ccd92a4c7360525fe27cb58a1ea99f2dc88ee21c049e",
+     "compiled_sha256": "d8a8ddf6555cebca9bb6ccd92a4c7360525fe27cb58a1ea99f2dc88ee21c049e"
+    },
+    {
+     "destination": "source/palim_rtc_clock48.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_rtc_clock48.sv",
+     "source_sha256": "4d040d37d149a0fb0ec1ea76ac1046422671087de232ac5e4ea1808ba665b671",
+     "compiled_sha256": "4d040d37d149a0fb0ec1ea76ac1046422671087de232ac5e4ea1808ba665b671"
+    },
+    {
+     "destination": "source/palim_battery_rtc.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/storage/palim_battery_rtc.sv",
+     "source_sha256": "12c11a01d2d0e3aac7af2c82206587bf578d1b8d97972beb11c0920ebd2a2bc1",
+     "compiled_sha256": "12c11a01d2d0e3aac7af2c82206587bf578d1b8d97972beb11c0920ebd2a2bc1"
+    },
+    {
+     "destination": "source/palim_battery_media.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/storage/palim_battery_media.sv",
+     "source_sha256": "21b30932446d5f0fbbc468c61b5d365195306ee711024dd0f72904d7a7af6cbe",
+     "compiled_sha256": "21b30932446d5f0fbbc468c61b5d365195306ee711024dd0f72904d7a7af6cbe"
+    },
+    {
+     "destination": "source/palim_time_packet.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/storage/palim_time_packet.sv",
+     "source_sha256": "f81b3037ebd419dcc928ee97b097085a9ec29535458863044414f400f3369b10",
+     "compiled_sha256": "f81b3037ebd419dcc928ee97b097085a9ec29535458863044414f400f3369b10"
+    },
+    {
+     "destination": "source/palim_uart8250.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_uart8250.sv",
+     "source_sha256": "74810aa104a99ee2767ea87bd6abf32af7ecb10ac469e4076bd609f970613e61",
+     "compiled_sha256": "74810aa104a99ee2767ea87bd6abf32af7ecb10ac469e4076bd609f970613e61"
+    },
+    {
+     "destination": "source/palim_uart_clock48.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_uart_clock48.sv",
+     "source_sha256": "c793ce3938c7fde63f716107cf20376ba8b04b9f2be94349718b86e706e601e8",
+     "compiled_sha256": "c793ce3938c7fde63f716107cf20376ba8b04b9f2be94349718b86e706e601e8"
+    },
+    {
+     "destination": "source/palim_xt_fixed_disk.sv",
+     "kind": "component",
+     "source": "vendor/palimXT-HDC/rtl/palim_xt_fixed_disk.sv",
+     "source_sha256": "e67e59715cda82fff74efa7667a23b520600c239bafb690bc4c82b860dfbe732",
+     "compiled_sha256": "e67e59715cda82fff74efa7667a23b520600c239bafb690bc4c82b860dfbe732"
+    },
+    {
+     "destination": "source/palim_fdc765_step_events.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_fdc765_step_events.sv",
+     "source_sha256": "c853d7ebd01fa75746ca7fc63709ead17bd6fb77cf72ee52acdf817bc6d036eb",
+     "compiled_sha256": "c853d7ebd01fa75746ca7fc63709ead17bd6fb77cf72ee52acdf817bc6d036eb"
+    },
+    {
+     "destination": "source/palim_drive_sound_pcm.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_drive_sound_pcm.sv",
+     "source_sha256": "18ef9ed3acd1f59d05f638b1475b33de0f8fcb9e30dba230c13e4124bcbfd7a2",
+     "compiled_sha256": "18ef9ed3acd1f59d05f638b1475b33de0f8fcb9e30dba230c13e4124bcbfd7a2"
+    },
+    {
+     "destination": "source/palim_drive_sound_floppy.sv",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/rtl/palim_drive_sound_floppy.sv",
+     "source_sha256": "b67980f885162fabda7e8329f7363761a8300c9184ace62efa3966825cb441bf",
+     "compiled_sha256": "b67980f885162fabda7e8329f7363761a8300c9184ace62efa3966825cb441bf"
+    },
+    {
+     "destination": "floppy.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/floppy.hex",
+     "source_sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678",
+     "compiled_sha256": "1960c067f63bce6805616447a8019fc9fe66cb3bc83e83f1bfc692a6037e3678"
+    },
+    {
+     "destination": "floppy35.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/floppy35.hex",
+     "source_sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74",
+     "compiled_sha256": "438dbcae8a8b072d36efedc5006c464aeb4b734a755d14e39dd7fec81f64ca74"
+    },
+    {
+     "destination": "hd.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/hd.hex",
+     "source_sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021",
+     "compiled_sha256": "7a0e85c9cd9e19571b21ced3fdb27830979ff53c91f0d2b372d434f94cf7a021"
+    },
+    {
+     "destination": "motor.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/motor.hex",
+     "source_sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973",
+     "compiled_sha256": "a2da3b8379b65430023a596fe3ad48fe1febbdee20e09e144c76a681eb0ec973"
+    },
+    {
+     "destination": "motor35.hex",
+     "kind": "component",
+     "source": "vendor/palimDriveSound/assets/motor35.hex",
+     "source_sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db",
+     "compiled_sha256": "bfb97fc2fc9fdb27db71f0d42c0e7c37833407db71ee7673e0621d756527b1db"
+    },
+    {
+     "destination": "source/pc1640_dma_rqgt.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_dma_rqgt.sv",
+     "source_sha256": "38912a6499a05f70a49dc7397d05d824b326836205321b63e7108cc87d139d5c",
+     "compiled_sha256": "38912a6499a05f70a49dc7397d05d824b326836205321b63e7108cc87d139d5c"
+    },
+    {
+     "destination": "source/pc1640_mister_key_events.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_key_events.sv",
+     "source_sha256": "2a5eafe96d6c0e46812a6e5b3a44fd6bb328b7f75c4da331296872fb5e0c8ec1",
+     "compiled_sha256": "2a5eafe96d6c0e46812a6e5b3a44fd6bb328b7f75c4da331296872fb5e0c8ec1"
+    },
+    {
+     "destination": "source/pc1640_sdram_engine.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_engine.sv",
+     "source_sha256": "6be0427e12781931e15ff0c2829176d26455cff5face5cdeb68f93728461c54a",
+     "compiled_sha256": "6be0427e12781931e15ff0c2829176d26455cff5face5cdeb68f93728461c54a"
+    },
+    {
+     "destination": "source/pc1640_sdram_multiport.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_multiport.sv",
+     "source_sha256": "303c87a80b7b10ea9ac47c3e3a6e27f540f2508d643a58d5aef4305ec541a13b",
+     "compiled_sha256": "303c87a80b7b10ea9ac47c3e3a6e27f540f2508d643a58d5aef4305ec541a13b"
+    },
+    {
+     "destination": "source/pc1640-mister-timing.tcl",
+     "kind": "source",
+     "source": "tools/timing/pc1640-mister-timing.tcl",
+     "source_sha256": "0819b58512b4f21b85f26cb9e1ddf68333ad243d11688cd4f68fbc69ff4e70b7",
+     "compiled_sha256": "0819b58512b4f21b85f26cb9e1ddf68333ad243d11688cd4f68fbc69ff4e70b7"
+    },
+    {
+     "destination": "source/pc1640.sdc",
+     "kind": "source",
+     "source": "boards/mister/pc1640.sdc",
+     "source_sha256": "929655d4f33fd0ae2d7a0454b3215e5339b1de62da08bbb6b23da7ba69658557",
+     "compiled_sha256": "929655d4f33fd0ae2d7a0454b3215e5339b1de62da08bbb6b23da7ba69658557"
+    },
+    {
+     "destination": "source/pc1640_adlib.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_adlib.sv",
+     "source_sha256": "ee119f2b42c93b352e1067dd5610d831312f9fd54a3ff5c1ea6474ead6ea9b4b",
+     "compiled_sha256": "ee119f2b42c93b352e1067dd5610d831312f9fd54a3ff5c1ea6474ead6ea9b4b"
+    },
+    {
+     "destination": "source/pc1640_audio_mix.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_audio_mix.sv",
+     "source_sha256": "3e8f31da43b618e27125dfd5eadae1f2835c568bf78d7550e58d7cb89d199229",
+     "compiled_sha256": "3e8f31da43b618e27125dfd5eadae1f2835c568bf78d7550e58d7cb89d199229"
+    },
+    {
+     "destination": "source/pc1640_mister_sound.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_sound.sv",
+     "source_sha256": "eb893d81ffc1fa7563a49aba163aa22cb133a2095fc3f5014ed911744798d445",
+     "compiled_sha256": "eb893d81ffc1fa7563a49aba163aa22cb133a2095fc3f5014ed911744798d445"
+    },
+    {
+     "destination": "source/pc1640_mister_audio_mix.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_audio_mix.sv",
+     "source_sha256": "fec5398f78bef59f86a9ee2a4f369b2f4acbe7ea1bf0361e4acab98c26e1890e",
+     "compiled_sha256": "fec5398f78bef59f86a9ee2a4f369b2f4acbe7ea1bf0361e4acab98c26e1890e"
+    },
+    {
+     "destination": "source/pc1640_mister_dsp_loader.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_dsp_loader.sv",
+     "source_sha256": "63437b5ef3b73698982fa42b4bbd606493c1b0e825a862cc2a052dfc6bcc3038",
+     "compiled_sha256": "63437b5ef3b73698982fa42b4bbd606493c1b0e825a862cc2a052dfc6bcc3038"
+    },
+    {
+     "destination": "source/pc1640_mister_sound_blaster.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_sound_blaster.sv",
+     "source_sha256": "70e0696610fdeb5703d12f252e1501ee26a5e35462dacdbd0c8cc775cfb6f10c",
+     "compiled_sha256": "70e0696610fdeb5703d12f252e1501ee26a5e35462dacdbd0c8cc775cfb6f10c"
+    },
+    {
+     "destination": "source/pc1640_mister_mpu401.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_mpu401.sv",
+     "source_sha256": "e0cbbc880d5f02343b91e6c9aee3d5f383a53db00e9ece8a86acc19439f42ea1",
+     "compiled_sha256": "e0cbbc880d5f02343b91e6c9aee3d5f383a53db00e9ece8a86acc19439f42ea1"
+    },
+    {
+     "destination": "source/palim_mpu401_uart.sv",
+     "kind": "component",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_mpu401_uart.sv",
+     "source_sha256": "2d95b8221d04170d24cbdf8c0b4759d2a0cd08e460e635012bfbc9aa8f44243b",
+     "compiled_sha256": "2d95b8221d04170d24cbdf8c0b4759d2a0cd08e460e635012bfbc9aa8f44243b"
+    },
+    {
+     "destination": "source/sb_card_mcu.sv",
+     "kind": "component",
+     "source": "vendor/palimSoundBlaster/rtl/card/sb_card_mcu.sv",
+     "source_sha256": "e3a93ed9b98cbfa5836da799db04fec9bb11a7389d2063758a3935069a907669",
+     "compiled_sha256": "e3a93ed9b98cbfa5836da799db04fec9bb11a7389d2063758a3935069a907669"
+    },
+    {
+     "destination": "source/sb_card_bridge.sv",
+     "kind": "component",
+     "source": "vendor/palimSoundBlaster/rtl/card/sb_card_bridge.sv",
+     "source_sha256": "9b8bd2a7032b2bfb3765f305844082318fac6dec66d4462271b68cead66df596",
+     "compiled_sha256": "9b8bd2a7032b2bfb3765f305844082318fac6dec66d4462271b68cead66df596"
+    },
+    {
+     "destination": "source/sb_mcu_iram.sv",
+     "kind": "component",
+     "source": "vendor/palimSoundBlaster/rtl/mcu/sb_mcu_iram.sv",
+     "source_sha256": "a3de49a061519c7c47f84b8983959cedfdf028f7f14237f24641411066093402",
+     "compiled_sha256": "a3de49a061519c7c47f84b8983959cedfdf028f7f14237f24641411066093402"
+    },
+    {
+     "destination": "source/sb_firmware_store.sv",
+     "kind": "component",
+     "source": "vendor/palimSoundBlaster/rtl/mcu/sb_firmware_store.sv",
+     "source_sha256": "90e8c8b2f14da48ac3389408b3dd049d98bb8110ca5fb0334e662aa5ca23a1bc",
+     "compiled_sha256": "90e8c8b2f14da48ac3389408b3dd049d98bb8110ca5fb0334e662aa5ca23a1bc"
+    },
+    {
+     "destination": "source/jt8051.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051.v",
+     "source_sha256": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+     "compiled_sha256": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429"
+    },
+    {
+     "destination": "source/jt8051_alu.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_alu.v",
+     "source_sha256": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+     "compiled_sha256": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e"
+    },
+    {
+     "destination": "source/jt8051_ctrl.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_ctrl.v",
+     "source_sha256": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+     "compiled_sha256": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af"
+    },
+    {
+     "destination": "source/jt8051_periph.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_periph.v",
+     "source_sha256": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+     "compiled_sha256": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf"
+    },
+    {
+     "destination": "source/jt8051_regs.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_regs.v",
+     "source_sha256": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+     "compiled_sha256": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21"
+    },
+    {
+     "destination": "source/jt8051_serial.v",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_serial.v",
+     "source_sha256": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+     "compiled_sha256": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869"
+    },
+    {
+     "destination": "source/jt8051.vh",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051.vh",
+     "source_sha256": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+     "compiled_sha256": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08"
+    },
+    {
+     "destination": "source/jt8051_param.vh",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051_param.vh",
+     "source_sha256": "61cc3d99d56ffd7f59bd9b8646864f6994ee97b34d24976a16fc311d9dcf65a9",
+     "compiled_sha256": "61cc3d99d56ffd7f59bd9b8646864f6994ee97b34d24976a16fc311d9dcf65a9"
+    },
+    {
+     "destination": "jt8051.uc",
+     "kind": "source",
+     "source": "rtl/jt8051/jt8051.uc",
+     "source_sha256": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df",
+     "compiled_sha256": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+    },
+    {
+     "destination": "source/pc1640_capture_blocks.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_capture_blocks.sv",
+     "source_sha256": "c420df9772883eeb7ee907100ae9fc7eb8b59201b3ee369a740017b74e610a96",
+     "compiled_sha256": "c420df9772883eeb7ee907100ae9fc7eb8b59201b3ee369a740017b74e610a96"
+    },
+    {
+     "destination": "source/pc1640_code_read_ahead.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_code_read_ahead.sv",
+     "source_sha256": "e322b3bfb8e48e1bdf802e2f47e3825365c7227edcf039723fb7c6445bf44a9c",
+     "compiled_sha256": "e322b3bfb8e48e1bdf802e2f47e3825365c7227edcf039723fb7c6445bf44a9c"
+    },
+    {
+     "destination": "source/pc1640_core.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_core.sv",
+     "source_sha256": "9a0a2af62efa5547ecdadf840904383908f3d0be83e1a3704ed44bf408534ca8",
+     "compiled_sha256": "9a0a2af62efa5547ecdadf840904383908f3d0be83e1a3704ed44bf408534ca8"
+    },
+    {
+     "destination": "source/pc1640_ndp_option.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_ndp_option.sv",
+     "source_sha256": "5b55055ee9b81ecbe758c965a1ce237331915fc6e55dd59ea366c5f6d0269df3",
+     "compiled_sha256": "5b55055ee9b81ecbe758c965a1ce237331915fc6e55dd59ea366c5f6d0269df3"
+    },
+    {
+     "destination": "source/pc1640_ndp_socket.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_ndp_socket.sv",
+     "source_sha256": "64cddc3a6cce08a48e36bce5bbbf2b36ef6c2d432caae6c0d265d1f093096bed",
+     "compiled_sha256": "64cddc3a6cce08a48e36bce5bbbf2b36ef6c2d432caae6c0d265d1f093096bed"
+    },
+    {
+     "destination": "source/pc1640_cpu_bus48.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_cpu_bus48.sv",
+     "source_sha256": "5b7e25f5218edf7acbd3fbea1cc9343c0b0ee8d6d1d08949f2267890cecf28f4",
+     "compiled_sha256": "5b7e25f5218edf7acbd3fbea1cc9343c0b0ee8d6d1d08949f2267890cecf28f4"
+    },
+    {
+     "destination": "source/pc1640_dma_bus48.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_dma_bus48.sv",
+     "source_sha256": "f10ca3cb418f96304ffef153258f5394550d903c3af4e111504907b2454d2cef",
+     "compiled_sha256": "f10ca3cb418f96304ffef153258f5394550d903c3af4e111504907b2454d2cef"
+    },
+    {
+     "destination": "source/palim_fdc765.sv",
+     "kind": "source",
+     "source": "vendor/palimPCPeripherals/rtl/chips/palim_fdc765.sv",
+     "source_sha256": "3554677d8ef49522ceb99ab83ae3e8a8bd67febed94e8174efc2faca7d414a4c",
+     "compiled_sha256": "3554677d8ef49522ceb99ab83ae3e8a8bd67febed94e8174efc2faca7d414a4c"
+    },
+    {
+     "destination": "source/pc1640_menu_board.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_menu_board.sv",
+     "source_sha256": "3a7c3192f72ccde9cc89e0f26160fbf058bfcc2bef83627e313280bde5993688",
+     "compiled_sha256": "3a7c3192f72ccde9cc89e0f26160fbf058bfcc2bef83627e313280bde5993688"
+    },
+    {
+     "destination": "source/pc1640_mister.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister.sv",
+     "source_sha256": "aa96eb52a00a2d4e58998488575ca273da8e16fb7a30808049eb05c62e904778",
+     "compiled_sha256": "aa96eb52a00a2d4e58998488575ca273da8e16fb7a30808049eb05c62e904778"
+    },
+    {
+     "destination": "source/pc1640_mister_conf.vh",
+     "kind": "source",
+     "source": "rtl/pc1640_mister_conf.vh",
+     "source_sha256": "b3e84db9a93385299783eee05d312f48af901bb02128efbfc4b03eb6c0cdde43",
+     "compiled_sha256": "b3e84db9a93385299783eee05d312f48af901bb02128efbfc4b03eb6c0cdde43"
+    },
+    {
+     "destination": "source/pc1640_mister_disk.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_disk.sv",
+     "source_sha256": "728a12748e568257e77883c251d261ba2d40b3d97592bb8fb5f60b25fa254f57",
+     "compiled_sha256": "728a12748e568257e77883c251d261ba2d40b3d97592bb8fb5f60b25fa254f57"
+    },
+    {
+     "destination": "source/pc1640_mister_inputs.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_inputs.sv",
+     "source_sha256": "73de9f4efaa54b9d892eb66f7553660670a7293d7fe0267e439f190690caa900",
+     "compiled_sha256": "73de9f4efaa54b9d892eb66f7553660670a7293d7fe0267e439f190690caa900"
+    },
+    {
+     "destination": "source/pc1640_mister_loader.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_loader.sv",
+     "source_sha256": "b224bbf36ea46057e5fa902fbee3a3f1c3b0fe10e01a3698d6479c2155a538ad",
+     "compiled_sha256": "b224bbf36ea46057e5fa902fbee3a3f1c3b0fe10e01a3698d6479c2155a538ad"
+    },
+    {
+     "destination": "source/pc1640_mister_pll.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_pll.sv",
+     "source_sha256": "d996d179b0fa8436222e996d0cbc275f563a0ded321d607f75d1e7ba1d1cb8b0",
+     "compiled_sha256": "d996d179b0fa8436222e996d0cbc275f563a0ded321d607f75d1e7ba1d1cb8b0"
+    },
+    {
+     "destination": "source/pc1640_mister_sdram_phy.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_sdram_phy.sv",
+     "source_sha256": "daac08f23ed71af2a28d2a53ac5b0bedd4ae52512d158c83655e60ee7e0997cf",
+     "compiled_sha256": "daac08f23ed71af2a28d2a53ac5b0bedd4ae52512d158c83655e60ee7e0997cf"
+    },
+    {
+     "destination": "source/pc1640_mister_service.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_service.sv",
+     "source_sha256": "dda2ccb691e635c5579fb4203aae025b13ff76f6aa0aae64ec829ec82172ac70",
+     "compiled_sha256": "dda2ccb691e635c5579fb4203aae025b13ff76f6aa0aae64ec829ec82172ac70"
+    },
+    {
+     "destination": "source/pc1640_mister_startup.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_startup.sv",
+     "source_sha256": "4990d9506a26ea391b276beabe1ba5e6c35c19dde6634d8fa10ff146f5fc01d1",
+     "compiled_sha256": "4990d9506a26ea391b276beabe1ba5e6c35c19dde6634d8fa10ff146f5fc01d1"
+    },
+    {
+     "destination": "source/pc1640_mister_video_rate.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_video_rate.sv",
+     "source_sha256": "6956dcc3a916f067cf28d66c162a3cee2f047531e68659c5724e5d7cece04f91",
+     "compiled_sha256": "6956dcc3a916f067cf28d66c162a3cee2f047531e68659c5724e5d7cece04f91"
+    },
+    {
+     "destination": "source/pc1640_monitor_colour.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_monitor_colour.sv",
+     "source_sha256": "77d6dcb792cc23a31eba9d704a508b3798975874181d993992f67eb46cd0cb3c",
+     "compiled_sha256": "77d6dcb792cc23a31eba9d704a508b3798975874181d993992f67eb46cd0cb3c"
+    },
+    {
+     "destination": "source/pc1640_output.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output.sv",
+     "source_sha256": "a774bed4491a0c8e9ff11f51e550c4b599aa29660e1b30b3985f0e7ccea526c2",
+     "compiled_sha256": "a774bed4491a0c8e9ff11f51e550c4b599aa29660e1b30b3985f0e7ccea526c2"
+    },
+    {
+     "destination": "source/pc1640_output_capture.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_capture.sv",
+     "source_sha256": "61bf8503d131c63b7cb2c9759878ecd70391efdd8458d1a3e2cca82da39cb4cb",
+     "compiled_sha256": "61bf8503d131c63b7cb2c9759878ecd70391efdd8458d1a3e2cca82da39cb4cb"
+    },
+    {
+     "destination": "source/pc1640_output_line_ram.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_line_ram.sv",
+     "source_sha256": "266b4a8c355341b075fa33d4196399b645858327fcd4b46ec361805eb609da8e",
+     "compiled_sha256": "266b4a8c355341b075fa33d4196399b645858327fcd4b46ec361805eb609da8e"
+    },
+    {
+     "destination": "source/pc1640_output_osd.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_osd.sv",
+     "source_sha256": "b744378618a67dd4c9dcd315889935419d2e8c0d877c4e6b6f85254a704e8df1",
+     "compiled_sha256": "b744378618a67dd4c9dcd315889935419d2e8c0d877c4e6b6f85254a704e8df1"
+    },
+    {
+     "destination": "source/pc1640_output_reader.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_reader.sv",
+     "source_sha256": "946c6ef6a569906880be1a2178256ff13855cb3b24ae0c8f46de88ded6d756cd",
+     "compiled_sha256": "946c6ef6a569906880be1a2178256ff13855cb3b24ae0c8f46de88ded6d756cd"
+    },
+    {
+     "destination": "source/pc1640_output_timing.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_output_timing.sv",
+     "source_sha256": "c16541e6f8c7779370c7a6e91ba0a87baf866f96508d216d8201a7ff44100562",
+     "compiled_sha256": "c16541e6f8c7779370c7a6e91ba0a87baf866f96508d216d8201a7ff44100562"
+    },
+    {
+     "destination": "source/pc1640_parallel.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_parallel.sv",
+     "source_sha256": "4b12a8a9286856ca59406ac8325c018b2e789408636ee9004bcb456d8b0f7faf",
+     "compiled_sha256": "4b12a8a9286856ca59406ac8325c018b2e789408636ee9004bcb456d8b0f7faf"
+    },
+    {
+     "destination": "source/pc1640_parity_memory.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_parity_memory.sv",
+     "source_sha256": "4ba0f6c21252b3f1cfcfd96a3a0c8cfcfdce8eea2505510923ef7b57c692b666",
+     "compiled_sha256": "4ba0f6c21252b3f1cfcfd96a3a0c8cfcfdce8eea2505510923ef7b57c692b666"
+    },
+    {
+     "destination": "source/pc1640_posted_writes.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_posted_writes.sv",
+     "source_sha256": "093d27309766217e18b83d21c4c245913d20ef5124de47989b091ade45f43b78",
+     "compiled_sha256": "093d27309766217e18b83d21c4c245913d20ef5124de47989b091ade45f43b78"
+    },
+    {
+     "destination": "source/pc1640_sdram_core.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_core.sv",
+     "source_sha256": "e41475a31fd70653a696c2973c69717eff76944d37af3f68ea7f59036e00f8c8",
+     "compiled_sha256": "e41475a31fd70653a696c2973c69717eff76944d37af3f68ea7f59036e00f8c8"
+    },
+    {
+     "destination": "source/pc1640_sdram_output_bus.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_output_bus.sv",
+     "source_sha256": "481b31ec3b8c8540cd0cf53c2d3ac5993dde2605525c9b1283f7c056e9f7239e",
+     "compiled_sha256": "481b31ec3b8c8540cd0cf53c2d3ac5993dde2605525c9b1283f7c056e9f7239e"
+    },
+    {
+     "destination": "source/pc1640_sdram_stream.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_stream.sv",
+     "source_sha256": "9f08b671b77868b1a7935f38c43578f455b388435cc74a80d4efd207d48a58cb",
+     "compiled_sha256": "9f08b671b77868b1a7935f38c43578f455b388435cc74a80d4efd207d48a58cb"
+    },
+    {
+     "destination": "source/pc1640_sdram_stream_bridge.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_sdram_stream_bridge.sv",
+     "source_sha256": "5c4614a8c4d2abb22610625d1ee88ad3a4ccc3a067a960afa836690f473e10e8",
+     "compiled_sha256": "5c4614a8c4d2abb22610625d1ee88ad3a4ccc3a067a960afa836690f473e10e8"
+    },
+    {
+     "destination": "source/pc1640_system_control.sv",
+     "kind": "source",
+     "source": "rtl/pc1640_system_control.sv",
+     "source_sha256": "3d99a054005fa01b4d3ee06e001dbfb0e7cac91cd77f4b55e95824731465e601",
+     "compiled_sha256": "3d99a054005fa01b4d3ee06e001dbfb0e7cac91cd77f4b55e95824731465e601"
+    },
+    {
+     "destination": "sys/alsa.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/alsa.sv",
+     "source_sha256": "74943b658cd3f4adc5b74c72f225fb42b95122a1c5e453df860a4c6a9bf72fc9",
+     "compiled_sha256": "74943b658cd3f4adc5b74c72f225fb42b95122a1c5e453df860a4c6a9bf72fc9"
+    },
+    {
+     "destination": "sys/arcade_video.v",
+     "kind": "source",
+     "source": "boards/mister/sys/arcade_video.v",
+     "source_sha256": "f02e25a8b608577326caacb89af42727373484285c5e27b09227c832fd7b6d52",
+     "compiled_sha256": "f02e25a8b608577326caacb89af42727373484285c5e27b09227c832fd7b6d52"
+    },
+    {
+     "destination": "sys/ascal.vhd",
+     "kind": "source",
+     "source": "boards/mister/sys/ascal.vhd",
+     "source_sha256": "b460748da9c97fdb0efa5949ba55437eb7778112b3d683c39649427ea1a893af",
+     "compiled_sha256": "b460748da9c97fdb0efa5949ba55437eb7778112b3d683c39649427ea1a893af"
+    },
+    {
+     "destination": "sys/audio_out.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/audio_out.sv",
+     "source_sha256": "11aab123cce330e894d3ce9cf18e71460edbee43d3580a76d3bd1d516b3df40c",
+     "compiled_sha256": "11aab123cce330e894d3ce9cf18e71460edbee43d3580a76d3bd1d516b3df40c"
+    },
+    {
+     "destination": "sys/build_id.tcl",
+     "kind": "source",
+     "source": "boards/mister/sys/build_id.tcl",
+     "source_sha256": "dd7c532721f85e0429fbcaa9c034d8e5b95f5d2aaab5692d55f0a639d7e2f846",
+     "compiled_sha256": "dd7c532721f85e0429fbcaa9c034d8e5b95f5d2aaab5692d55f0a639d7e2f846"
+    },
+    {
+     "destination": "sys/ddr_svc.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/ddr_svc.sv",
+     "source_sha256": "cc67cf6aa9ac17f181498f44f86bf05e80189bb13ce70b3cc16657e035abf794",
+     "compiled_sha256": "cc67cf6aa9ac17f181498f44f86bf05e80189bb13ce70b3cc16657e035abf794"
+    },
+    {
+     "destination": "sys/emu_ports.vh",
+     "kind": "source",
+     "source": "boards/mister/sys/emu_ports.vh",
+     "source_sha256": "5452e2b104cc5871357c838523335c1549a578e1275857fc0b0f4b2ff0ff536a",
+     "compiled_sha256": "5452e2b104cc5871357c838523335c1549a578e1275857fc0b0f4b2ff0ff536a"
+    },
+    {
+     "destination": "sys/f2sdram_safe_terminator.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/f2sdram_safe_terminator.sv",
+     "source_sha256": "9fbc58e82fb971fae0ba607ae72f5b3c5010293edddf3766960dde6bc7554a81",
+     "compiled_sha256": "9fbc58e82fb971fae0ba607ae72f5b3c5010293edddf3766960dde6bc7554a81"
+    },
+    {
+     "destination": "sys/gamma_corr.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/gamma_corr.sv",
+     "source_sha256": "2754944c6fe05d921374d1fecc26621782520b3bc6fbf600ca561e9f37c7af88",
+     "compiled_sha256": "2754944c6fe05d921374d1fecc26621782520b3bc6fbf600ca561e9f37c7af88"
+    },
+    {
+     "destination": "sys/hps_io.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/hps_io.sv",
+     "source_sha256": "f4a085fc23bdcefb57c600866a39a448c749cd3c93910f7005316e8df9019bec",
+     "compiled_sha256": "f4a085fc23bdcefb57c600866a39a448c749cd3c93910f7005316e8df9019bec"
+    },
+    {
+     "destination": "sys/hq2x.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/hq2x.sv",
+     "source_sha256": "2146b69cf63c26a4b41407e9ac1b4462db4d7e3ea6d8a99f31ba12712d68f975",
+     "compiled_sha256": "2146b69cf63c26a4b41407e9ac1b4462db4d7e3ea6d8a99f31ba12712d68f975"
+    },
+    {
+     "destination": "sys/i2c.v",
+     "kind": "source",
+     "source": "boards/mister/sys/i2c.v",
+     "source_sha256": "7c0e0a749afc38dd04ec1b68c104e6ccfecf60fa0307a6b2acd49b79c7136d8f",
+     "compiled_sha256": "7c0e0a749afc38dd04ec1b68c104e6ccfecf60fa0307a6b2acd49b79c7136d8f"
+    },
+    {
+     "destination": "sys/i2s.v",
+     "kind": "source",
+     "source": "boards/mister/sys/i2s.v",
+     "source_sha256": "927d2aea6797fb837f383e5e8a3259609e132ed24883127240ab21601f467efa",
+     "compiled_sha256": "927d2aea6797fb837f383e5e8a3259609e132ed24883127240ab21601f467efa"
+    },
+    {
+     "destination": "sys/iir_filter.v",
+     "kind": "source",
+     "source": "boards/mister/sys/iir_filter.v",
+     "source_sha256": "c860abb26b2e79c9966a4e7edab53f8c6e7fb6e73892257e527611daee5e8b35",
+     "compiled_sha256": "c860abb26b2e79c9966a4e7edab53f8c6e7fb6e73892257e527611daee5e8b35"
+    },
+    {
+     "destination": "sys/ltc2308.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/ltc2308.sv",
+     "source_sha256": "825fa1197c8e9f31c19c2fef1b01693133fb7df3cfb2dd831f2848a98fc6899c",
+     "compiled_sha256": "825fa1197c8e9f31c19c2fef1b01693133fb7df3cfb2dd831f2848a98fc6899c"
+    },
+    {
+     "destination": "sys/math.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/math.sv",
+     "source_sha256": "74d7501a41886b0990cae4815b2583867bee1e0af9baebfae09d0581b30f96b3",
+     "compiled_sha256": "74d7501a41886b0990cae4815b2583867bee1e0af9baebfae09d0581b30f96b3"
+    },
+    {
+     "destination": "sys/mcp23009.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/mcp23009.sv",
+     "source_sha256": "8a84df1f962b3f5490ef3f86222114a5762ae036937153b42700d9c65e228342",
+     "compiled_sha256": "8a84df1f962b3f5490ef3f86222114a5762ae036937153b42700d9c65e228342"
+    },
+    {
+     "destination": "sys/mt32pi.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/mt32pi.sv",
+     "source_sha256": "298147936fd96f5c80c33c1566d6c807f7937eb6b0205a64ca2e4c77df8c60b0",
+     "compiled_sha256": "298147936fd96f5c80c33c1566d6c807f7937eb6b0205a64ca2e4c77df8c60b0"
+    },
+    {
+     "destination": "sys/osd.v",
+     "kind": "source",
+     "source": "boards/mister/sys/osd.v",
+     "source_sha256": "3d544d9ed6e3e39b49ec814dff884176e7f6a052e4a5693a9c5f0e6005e9d83e",
+     "compiled_sha256": "3d544d9ed6e3e39b49ec814dff884176e7f6a052e4a5693a9c5f0e6005e9d83e"
+    },
+    {
+     "destination": "sys/pc1640-framework.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pc1640-framework.qip",
+     "source_sha256": "8212d41addb2b601f0883204f8522c51ddf425c01f8c9065a193971ad4d769ed",
+     "compiled_sha256": "8212d41addb2b601f0883204f8522c51ddf425c01f8c9065a193971ad4d769ed"
+    },
+    {
+     "destination": "sys/pc1640-sys.tcl",
+     "kind": "source",
+     "source": "boards/mister/sys/pc1640-sys.tcl",
+     "source_sha256": "4a056e58e8ae0cbe44d923d8453c9d21d66b5b7e0ab383c3c359a0c43b1983a3",
+     "compiled_sha256": "4a056e58e8ae0cbe44d923d8453c9d21d66b5b7e0ab383c3c359a0c43b1983a3"
+    },
+    {
+     "destination": "sys/pll.13.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll.13.qip",
+     "source_sha256": "f25f58e7c0290583f33ee0fdd729a4470cc69312686f0f1ecb95c61115d61cec",
+     "compiled_sha256": "f25f58e7c0290583f33ee0fdd729a4470cc69312686f0f1ecb95c61115d61cec"
+    },
+    {
+     "destination": "sys/pll_audio.13.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_audio.13.qip",
+     "source_sha256": "60edce734c54e4b9f9d56f078bc797841e52c6817f4d27e0cfe77db5d77b2596",
+     "compiled_sha256": "60edce734c54e4b9f9d56f078bc797841e52c6817f4d27e0cfe77db5d77b2596"
+    },
+    {
+     "destination": "sys/pll_audio.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_audio.qip",
+     "source_sha256": "278496eefe70d18f6b3ccf624c3a4595ccca74a9a6740eb4520200f1e929a236",
+     "compiled_sha256": "278496eefe70d18f6b3ccf624c3a4595ccca74a9a6740eb4520200f1e929a236"
+    },
+    {
+     "destination": "sys/pll_audio.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_audio.v",
+     "source_sha256": "82118b01e3c3ba8bed269b9eed7cf06bf6af69e028e40f2c4c184de0d7b9f227",
+     "compiled_sha256": "82118b01e3c3ba8bed269b9eed7cf06bf6af69e028e40f2c4c184de0d7b9f227"
+    },
+    {
+     "destination": "sys/pll_audio/pll_audio_0002.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_audio/pll_audio_0002.qip",
+     "source_sha256": "4cedd5394006286e0be61acdcbb6455f35cdf5c1488f4eb4a76b60e20eb43fb8",
+     "compiled_sha256": "4cedd5394006286e0be61acdcbb6455f35cdf5c1488f4eb4a76b60e20eb43fb8"
+    },
+    {
+     "destination": "sys/pll_audio/pll_audio_0002.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_audio/pll_audio_0002.v",
+     "source_sha256": "8625d01bb2581a56358afe4380e539524a1c8bc7661b97a8b1c94216ac19984d",
+     "compiled_sha256": "8625d01bb2581a56358afe4380e539524a1c8bc7661b97a8b1c94216ac19984d"
+    },
+    {
+     "destination": "sys/pll_cfg.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_cfg.qip",
+     "source_sha256": "7c1573f321012132479272242434d02058b1bcfe8d89843130ef11173a901eae",
+     "compiled_sha256": "7c1573f321012132479272242434d02058b1bcfe8d89843130ef11173a901eae"
+    },
+    {
+     "destination": "sys/pll_cfg/altera_pll_reconfig_core.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_cfg/altera_pll_reconfig_core.v",
+     "source_sha256": "ec126715f09d512cae28101ba48f286079e8852d665ac30ce9fd3edbb10607d3",
+     "compiled_sha256": "ec126715f09d512cae28101ba48f286079e8852d665ac30ce9fd3edbb10607d3"
+    },
+    {
+     "destination": "sys/pll_cfg/altera_pll_reconfig_top.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_cfg/altera_pll_reconfig_top.v",
+     "source_sha256": "81134703e17a0e60bc6928dcbb8e5b13491b0293ee401649cdb1c22df01dc1bd",
+     "compiled_sha256": "81134703e17a0e60bc6928dcbb8e5b13491b0293ee401649cdb1c22df01dc1bd"
+    },
+    {
+     "destination": "sys/pll_cfg/pll_cfg.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_cfg/pll_cfg.v",
+     "source_sha256": "89750669762947128e105736d82384587f1cf8ac2f9965090e483c20f7624d59",
+     "compiled_sha256": "89750669762947128e105736d82384587f1cf8ac2f9965090e483c20f7624d59"
+    },
+    {
+     "destination": "sys/pll_cfg/pll_cfg_hdmi.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_cfg/pll_cfg_hdmi.v",
+     "source_sha256": "d3874dda124af03656054fa1ae1ee70f1a4d3cea6d4670795a5168325bb6760a",
+     "compiled_sha256": "d3874dda124af03656054fa1ae1ee70f1a4d3cea6d4670795a5168325bb6760a"
+    },
+    {
+     "destination": "sys/pll_hdmi.13.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi.13.qip",
+     "source_sha256": "625df824716313233400454bc1142615fb3a234a494225691c8a554753b1731b",
+     "compiled_sha256": "625df824716313233400454bc1142615fb3a234a494225691c8a554753b1731b"
+    },
+    {
+     "destination": "sys/pll_hdmi.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi.qip",
+     "source_sha256": "5571604010bf98858a0797a2286d2389e105d32a97b42508865b02ba4237dd0d",
+     "compiled_sha256": "5571604010bf98858a0797a2286d2389e105d32a97b42508865b02ba4237dd0d"
+    },
+    {
+     "destination": "sys/pll_hdmi.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi.v",
+     "source_sha256": "327d94e5e5d6568bcc4489ee279f752969f18aa62af088649ad27f34fa476617",
+     "compiled_sha256": "327d94e5e5d6568bcc4489ee279f752969f18aa62af088649ad27f34fa476617"
+    },
+    {
+     "destination": "sys/pll_hdmi/pll_hdmi_0002.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi/pll_hdmi_0002.qip",
+     "source_sha256": "de648286a832ee72839dd6abb444231a4238d32b2c26f29426399d2221d7bf5b",
+     "compiled_sha256": "de648286a832ee72839dd6abb444231a4238d32b2c26f29426399d2221d7bf5b"
+    },
+    {
+     "destination": "sys/pll_hdmi/pll_hdmi_0002.v",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi/pll_hdmi_0002.v",
+     "source_sha256": "45ec17829bf7a119136c8a5a9df98b59a87178a6e9ae71658a0e00bca91058b6",
+     "compiled_sha256": "45ec17829bf7a119136c8a5a9df98b59a87178a6e9ae71658a0e00bca91058b6"
+    },
+    {
+     "destination": "sys/pll_hdmi_adj.vhd",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_hdmi_adj.vhd",
+     "source_sha256": "ae18c82eef2f6b9c7783c68ac272d03f570eb1bdaddce14a1908c351da51a71b",
+     "compiled_sha256": "ae18c82eef2f6b9c7783c68ac272d03f570eb1bdaddce14a1908c351da51a71b"
+    },
+    {
+     "destination": "sys/pll_q13.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_q13.qip",
+     "source_sha256": "c2b9c95a49d9b1100b0640bbdeea1acff845b0a8cbc11a7259c0913d2c61cfa8",
+     "compiled_sha256": "c2b9c95a49d9b1100b0640bbdeea1acff845b0a8cbc11a7259c0913d2c61cfa8"
+    },
+    {
+     "destination": "sys/pll_q17.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_q17.qip",
+     "source_sha256": "7139faf33ae28066e805f290b15401eddb092d4b7d31b529a3ce1f0213fbc90a",
+     "compiled_sha256": "7139faf33ae28066e805f290b15401eddb092d4b7d31b529a3ce1f0213fbc90a"
+    },
+    {
+     "destination": "sys/pll_q21.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/pll_q21.qip",
+     "source_sha256": "7139faf33ae28066e805f290b15401eddb092d4b7d31b529a3ce1f0213fbc90a",
+     "compiled_sha256": "7139faf33ae28066e805f290b15401eddb092d4b7d31b529a3ce1f0213fbc90a"
+    },
+    {
+     "destination": "sys/scandoubler.v",
+     "kind": "source",
+     "source": "boards/mister/sys/scandoubler.v",
+     "source_sha256": "d36181c5fde9df0a504c547e23f60bcf201420052ada2682f081b00fd9485e6b",
+     "compiled_sha256": "d36181c5fde9df0a504c547e23f60bcf201420052ada2682f081b00fd9485e6b"
+    },
+    {
+     "destination": "sys/scanlines.v",
+     "kind": "source",
+     "source": "boards/mister/sys/scanlines.v",
+     "source_sha256": "1fc7ac5359fd224a3fc06388f7671e07bf57cf6a39f35803a265661c56c564d4",
+     "compiled_sha256": "1fc7ac5359fd224a3fc06388f7671e07bf57cf6a39f35803a265661c56c564d4"
+    },
+    {
+     "destination": "sys/sd_card.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/sd_card.sv",
+     "source_sha256": "51cf295f90f54bcab70a4c3f5176d6be80fdf2379e4351cb0def98c0273aeef3",
+     "compiled_sha256": "51cf295f90f54bcab70a4c3f5176d6be80fdf2379e4351cb0def98c0273aeef3"
+    },
+    {
+     "destination": "sys/shadowmask.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/shadowmask.sv",
+     "source_sha256": "88429d137b4ce9f6538a052f03d874604f46decf6d69b3fc824cc795efcf3193",
+     "compiled_sha256": "88429d137b4ce9f6538a052f03d874604f46decf6d69b3fc824cc795efcf3193"
+    },
+    {
+     "destination": "sys/sigma_delta_dac.v",
+     "kind": "source",
+     "source": "boards/mister/sys/sigma_delta_dac.v",
+     "source_sha256": "352d31dd185bce14d9d1e8a4999fbb5f2b5b2e42b048bdc9f4b828119cc5127a",
+     "compiled_sha256": "352d31dd185bce14d9d1e8a4999fbb5f2b5b2e42b048bdc9f4b828119cc5127a"
+    },
+    {
+     "destination": "sys/spdif.v",
+     "kind": "source",
+     "source": "boards/mister/sys/spdif.v",
+     "source_sha256": "a617bba332c4611caf81ba585b8f6828c7899aec5f81664a870f10419cb9b451",
+     "compiled_sha256": "a617bba332c4611caf81ba585b8f6828c7899aec5f81664a870f10419cb9b451"
+    },
+    {
+     "destination": "sys/sys.qip",
+     "kind": "source",
+     "source": "boards/mister/sys/sys.qip",
+     "source_sha256": "246a7032e993b5e0591d22122921fd919e55dc49441fe6b2ee2b80e98fd40f84",
+     "compiled_sha256": "246a7032e993b5e0591d22122921fd919e55dc49441fe6b2ee2b80e98fd40f84"
+    },
+    {
+     "destination": "sys/sys.tcl",
+     "kind": "source",
+     "source": "boards/mister/sys/sys.tcl",
+     "source_sha256": "e4ad5a953e19957cbc808d9b74b1735700610f5c79f535a5f9505666f0f3cda9",
+     "compiled_sha256": "e4ad5a953e19957cbc808d9b74b1735700610f5c79f535a5f9505666f0f3cda9"
+    },
+    {
+     "destination": "sys/sys_analog.tcl",
+     "kind": "source",
+     "source": "boards/mister/sys/sys_analog.tcl",
+     "source_sha256": "d3f2d43985583730225568a40dff5df835dccbe6d3d66f3f2ae28cee511273cc",
+     "compiled_sha256": "d3f2d43985583730225568a40dff5df835dccbe6d3d66f3f2ae28cee511273cc"
+    },
+    {
+     "destination": "sys/sys_dual_sdram.tcl",
+     "kind": "source",
+     "source": "boards/mister/sys/sys_dual_sdram.tcl",
+     "source_sha256": "826581b99447dd032deeaf21dc92b149a2a264d78b5c7ec3b366328751ad5c7f",
+     "compiled_sha256": "826581b99447dd032deeaf21dc92b149a2a264d78b5c7ec3b366328751ad5c7f"
+    },
+    {
+     "destination": "sys/sys_top.sdc",
+     "kind": "source",
+     "source": "boards/mister/sys/sys_top.sdc",
+     "source_sha256": "e1dffc544a3732619532fc97c129bb1dc98bf6fba9113319080c52530d37b7ec",
+     "compiled_sha256": "e1dffc544a3732619532fc97c129bb1dc98bf6fba9113319080c52530d37b7ec"
+    },
+    {
+     "destination": "sys/sys_top.v",
+     "kind": "source",
+     "source": "boards/mister/sys/sys_top.v",
+     "source_sha256": "3e8f104f3aeb829e772d3b6a124bd426c2600fe29cd0e6e104869ce7cf3afe90",
+     "compiled_sha256": "3e8f104f3aeb829e772d3b6a124bd426c2600fe29cd0e6e104869ce7cf3afe90"
+    },
+    {
+     "destination": "sys/sysmem.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/sysmem.sv",
+     "source_sha256": "9f8cf78563cc31beb7dfc6d7048c51ba536ff4f1f9f640b4ff9f8d574456c94e",
+     "compiled_sha256": "9f8cf78563cc31beb7dfc6d7048c51ba536ff4f1f9f640b4ff9f8d574456c94e"
+    },
+    {
+     "destination": "sys/vga_out.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/vga_out.sv",
+     "source_sha256": "02a533c3dfd547afddea2946019ecc79bbe9c27bb6128c0999fa5fc9e78f8108",
+     "compiled_sha256": "02a533c3dfd547afddea2946019ecc79bbe9c27bb6128c0999fa5fc9e78f8108"
+    },
+    {
+     "destination": "sys/video_cleaner.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/video_cleaner.sv",
+     "source_sha256": "1dc01d4003fa37de57b794cf8ce3660a5137253d165279c94246c6c0de633380",
+     "compiled_sha256": "1dc01d4003fa37de57b794cf8ce3660a5137253d165279c94246c6c0de633380"
+    },
+    {
+     "destination": "sys/video_freak.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/video_freak.sv",
+     "source_sha256": "1c331bd8aee90bd722e8d9e400a8305de73392cb00cae256b8fb710e4fc2d478",
+     "compiled_sha256": "1c331bd8aee90bd722e8d9e400a8305de73392cb00cae256b8fb710e4fc2d478"
+    },
+    {
+     "destination": "sys/video_freezer.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/video_freezer.sv",
+     "source_sha256": "f016d25480a8492744265f8da8164d50b01da09477f0101d0a212af65f96072f",
+     "compiled_sha256": "f016d25480a8492744265f8da8164d50b01da09477f0101d0a212af65f96072f"
+    },
+    {
+     "destination": "sys/video_mixer.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/video_mixer.sv",
+     "source_sha256": "ca02e63c3e61d8a8c817fa10008a7a9873eb34a40ab89e2e2a596c590f9f0cf9",
+     "compiled_sha256": "ca02e63c3e61d8a8c817fa10008a7a9873eb34a40ab89e2e2a596c590f9f0cf9"
+    },
+    {
+     "destination": "sys/yc_out.sv",
+     "kind": "source",
+     "source": "boards/mister/sys/yc_out.sv",
+     "source_sha256": "8780932bb6c2c068d2f2b1d907db650221590db7e17fc5432343132b5e403b19",
+     "compiled_sha256": "8780932bb6c2c068d2f2b1d907db650221590db7e17fc5432343132b5e403b19"
+    },
+    {
+     "destination": "source/pc1640_about.vh",
+     "kind": "source",
+     "source": "rtl/pc1640_about.vh",
+     "source_sha256": "8574a825f3251f04201ee3afd301b7cc8a09d754afc6ae32d17d3295d14862b3",
+     "compiled_sha256": "8574a825f3251f04201ee3afd301b7cc8a09d754afc6ae32d17d3295d14862b3"
+    },
+    {
+     "destination": "source/pc1640_mister_video_cross.sv",
+     "kind": "source",
+     "source": "boards/mister/source/pc1640_mister_video_cross.sv",
+     "source_sha256": "7f3f356646590ab1ab5e84f9e7e915208fd7fe5c161283f3dee5324171601057",
+     "compiled_sha256": "7f3f356646590ab1ab5e84f9e7e915208fd7fe5c161283f3dee5324171601057"
+    }
+   ],
+   "project": "PC1640",
+   "timing_script": "source/pc1640-mister-timing.tcl",
+   "bitstream": "output_files/PC1640.rbf"
+  }
+ }
+}

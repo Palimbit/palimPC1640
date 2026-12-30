@@ -1,0 +1,26 @@
+{
+  "schema": "pc1640-code-ahead-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "78834513dc8e1428dd2f0ebba16392c7739015be",
+  "PC1512_source_revision": "243bd0595fef8059de13aa4de94993300702a27d",
+  "PC1512_source_profile": "build/floppy-formats-20261030/profile/pc1512_code_read_ahead.sv",
+  "PC1512_original_sha256": "257df80a0cc37392ce3a671d5961ed870cefe23a49c043338caa2b1d2f2fe68c",
+  "license": "MIT",
+  "copyright": "Copyright(c)2026 PC1512 FPGA contributors; root LICENSE retained",
+  "adaptation": [
+    "Predictor algorithm unchanged except module name; conventional640KiB fixed.",
+    "Interpose below existing global parity/cache backing instead of inside CPU adapter; only native RAM code misses seed next32bit word.",
+    "Use the existing4KiB synchronous tag/data write port, with demand/scrub/write/read-lookup collision priority; accepted global writes cancel stale pending fill.",
+    "Export physical code-cycle and ALE event from adapter explicitly; no cross-hierarchy synthesis references.",
+    "DMA/loader/warm abort cancel speculation and sys_busy holds handover until accepted memory traffic drains.",
+    "No extra cache capacity or CPU/clock/microcode changes; no read READY reservation."
+  ],
+  "units": "Real cache/predictor with old-at-accept response model; actual CPU RAM self-modifying code and odd word stores; passive journal spec tagging with exact negative controls",
+  "physical_tested": false,
+  "source_sha256": {
+    "rtl/system/pc1640_code_read_ahead.sv": "98cd16bd73f3b659f2933e2a6ecc503b1e576149f609711253d333034f00f6ba",
+    "rtl/system/pc1640_parity_memory.sv": "b6bedd7853752078c5a4a1b19eed35a03893f5076e356079f86411bec0960bcd",
+    "rtl/system/pc1640_cpu_bus48.sv": "0dcefd2e1b99266f3411ee5e25a26efdaac74898a5c516190595571a67eabafb",
+    "rtl/system/pc1640_core.sv": "a16e4bf7c9f36cb7585bd6d5fa1534e4c7e724d3b51c13cfd031358ca867eca0"
+  }
+}

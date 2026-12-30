@@ -1,0 +1,10 @@
+{
+  "source": "owned local fpgaMach/rtl/platform",
+  "date": "2026-10-26",
+  "scope": "MiSTer input serialization and SDRAM module wiring only; no machine/CPU source imported",
+  "license": "GPL-3.0-or-later per file",
+  "files_sha256": {
+    "mister_key_stream.sv": "de7f6a880271c5a589045449a585966b98c5a0b8f7efc50d3f982dcfc0548fde",
+    "mister_sdram_pins.sv": "e1670bc07569735f899de0023a2931ded7759f0fb528e868d169b1a2a4bc55db"
+  }
+}

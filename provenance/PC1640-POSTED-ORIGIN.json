@@ -1,0 +1,33 @@
+{
+  "schema": "pc1640-posted-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "74b04b5c03e95a7c420ad14f06485e7f61bed7aa",
+  "source_revision": "243bd0595fef8059de13aa4de94993300702a27d",
+  "source_profile": "build/floppy-formats-20261030/profile",
+  "source_sha256": {
+    "pc1512_posted_writes.sv": "46d84cb322640365c13ea665031193ab5f74476078775ac613d6dc73caa5e9e0",
+    "pc1512_posted_cpu_bus48.sv": "0d2e6263a520260faf49dd97d211fccc4b0f869c16df7e518ff72f939c751d26"
+  },
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 PC1512 FPGA contributors",
+  "license_notice": "Root LICENSE retained unchanged",
+  "adaptation": [
+    "pc1512_posted_writes renamed to pc1640_posted_writes; algorithm unchanged.",
+    "Native AMWC capture and exclusive T1 write credit adapted from posted CPU wrapper into existing PC1640 bridge, preserving T1 RAM/ROS cache handling and VRAM144 timing.",
+    "CPU reads and all device cycles fence behind captured writes; DMA mux and loader mode wait for full drain.",
+    "CPU reset also waits for deferred loader exit; adversarial real-core unit and exact negative control demonstrate why."
+  ],
+  "not_adapted": [
+    "PC1512 VDU map/timing",
+    "8KiB read cache",
+    "next-code-word speculative prefetch",
+    "bounded-backend early read READY reservation"
+  ],
+  "configuration": "CPU8/cache4KiB/SDRAM96/TV200/noParity/VRAM144/realRAMT1",
+  "physical_tested": false,
+  "source_sha256_current": {
+    "rtl/system/pc1640_cpu_bus48.sv": "cee8d7925b7a1b289b29c86fcd2aacb8d5a57c89a44a66fc319c1ef83422479e",
+    "rtl/system/pc1640_core.sv": "7a9d4e4c0bd6c0057f0624bac15901973d3502356bad3dcebf136f8443140d6b",
+    "rtl/system/pc1640_posted_writes.sv": "792c552f6888daceb2e46dd311541a33e888cef11461265ec3737aab72f7fca6"
+  }
+}

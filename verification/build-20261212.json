@@ -1,0 +1,123 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-12",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "manifest_sha256": "76a81ce65c0c5faa8a0951da08082c12d618332a4383f9b90d540f5fe230d45c",
+ "components": {
+  "palim8086": "12d51ec54eaea92e6f3e2ef59ec570a2cb92bcc5",
+  "palimEMS": "dd698d738c250d0c34bc19b1df06c6d65654c2e4",
+  "palimPCPeripherals": "dd02e02b9a8c7b7a9a045eb6c16c598f6a00e223",
+  "palimPEGA1A": "4f45b66dd178f99cc365a1fdf1aca4226057402b",
+  "palimXT-HDC": "b45cbe3a6710f4a04e3dd8be2bdbede0c5cee9f0"
+ },
+ "component_notes": {
+  "palimXT-HDC": "branch cleanroom/controller; the clean-room palim_xt_fixed_disk replaces palim_xt_hdc",
+  "palim8086": "COMPACT_EXECUTION_UNIT=1 on SiDi, 0 on MiSTer"
+ },
+ "sidi": {
+  "device": "EP4CE22F17C8",
+  "seed": 1,
+  "SDRAM_MHz": 96,
+  "logic_elements": 21316,
+  "logic_elements_available": 22320,
+  "registers": 7314,
+  "memory_bits": 428330,
+  "multipliers_9bit": 19,
+  "timing_accepted": true,
+  "every_path_but_SPI_DO_passes": true,
+  "worst_ns_by_corner": {
+   "8_slow_1200mv_85c": {
+    "setup": -1.389,
+    "hold": 0.393,
+    "recovery": 12.012,
+    "removal": 1.734
+   },
+   "8_slow_1200mv_0c": {
+    "setup": -0.854,
+    "hold": 0.37,
+    "recovery": 12.745,
+    "removal": 1.445
+   },
+   "MIN_fast_1200mv_0c": {
+    "setup": 0.981,
+    "hold": 0.124,
+    "recovery": 15.367,
+    "removal": 0.662
+   }
+  },
+  "worst_setup_other_than_SPI_DO_ns": 0.233,
+  "areas_LE": {
+   "palim8086_isolated (compact execution unit)": 5918,
+   "palim_xt_fixed_disk": 1042
+  },
+  "rbf_sha256": "38faa5ce3fb2f87ac4d17ad881fd99e6eb5c8ab2ea978ea5e68024d9ebcdfa8e",
+  "seed_trials": {
+   "note": "Seeds 1, 3 and 7 were fitted with the sources before the interlaced flag was held in a register: 21,323, 21,302 and 21,299 logic elements, all accepted. Only seed 1 was built with the final sources."
+  },
+  "PLLs": {
+   "main": "50 MHz/3 x64 = VCO 576 MHz (K=2): 48 MHz /6 x16/9, 96 MHz x3 /3 x32/9",
+   "video": "27 MHz/1 x40 = VCO 1080 MHz: 40 MHz (C=27), 13.5 MHz (C=80)"
+  }
+ },
+ "mister": {
+  "device": "5CSEBA6U23I7",
+  "seed": 3,
+  "SDRAM_MHz": 48,
+  "ALMs": 23613,
+  "ALMs_available": 41910,
+  "registers": 25852,
+  "RAM_blocks": 106,
+  "DSP_blocks": 52,
+  "timing_passed": true,
+  "worst_ns_by_corner": {
+   "7_slow_1100mv_100c": {
+    "setup": 0.609,
+    "hold": 0.18,
+    "recovery": 3.282,
+    "removal": 1.008
+   },
+   "7_slow_1100mv_-40c": {
+    "setup": 0.491,
+    "hold": 0.157,
+    "recovery": 3.46,
+    "removal": 0.969
+   },
+   "MIN_fast_1100mv_100c": {
+    "setup": 3.172,
+    "hold": 0.04,
+    "recovery": 4.725,
+    "removal": 0.465
+   },
+   "MIN_fast_1100mv_-40c": {
+    "setup": 3.651,
+    "hold": 0.019,
+    "recovery": 5.032,
+    "removal": 0.398
+   }
+  },
+  "areas_ALM": {
+   "palim8086_isolated": 3464.3,
+   "palim_xt_fixed_disk": 433.2,
+   "pc1640_output": 480.1,
+   "pc1640_mister_video_cross": 12.5
+  },
+  "rbf_sha256": "cfa79908c688bbc6f03d5b38f2ed546305ea312feb91298bfe0a24d3f8abd016",
+  "seed_trials": {
+   "note": "Seed 1 with the final sources also passed: 23,310 ALMs, worst setup 0.232 ns, RBF 3294c2714df6859f04ed1a437ce9cdb02313c07e6af08dac7480fa9c4eda200e. Seed 3 has the larger margin and is the delivered build. Seed 3 is set in the staged project only."
+  },
+  "PLLs": {
+   "video": "50 MHz/5 x54 = VCO 540 MHz /10 = 54 MHz CLK_VIDEO, pixel enable every fourth clock (13.5 MHz)"
+  }
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator 5.050 -Wall"
+ },
+ "benches": {
+  "pc1640_output_reader DIVIDE=1": "passed",
+  "pc1640_output_reader DIVIDE=4": "passed",
+  "pc1640_mister_video_cross": "passed"
+ },
+ "physical_tested": false
+}

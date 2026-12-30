@@ -1,0 +1,29 @@
+{
+  "schema": "pc1640-area-20261027-origin-v1",
+  "date": "2026-10-27",
+  "base_commit": "bdf708e7f04f0c208ab0f1276af6b4262a91ae61",
+  "implementation": "Original project RTL algebra/storage optimisation; no new third-party RTL imported.",
+  "license": "MIT for modified project RTL and authored tests; existing CPU bank/source licenses retained.",
+  "peer_review": {
+    "read_only": true,
+    "RTC_already_identical": true,
+    "reviewed_files_sha256": {
+      "rtl/system/pc1512_rtc146818.sv": "bd43b8e44546ee34b7b001c69fb08239ff5c0d9c8a658a193a90d2728a859601",
+      "docs/sidi-expanded-core.md": "42cdc772ac6733121c939261910a0ca5347093ec625c22deb0537c86bf36d9a0",
+      "docs/sidi-expansion-plan.md": "8c44d1745a596b8597f1a4212af09c4ddeb54777f50d5c24fc986f6c5713be2b",
+      "docs/sidi-rtc-area.md": "89f49b09e68aa3924df41a8630416dd67c2369e110e1b1b87cdc8335b043f58a",
+      "docs/sidi-rtc-calendar.md": "e43f06048561e650e74a8b6fedfdc023f5817ce547200ce96dc5c5be1653f151"
+    }
+  },
+  "reference_RTL_sha256": {
+    "rtl/system/pc1640_mist_inputs.sv": "b9c201cfcf0f958b43782f486d7633caf5c12a45a97568dab03413de9bf81c12",
+    "rtl/cpu/pc1512_8086_eu.sv": "96b9b4b1be2bf7a674b9cc753e8db6065f59e098cb349790c3417bfe8d7de4b2",
+    "rtl/system/pc1512_pit_channel.sv": "07a234b232e2f77ecf2f42cae943d30a948b8f4ddc6186d68444f9f4bec29419"
+  },
+  "owner_authorization": "Review other PC1640 parts to recover SiDi logic, consult PC1512 savings, preserve hardware fidelity.",
+  "historical_functions_removed": false,
+  "shared_runtime_dependency": false,
+  "hardware_programmed": false,
+  "reference_SDC_sha256": "961c37f3c9935e80e687e89314ab58a3c93faeeb68186265701e1a7e547145f0",
+  "SDC_correction": "Native six-bit Gray pointers: constrain binary[5] only if Quartus merges equivalent Gray MSB; require all lower Gray bits and six destination bits. Require all20retained LBA bits (RTL high12constant zero) and2unit bits; retain40ns bundle max,0ns min,20/40ns Gray max and10ns skew. No relaxed clock/IO requirement or new false path."
+}

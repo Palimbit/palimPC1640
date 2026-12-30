@@ -1,0 +1,118 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-19",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "MiSTer only: 8087 socket with the palim8087 component (submodule vendor/palim8087, pinned to 6352c4b of the unmerged branch research/fpatan-pc64-general-20261206, GPL-3.0-or-later; parameter profile of its MiSTer integration guide, CPU_8088=0). OSD Machine > 8087: No (default) or Yes, status bit 29, applied while the CPU is in reset like the other board options. SiDi elaborates no socket.",
+ "base_commit": "c2e42c9",
+ "commit": "fdccf73",
+ "manifest_sha256": "e69d23c54ce27753e2f5c355e2618d14b30563749e7277427c99aadf1f785466",
+ "physical_tested": false,
+ "wiring": {
+  "sources": {
+   "TR": "Amstrad PC1640 Technical Reference Manual, section 1 (library transcription pc1640-tr-section1.html)",
+   "SM": "Amstrad PC1640 PC-MD/PC-CD/PC-ECD service manual, PC1640/SD/DD/HD20 chassis schematic diagram, PDF page 35 (printed page 30)",
+   "8086": "Intel 8086 data sheet, RQ/GT0 has priority over RQ/GT1",
+   "8087": "Intel 8087 data sheet pin descriptions, as reviewed for palim8087 (docs/pin-bus.md there); not held in the PC1640 library record"
+  },
+  "decisions": [
+   "8087 (IC119, 8087-2, socket marked OPTION) RQ/GT0 pin 31 to 8086 (IC120) RQ/GT1 pin 30, 2.2k pull-up R113; 8087 RQ/GT1 pin 33 not connected (SM p.35). The 8086 RQ/GT0 pin 31 is NRQGTO to the AMS bus gate array 40039 (IC125) pin 71, the DMA request (SM p.35); RQ/GT0 has priority over RQ/GT1.",
+   "8087 BUSY pin 23 to 8086 TEST pin 23 (SM p.35; TR 1.1: 'The 8087 BUSY output is connected directly to the 8086 NOT TEST input'); 15k R115 on the line, so TEST reads low with the socket empty.",
+   "QS0/QS1 (pins 25/24), READY, RESET and CK8 shared by the 8086 and the 8087; NS2-NS0 (2.2k pull-ups R110-R112), NBHE, A19-A16 and AD15-AD0 shared; the bus gate array 40039 decodes whichever master drives the status lines (SM p.35).",
+   "8087 INT pin 32 is INT87, 12k pull-down R116 (SM p.35). TR 1.6.1: NMI is 'Memory Parity Error and 8087 NDP INT output'; TR 1.6.3: NMI mask at port 0A0h bit 7, disabled after reset. The existing pc1640_system_control takes it as ndp_irq. The gate array that combines INT87 into NMI was not traced on the schematic.",
+   "The 8087 bus cycles go to the same CPU bus adapter (pc1640_cpu_bus48) and RAM read cache with code read-ahead (pc1640_parity_memory) as the 8086's, through ALE, the status lines and the read/write commands of the 8087 slice; its write command also serves as the advanced write command.",
+   "The DMA adapter on RQ/GT0 takes the bus only from a real grant while the 8087 holds it.",
+   "RQ/GT and BUSY from the 8087 are registered on the opposite service clock edge, so they never change at the edge where the 8086 samples them.",
+   "cpu_rise/cpu_fall: registered one service clock ahead from the observed 8 MHz clock (high 2 service clocks, low 4); step_enable 1; one 48 MHz service clock.",
+   "cpu_waiting (8087 slice input, no 8087 pin): set by the slice's wait_decoded, cleared at the next QS first-byte or flush sample."
+  ],
+  "port_A_status_bit": "The 8087-installed bit of Status-1 (PA1) is written by the ROS (TR 1.8.2 and 1.8.4); the core does not force it."
+ },
+ "status_bit": 29,
+ "builds": {
+  "mister": {
+   "device": "5CSEBA6U23I7",
+   "seed": 1,
+   "ALMs": 35137,
+   "registers": 34928,
+   "RAM_blocks": 115,
+   "block_memory_bits": 823779,
+   "DSP_blocks": 53,
+   "timing_passed": true,
+   "worst_ns_by_corner": {
+    "7_slow_1100mv_100c": {
+     "setup": 0.641,
+     "hold": 0.179
+    },
+    "7_slow_1100mv_-40c": {
+     "setup": 0.295,
+     "hold": 0.09
+    },
+    "MIN_fast_1100mv_100c": {
+     "setup": 3.285,
+     "hold": 0.038
+    },
+    "MIN_fast_1100mv_-40c": {
+     "setup": 3.696,
+     "hold": 0.018
+    }
+   },
+   "worst_setup_paths": "ascal HDMI scaler",
+   "worst_hold_path": "palim8086 execution unit math_acc[31] (0.018 ns, fast -40C)",
+   "build_date": "261219",
+   "rbf_sha256": "e106f3600320eb19e398af645bbc96c2c82a120ee1adfeaa903a1b623e407354",
+   "readme_sha256": "afe5ae3ca99729fd0e62f30e7646471742a85e45772058e1b5b129f1c6a2b523",
+   "notes": [
+    "build-20261217-cleanup.json had 26,125 ALM, 28,327 registers and 113 RAM blocks with the same seed: the socket adds about 9,000 ALM and 2 RAM blocks."
+   ]
+  },
+  "sidi": {
+   "device": "EP4CE22F17C8",
+   "seed": 1,
+   "logic_elements": 21372,
+   "registers": 7904,
+   "memory_bits": 443040,
+   "multiplier_9bit": 19,
+   "timing_passed": false,
+   "timing_accepted": true,
+   "worst_ns_by_corner": {
+    "8_slow_1200mv_85c": {
+     "setup": -1.37,
+     "hold": 0.393,
+     "negative_setup_path": "tx_bit -> SPI_DO (accepted exception)"
+    },
+    "8_slow_1200mv_0c": {
+     "setup": -0.836,
+     "hold": 0.371,
+     "negative_setup_path": "tx_bit -> SPI_DO (accepted exception)"
+    },
+    "MIN_fast_1200mv_0c": {
+     "setup": 0.995,
+     "hold": 0.122
+    }
+   },
+   "payload_nets": "2/2 analyses, 45/45 bits",
+   "build_date": "261219",
+   "rbf_sha256": "11ab90ecc8003b5094a6f58a473003be1851c947c99c7f2919d2ebbe7feaeb38",
+   "readme_sha256": "8b9dde1b60bf2bda9fdf3d35752bbd98447b9b13a5fb4b019ac706e2b6e1313b",
+   "notes": [
+    "Rebuilt because pc1640_core, pc1640_sdram_core and pc1640_sidi_service changed. Logic elements, registers, memory and every corner equal build-20261217-cleanup.json; the only negative setup is the accepted SPI_DO path. The SiDi build compiles no 8087 file."
+   ]
+  }
+ },
+ "simulations": {
+  "test_ndp_socket": "passed, eight cases: zero-wait memory fitted (4 8087 reads, 13 writes) and empty (none, memory unchanged); the CPU bus adapter and RAM read cache with code read-ahead in front of a 6-clock memory port, direct READY on and off, fitted, and empty; the same with a 45-clock memory port, DMA requests on RQ/GT0 every 720 service clocks and a timer interrupt every 3000, direct READY on and off, fitted, and empty. Every bridge program runs I/O, a string move, the ROS CRTC loop and the ROS 8087 probe before FNINIT and FNSTCW without WAIT to an odd address. With the 8087 the control word reads 03FFh; empty, A55Ah stays.",
+  "test_menu_board": "passed, 33 checks",
+  "test_mister_sound": "passed, 53 checks",
+  "test_video_benches": "passed",
+  "prepare_verify_only": "sidi (119 files) and mister (256 files) passed"
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator -Wall (tools/check_lint.py), no open inputs"
+ },
+ "open": [
+  "Not run on a board."
+ ],
+ "publication_authorized": false
+}

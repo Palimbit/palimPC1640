@@ -1,0 +1,25 @@
+{
+  "schema": "pc1640-source-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "7f8453886c067e076280c899faae2f0598a78bf4",
+  "authorship": "Authored MIT passive observer, journal validator and tests. No third-party implementation imported. Existing suite-marker attribution remains in PC1640-AMWC-SUITE-ORIGIN.json.",
+  "scope": "Laboratory-only read taps, timestamps and host-side accounting. No production RTL, CPU, cache size, clocks, video logic or submodule edits.",
+  "clock_sampling": "Combinational signals sampled before service or memory rising edges, and qualified READY after service edges, with original simulator ps timestamps. Raster stored per CPU accept/response and per shared-engine grant.",
+  "READY_semantics": "Data/adapter-ready then pin-ready then 8284-ready qualification, not an assertion of a new synchronized-ready edge.",
+  "wait_attribution": "Current source transport owner or winning grant. It includes clock/response overhead, not solely DRAM-command execution.",
+  "inputs_unchanged": true,
+  "CPU_state_injected": false,
+  "actual_memory_data_recorded": false,
+  "CPU_MHz": 8,
+  "cache_KiB": 4,
+  "SDRAM_MHz": 96,
+  "AMWC_enabled": false,
+  "bank2": "Only the previously retained optional experiment, default off.",
+  "source_sha256": {
+    "sim/pc1640_memory_path.hpp": "408d3558e5368d487f5ea9420e5f5603adb8c42be9ac7a902600feee95d066c5",
+    "sim/pc1640_memory_path.svh": "2a25344d2de1cca61f0d70f4a73c8c096aa5f41dcfe4b5c81edfd4aa1df2a4e5",
+    "sim/pc1640_memory_path_test.cpp": "fcf1850d457176089d6bdfa520a1c6067028b64483ee64295cf43588a9660f26",
+    "tools/check_pc1640_memory_path.py": "82a97a3e68a74a61d45e5dbb75b9a71bf3e1f31fe4a493b3f9351deeab8278fb",
+    "tools/analyze_pc1640_memory_path.py": "bfc06fdba5686dd6b91ae83040fe45336228e5c4242e04aca8659addcf63b4aa"
+  }
+}

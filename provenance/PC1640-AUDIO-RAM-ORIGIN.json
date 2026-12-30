@@ -1,0 +1,23 @@
+{
+  "schema": "pc1640-audio-ram-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "54c18ce7090a635c86d5602fb2d6f38e5de23c21",
+  "reference_file": "vendor/jtopl/hdl/jtopl_reg_ch.v",
+  "reference_sha256": "7c89c72d275e87b8e31314eb9eb8d079fd961b61d472ec330ae94d4193f8af73",
+  "author": "Jose Tejada Gomez (JTOPL),2022; local Palimbit adaptation2026",
+  "license": "GPL-3.0-or-later",
+  "original_vendor_unchanged": true,
+  "recipe": "tools/pc1640_audio_ram_variant.py configure(snapshot), opt-in --audio-ram",
+  "changes": "Frequency low/high, keyon, block and feedback share one logical 27-bit bank with three 9-bit byte lanes. Quartus maps this bank to one physical M9K on EP4CE22, verified in the detailed RAM table (global fit count includes other banks). Reset scrubs nine rows of only frequency/key/block; feedback is held. Connection bits and rhythm remain original. Synchronous prefetch keeps CEN output edges.",
+  "verification": "1979784edge comparisons/60000CEN/12resets, short-reset negative, full tone/timer/mix/DAC1054checks, identical9942byte PCM SHA1cd953e9de2c64cbf093502e2f2caf6fe1bad2ea201804bd91a6ac97b5d41d15",
+  "scope": "Not a general drop-in for unconstrained CEN/reset. No CPU or shared palim module modifications. No claim of Yamaha silicon validation.",
+  "covox": "Removed from mixer and SiDi menus by owner; legacy interface pins/status bit4 are inert, native parallel latch retained.",
+  "older_origin": "PC1640-EXPANSION-ORIGIN.json records original intake; selected --audio-ram overrides its unmodified-JTOPL claim only for generated channel bank.",
+  "selection": "experimental-not-promoted",
+  "official_primitive_probe": {
+    "tool": "Verilator 5.050 with installed Quartus21.1 altera_mf.v",
+    "observed": "Reference 0x2f40 vs primitive output0 at CEN4/edge195; persists after event-scheduler fix and explicit enable/read-control diagnostics. Cause not established; hardware fault not proven.",
+    "official_four_state_simulator": "Questa FSE present, unavailable: invalid license environment. No license files read.",
+    "policy": "Keep optional RAM adaptation disabled for release until the primitive behavior is independently resolved; preserve all attempts."
+  }
+}

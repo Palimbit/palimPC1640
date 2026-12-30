@@ -1,0 +1,27 @@
+{
+  "schema": "pc1640-single-sided-media-origin-v1",
+  "date": "2026-11-03",
+  "base_commit": "f8a323d",
+  "license": "MIT for authored formatter and test contents; no acquired game or OS bytes in these images",
+  "recipe": "tools/create_pc1640_single_sided_media.py",
+  "recipe_sha256": "4a965446d11fb1c2b51cca90384ad711c0a4e5074c2de77a693d26996a1220fe",
+  "bootstrap_origin": "Known four-byte non-system INT18 bootstrap from tools/create_pc1640_expansion_media.py (same project, MIT)",
+  "bootstrap_reference_sha256": "26ee5d8441fda3de04513de0631f98d613116675d8506c62b97621ec8548e31b",
+  "format": "512 bytes/sector,1sector/cluster,64root entries,2 FAT12 copies. 160K:320sectors,FE,1sector/FAT. 180K:360sectors,FC,2sectors/FAT. Independent mtools/7-Zip decode verified.",
+  "validation": "Both tools extract all3files with expected SHA256, FAT copies identical, LASTTRK at LBA319/359. Not a physical hardware test.",
+  "research_sources": [
+    {
+      "url": "https://github.com/mamedev/mame/blob/master/hash/ibm5150.xml",
+      "scope": "Primary CC0 software-list XML preserved byte-identically; sha256 5b5393cf5091836607c8a7f2b6ebb7b2ca60c3c87ef7784a5199b43d8f483307. Live master snapshot accessed2026-11-03, commit resolution API403 recorded."
+    },
+    {
+      "url": "https://docs.mamedev.org/techspecs/floppy.html",
+      "scope": "Primary explanation of physical/controller/image layers and protection metadata."
+    },
+    {
+      "url": "https://dosbox-x.com/wiki/Guide%3AManaging-image-files-in-DOSBox%E2%80%90X",
+      "scope": "Primary documented container support and limits; not proof of core compatibility."
+    }
+  ],
+  "no_RTL_or_RBF_change": true
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "pc1640-source-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "61a63701d05321b27ac02db1daadd145cefd050c",
+  "authorship": "Project-authored MIT integration and passive checks; reuses the existing native OSD/pipeline unchanged. Existing inherited attribution retained in PC1640-PLATFORM-ORIGIN.json and dependencies. No new external implementation acquired.",
+  "owner_scope": "Temporary SiDi TV-only, native200 lines; keep PEGA1A native128KiB, CPU8MHz/RAM640KiB/parity/peripherals,4KiB fast/T1 cache and96MHz SDRAM. VGA and physical350-line conversion deferred.",
+  "default_behavior": "TV_DIRECT=0 preserves presentation option. TV_DIRECT=1 fixes actual ECD200 switches, hides the monitor menu, removes presentation stage/PLL, and retains the96MHz SDRAM backend. No video/CPU submodule changed.",
+  "controlled_measurement": "Both guest menu0x104a/ECD200, identical clocks/media/cache/host; only compiled TV_DIRECT differs. Compare against each other, not directly with prior ECD350 calibration.",
+  "verification": "Passive native RGB/qualifier alignment and horizontal/vertical period histograms. Actual compiled-model SPI menu test, with observer-only negative qualifier and byte-identical model archive.",
+  "source_sha256": {
+    "rtl/board/pc1640_sidi_pc_top.sv": "ff1341d949f7ffe53e4bd78115827405f1e5bdf087e1994d560269718b8349f2",
+    "rtl/system/pc1640_sidi_service.sv": "af8985997ac6ff3d06e5c5b0d57d65e2f86664681a2b69695d3b8da7dc9d1e31",
+    "rtl/system/pc1640_sidi_manager.sv": "ece23f95d3e7789f8ba57ddf5647356f1437941979140d143aa3c6eb104cfe1b",
+    "rtl/system/pc1640_mist_spi.sv": "4f41b6a73ca478f64048cf233dbbaf6c0f4ab738a5b703629003fac52b3c762b",
+    "sim/pc1640_topbench_lab.sv": "aa2a54a4606caaccf4d94ced4e66d789308e6bf4afc4a14a875bd98340ba6fc8",
+    "sim/pc1640_topbench_host.cpp": "6eec27e5c0d312a2054c224c2c8f365ee858fb774d35b6b598f39700e8957462",
+    "sim/pc1640_tv_profile.hpp": "51a1b4c4a084457b629c82850b2475e3ad57224f3b277d14d493697690d80d3a",
+    "tools/build_pc1640_sidi.py": "0aed3327c61a2cf17197cb1fcd237f813c8acbc933053b322bd728e8c6febb80",
+    "tools/run_pc1640_topbench.py": "b13d71a06c8d2ea67a9074c0f78b2a6d87638f5c0d66c0cdc84bd1170df311c1",
+    "tools/compare_pc1640_topbench.py": "7d0623ec35e6a7fd58439b4166f350906fbe328119f72504ccb8c9c7a53d4e1a",
+    "tools/check_pc1640_tv_options.py": "34fc543e841c5710efaf2556381ec3b624962fee4094e8556f84d063b5f8474c",
+    "tools/analyze_pc1640_tv_direct.py": "9c53139e036c66a63b0f58490633ba91ee3953343d8f4fb4965ff2eb0180276c"
+  }
+}

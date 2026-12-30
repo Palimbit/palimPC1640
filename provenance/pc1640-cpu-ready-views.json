@@ -1,0 +1,44 @@
+{
+  "schema": "pc1640-cpu-ready-integration-v1",
+  "license": "MIT; CPU origin retained",
+  "scope": "Existing PC1640 code/data RAM read READY below A0000h only; default off. No PC1512 policy imported.",
+  "EU_patched": false,
+  "BRANCH_FILL_patched": false,
+  "ModRM_patched": false,
+  "files": [
+    {
+      "provider": "vendor/palim8086/rtl/cpu/pc1512_8086_maximum.sv",
+      "provider_sha256": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+      "view": "rtl/cpu/pc1640_8086_maximum.sv",
+      "view_sha256": "247954f1cdf022fe8fda03e9f9f142265484ab5660ea0793e9efd4070b9372a6",
+      "edits": [
+        [
+          "module pc1512_8086_maximum (",
+          "module pc1512_8086_maximum #(parameter bit RAM_READ_READY_DIRECT=0) ("
+        ],
+        [
+          "    // READY is supplied synchronously by the external clock generator. Latch\n    // on the falling edge; changes later in that half-cycle cannot complete\n    // the current transfer retroactively. Data is still sampled at its end.\n    reg ready_sampled;\n    always @(negedge clk) begin\n        if(reset) ready_sampled<=0;\n        else ready_sampled<=ready;\n    end\n",
+          "    // Only the internal fixed-640 KiB board may consume 8284 READY directly.\n    // That board presents completed read data before asserting READY.\n    // The transaction class is stable before T3 and throughout Tw, the\n    // only phases that use READY. Mask the old path at its input register.\n    wire direct_ram_read=RAM_READ_READY_DIRECT &&\n        (bus_kind==3'd0 || bus_kind==3'd1) && bus_address<20'ha0000;\n    reg ready_registered;\n    always @(negedge clk) begin\n        ready_registered<=!reset && ready && !direct_ram_read;\n    end\n    wire ready_sampled=ready_registered || (direct_ram_read && ready);\n"
+        ]
+      ],
+      "qualified_PC1640_normalized_bytes_identical": true
+    },
+    {
+      "provider": "vendor/palim8086/rtl/cpu/pc1512_8086_isolated.sv",
+      "provider_sha256": "a788046220427caa7dd309cdc5a8ea5e909a0ebff85fd9170b9c0a7a3b2fd7b3",
+      "view": "rtl/cpu/pc1640_8086_isolated.sv",
+      "view_sha256": "c999109ca35d6ba19c4a376d8acc5b6836ced137f350ef222dc395b30ff9dd25",
+      "edits": [
+        [
+          "module pc1512_8086_isolated (",
+          "module pc1512_8086_isolated #(parameter bit RAM_READ_READY_DIRECT=0) ("
+        ],
+        [
+          "pc1512_8086_maximum maximum (",
+          "pc1512_8086_maximum #(.RAM_READ_READY_DIRECT(RAM_READ_READY_DIRECT)) maximum ("
+        ]
+      ],
+      "qualified_PC1640_normalized_bytes_identical": true
+    }
+  ]
+}

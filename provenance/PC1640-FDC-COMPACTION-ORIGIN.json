@@ -1,0 +1,30 @@
+{
+  "schema": "pc1640-fdc-compaction-origin-v1",
+  "date": "2026-11-03",
+  "base_commit": "d0f18937533c68d829a0655b8c30df90594d6be9",
+  "license": "MIT; preserved SPDX notices in RTL, tests and tools",
+  "reference": {
+    "path": "verification/fdc-compact-20261103/fdc-before.sv",
+    "sha256": "656edee3a53df5099a84767c7af67cb5ff6b4ee7b9a60c1c88581c349110e105",
+    "scope": "Exact project RTL before this change, including single-sided geometry. Functional equivalence reference, not independent physical hardware oracle."
+  },
+  "ideas_origin": {
+    "type": "owner-authorized PC1512 chat consultation",
+    "thread": "01a16826-6f67-7d70-b942-792a94678060",
+    "source_revision": "243bd0595fef8059de13aa4de94993300702a27d",
+    "inspected_profile_FDC_sha256": "e13da896a1e3708b49d29f361eac810a64a9e5034d00d4501da768e6553c181a",
+    "adaptation": "Independent PC1640 changes; no edits to PC1512. Store eighth argument predicate STP==2 only; result count/index 3 bits. Retain raw CHRN bytes, reset queues, all geometry and original command semantics."
+  },
+  "limits": [
+    "Only raw STP value 2 means double step in the reference model; no new historical claim for undocumented STP values.",
+    "RTL equivalence and full SiDi fit/STA are separate checks; no savings claimed before measurement.",
+    "CPU8MHz/cache4KiB/SDRAM96MHz/originalJTOPL/video/peripherals unchanged."
+  ],
+  "additional_project_compaction": "FORMAT H stores low bit plus exact raw H<=1 predicate; FORMAT N stores exact raw N==2 predicate. Full-width command/result CHRN and old rejection behavior preserved. All raw H/N inputs exercised by DMA and PIO.",
+  "argument_compaction": "Unpromoted experiment preserved in verification/fdc-compact-20261103/arguments. Functional pass but fit worsened from 1396 to1400 LAB (22278 to22332 LE); not selected.",
+  "format_sector_compaction": "Unpromoted, preserved in verification/fdc-compact-20261103/sector. Functional H/R/N raw-byte equivalence passes3072cases; fit worsened from22278 to22297LE. Root retains full8-bit fmt_r.",
+  "FORMAT_remaining_counter": "4-bit fmt_left. Capture low4bits only after full raw count validated1..sectors_per_track(8/9). All256counts, all decrements, DMA/PIO, SPT8/9 and delays0/47 equivalence passed2048cases522146596checks; negative3bit counter detected. Selected seed3 completes full fit and internalSTA under prior SPI exception:22301LE1395LAB66M9K.",
+  "selected_RTL_sha256": "e72225454c48f4d9f96cd50e8323a2dd3a5f593d1b0e6fe9d548152c3f9edb26",
+  "selected_fit": "fit-format-count-seed3",
+  "RBF_sha256": "d288525a48628d14608b6ea80a5064d978755a82767689c202f9511c1fc4eb08"
+}

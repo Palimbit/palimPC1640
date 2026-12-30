@@ -1,0 +1,31 @@
+{
+  "schema": "pc1640-source-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "e1ec15b2d245def30943efa706ca7ea255f3c5c5",
+  "authorship": "Authored PC1640 physical bank placement, parity fault/alias/latency tests and snapshot selector, MIT. No imported implementation. Existing controller provenance retained.",
+  "logical_word_ranges": {
+    "native_RAM_ROS_and_option_ROM": "0..0x3ffff",
+    "parity": "0x40000..0x67fff",
+    "EMS_2MiB": "0x100000..0x17ffff",
+    "presentation_frames": "0x200000..0x27ffff",
+    "reserved_native_video_window": "within0x80000..0xfffff"
+  },
+  "new_physical_parity_words": "0x400000..0x427fff, bank2 rows0..639",
+  "other_existing_word_addresses": "All remain unchanged; legitimate input range <0x400000 asserted in simulation when enabled.",
+  "CPU_RAM_VRAM_capacity_changed": false,
+  "CPU_frequency_MHz": 8,
+  "cache_bytes": 4096,
+  "memory_MHz": 96,
+  "AMWC_enabled": false,
+  "parity_generation_checking_and_acknowledgement_order_changed": false,
+  "historical_hardware_claim": "Physical SDRAM placement is an FPGA backend optimization, not an original PC1640 hardware change.",
+  "source_files_sha256": {
+    "rtl/system/pc1640_sdram_output_bus.sv": "c6addab5eef056715cadac3f9574be49b40b9b7bfac3d3e3a0003028c36b785d",
+    "rtl/system/pc1640_parity_memory.sv": "9281fd2214abd0bb90d1fb59296a9a2f43ee2a520b1adc34a369ae82745d1174",
+    "rtl/system/pc1640_sdram_stream.sv": "d1850fb7782fd5d98070e2607dbe87a15c4f5d41a37bedc805b93ef372acef70"
+  },
+  "CPU_revision": "c8cc71f3067b849f21da8d125c6d726c5b129e4e",
+  "submodules_changed": false,
+  "PC1512_checkout_consulted_or_edited": false,
+  "physical_tested": false
+}

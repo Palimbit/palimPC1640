@@ -1,0 +1,86 @@
+{
+ "schema": "palimPC1640-lint-record-v1",
+ "date": "2026-11-20",
+ "tool": "Verilator 5.050, -Wall",
+ "command": "python tools/check_lint.py",
+ "result": {
+  "sidi": {
+   "files": 102,
+   "messages": 0,
+   "inputs_checked": 1366,
+   "open_inputs": 0
+  },
+  "mister": {
+   "files": 103,
+   "messages": 0,
+   "inputs_checked": 1399,
+   "open_inputs": 0
+  }
+ },
+ "before": {
+  "sidi_warnings_own_files": 76,
+  "mister_warnings_own_files": 75,
+  "distinct_findings": 94,
+  "note": "First run with the macros and the top-level parameters of each Quartus project and the waivers for other authors' code. One of the 94 appeared only after another was fixed."
+ },
+ "findings": {
+  "UNUSEDSIGNAL": {
+   "removed": 18,
+   "waived_in_place": 50
+  },
+  "WIDTHEXPAND": {
+   "fixed": 16,
+   "fixed_in_lint_stub": 1,
+   "waived_in_place": 1
+  },
+  "WIDTHTRUNC": {
+   "waived_in_place": 1
+  },
+  "VARHIDDEN": {
+   "fixed": 1
+  },
+  "UNDRIVEN": {
+   "waived_in_place": 1
+  },
+  "UNUSEDPARAM": {
+   "waived_in_place": 1
+  },
+  "SYNCASYNCNET": {
+   "waived_in_place": 2
+  },
+  "DECLFILENAME": {
+   "waived_in_lint_vlt": 2
+  }
+ },
+ "changes": [
+  "operands and constants extended to the width their expression already had",
+  "six nets that nothing drove and nothing read deleted from pc1640_core",
+  "twelve wires that only took an unused output of an instance removed; the pin is left open",
+  "the register 'overlay' of pc1640_output_osd renamed overlay_on: it had the name of its own instance",
+  "the remaining unused bits and signals, the SPI reset warnings and one index width waived in place with a reason, no logic removed",
+  "pc1640_sdram_engine, which neither board elaborates, given the same explicit width as in the sibling core"
+ ],
+ "left_as_found": [
+  {
+   "file": "rtl/pc1640_core.sv",
+   "signal": "iga_select",
+   "finding": "Nothing drives it and its bits 5:0 feed the output colour_select, which therefore reads 0. Nothing connects colour_select further up in either board. Waived in place, not changed."
+  },
+  {
+   "file": "rtl/pc1640_sdram_output_bus.sv",
+   "signal": "held_valid[owner]",
+   "finding": "A three-bit index into a three-bit vector, under the condition owner<3. Indexing with owner[1:0] is equivalent, but Quartus mapped the SiDi netlist to seven more logic cells and that fit missed timing, so the line is waived instead."
+  }
+ ],
+ "bitstreams_unchanged": {
+  "sidi_rbf_sha256": "cbd994ca4b1bc2818142fb8db7b563b0f62c8ab94f0a0118209994d3ef17d33e",
+  "mister_rbf_sha256": "fc57363cac2126661e4fa638f2c32817da6384bc897496f4e2b0a70d54030b5e",
+  "note": "Both boards were rebuilt after the changes and the bitstreams are byte-identical to those of verification/build-20261120.json."
+ },
+ "manifest_sha256": "d555659bbf1d91d1b6d74f851659fb0f4190dc24badc417c6ab575f6bbce2662",
+ "limits": [
+  "Only the synthesis configuration is linted, not the alternative branches used in simulation",
+  "jtopl, the MiSTer framework and the Palimbit components are not linted here",
+  "The benches under sim/ were not run: they have no runner in this layout"
+ ]
+}

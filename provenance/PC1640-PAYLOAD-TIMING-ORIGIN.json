@@ -1,0 +1,39 @@
+{
+  "schema": "pc1640-payload-timing-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "803e88fc5efc5f21a81730729bc410568ba8355d",
+  "license": "MIT; original component licenses retained",
+  "reference_sha256": {
+    "rtl/system/pc1640_core.sv": "a0ee4c4cd10070452fa0f549ec4d65bda75ac4ecff4f3b923b74fce7c1927de9",
+    "rtl/system/pc1640_dma_bus48.sv": "237e65523d5bf67531191fd39a7adfb773d5da5902d115274b64f0b80f6e002f"
+  },
+  "changes": [
+    "RTC equipment/checksum track input only while configuration state is idle; unchanged safe-start gate exposes the captured pair.",
+    "DMA address/channel/kind/EMS descriptors track only while idle; valid/ready acceptance, state transitions, errors and cancellation are unchanged."
+  ],
+  "claim_scope": "Externally valid controls and payload compare cycle-for-cycle against preceding project source; not whole-machine silicon equivalence. Inactive payload may differ.",
+  "CPU_MHz": 8,
+  "cache_KiB": 4,
+  "SDRAM_MHz": 96,
+  "CPU_or_shared_IP_modified": false,
+  "new_timing_exceptions": false,
+  "AdLib_source": "Unmodified vendored JTOPL channel registers; --audio-ram not selected.",
+  "verification": {
+    "NVR_pairs": 65536,
+    "compared_edges": 1417512,
+    "RTC_starts": 85525,
+    "DMA_accepts": 29702,
+    "abort_cycles": 4012,
+    "negative_controls": [
+      "RTC checksum corrupted in generated copy",
+      "DMA byte address corrupted in generated copy"
+    ]
+  },
+  "credits": {
+    "author": "rtzor",
+    "website": "https://palimbit.com",
+    "wire_field": "V,rtzor - palimbit.com;",
+    "basename": "PC1640",
+    "reference": "PC1512 menu-credits-20261030; only requested credit text and existing V-field method reused."
+  }
+}

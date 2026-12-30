@@ -1,0 +1,48 @@
+{
+  "public_edition_note": "Wording of owner_authorization changed. SHA-256 of the record before this change: 5582122596403b2291357ba23bbb4169b2cc2e0aa3a41be3da6e043a6fe15837",
+  "schema": "pc1640-spi-clock-origin-v1",
+  "date": "2026-10-26",
+  "owner_authorization": "Adapt the SiDi SPI solution of the PC1512 core and validate it independently.",
+  "source_repository": "Independent local pc1512-z8086-evaluation",
+  "files": [
+    {
+      "path": "rtl/system/pc1512_spi_rx_clock.sv",
+      "commit": "5339c5c7ada94479cdd8604cc75c5f57dba72cf1",
+      "sha256": "859fb0f444ffb97e4d8a0215b76f904b51a1c388de6479b910252c604b1aea6d",
+      "license": "MIT"
+    },
+    {
+      "path": "sim/pc1512_spi_rx_clock_model.sv",
+      "commit": "5339c5c7ada94479cdd8604cc75c5f57dba72cf1",
+      "sha256": "fc5f10448eefc686015926940ce7a12715e3b6aceaaa6a1f53d5e647e82fd60a",
+      "license": "MIT"
+    },
+    {
+      "path": "sim/sidi_spi_window_tb.sv",
+      "commit": "93464067141625c521554af50a68c2b7f961d8fa",
+      "sha256": "e2be26d9b42cb57201dd5c970b06d3af963c432298d7ebfc4091122045e27546",
+      "license": "MIT"
+    },
+    {
+      "path": "rtl/system/pc1512_mist_inputs.sv",
+      "source_snapshot": "build/sidi-expansion-budget-20261026/area-verified-e22/source-snapshot/rtl/system/pc1512_mist_inputs.sv",
+      "source_base_commit": "243bd0595fef8059de13aa4de94993300702a27d",
+      "uncommitted_snapshot": true,
+      "sha256": "29e8bf5d626bae9813f6b5a04a08672bbcce1b2d743546774c6e7e513a5f9f6b",
+      "license": "MIT",
+      "destination": "rtl/system/pc1640_mist_inputs.sv",
+      "adaptation": "Independent renamed copy; retains finite keyboard byte FIFO and local overflow recovery, no shared runtime dependency."
+    }
+  ],
+  "shared_dependency": false,
+  "limitations": "Source docs still report a setup deficit; not evidence of closure on PC1640.",
+  "agent_handoff": {
+    "path": "tmp/pc1640-research/pc1512-spi-handoff-20261026.md",
+    "sha256": "63e59a96677db5587088c6220670c67a94d890d9116a2d0f2994ec8052353680",
+    "claim": "Physical menu/BIOS/disk work on PC1512; SPI24 timing remains unclosed."
+  },
+  "manager_changes": [
+    "Accept0/1/2 as aliases of the single48KiB native ROS/IGA bundle, retain exact size and CRC gates.",
+    "Accept only OSD40h..43h, bit0 enable; preserve channel isolation."
+  ]
+}

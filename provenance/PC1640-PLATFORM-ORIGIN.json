@@ -1,0 +1,85 @@
+{
+  "schema": "pc1640-platform-origin-v1",
+  "date": "2026-10-26",
+  "base_commit": "42edd3e5dbbaf59a242a5ef149b548c62e300d93",
+  "machine_core": "pc1640_sdram_core, native PC1640; no pc1512_cpu_vdu_core instantiation",
+  "adapted_files": [
+    {
+      "source": "rtl/system/pc1512_sidi_manager.sv",
+      "source_sha256": "10a9aa8c29632b4c77bfe0520305624752385c1183b0613977e9be8414aba340",
+      "destination": "rtl/system/pc1640_sidi_manager.sv",
+      "license": "MIT",
+      "origin": "independent local PC1512 copy; original source copy commit0446038db0388f972809db56d7b304ff1e36cba3",
+      "changes": "PC1640 48KiB two-ROM map and no font40045 option"
+    },
+    {
+      "source": "rtl/system/pc1512_mist_spi.sv",
+      "source_sha256": "beb2637046c610b982f927cd16b8c80a5accc73690e85d852098d71b156a2dab",
+      "destination": "rtl/system/pc1640_mist_spi.sv",
+      "license": "MIT",
+      "origin": "independent local PC1512 copy; original source copy commit0446038db0388f972809db56d7b304ff1e36cba3",
+      "changes": "PC1640 native host configuration string"
+    },
+    {
+      "source": "rtl/board/pc1512_sidi_pc_top.sv",
+      "source_sha256": "6e88ff048bb9c789ddb7e8b8f591b646bf412882fa0d7a84937ae1390f08a6ff",
+      "destination": "rtl/board/pc1640_sidi_pc_top.sv",
+      "license": "MIT",
+      "changes": "native PC1640 service / same copied physical pins and clock assumptions"
+    },
+    {
+      "source": "boards/sidi/pc1512-pins.qsf",
+      "source_sha256": "92a65da13019e1a943881b48877d2f507335a1cb8f4b742a836d4620780f8ead",
+      "destination": "boards/sidi/pc1640-pins.qsf",
+      "license": "MIT",
+      "changes": "native PC1640 service / same copied physical pins and clock assumptions"
+    },
+    {
+      "source": "boards/sidi/pc1512-board.sdc",
+      "source_sha256": "7c121f904cd242fb0e004b0e40790cfe7c77d311ac50447bb42d912d6ef607b4",
+      "destination": "boards/sidi/pc1640-board.sdc",
+      "license": "MIT",
+      "changes": "native PC1640 service / same copied physical pins and clock assumptions"
+    },
+    {
+      "source": "tools/sidi-pc-timing.tcl",
+      "source_sha256": "54097de96156767ef4c7a6dedf7616b0953d26d61900baff379f648ad6836e93",
+      "destination": "tools/pc1640-sidi-timing.tcl",
+      "license": "MIT",
+      "changes": "PC1640 native hierarchy and strict timing; no trial exception"
+    },
+    {
+      "source": "sim/sidi_manager_lab.sv",
+      "source_sha256": "db93247169c6ef75bd2a606788dfcb9fc2e27086d7014cbd455afcbc8d0681c8",
+      "destination": "sim/pc1640_manager_lab.sv",
+      "license": "MIT",
+      "origin": "owned independent local repository at base42edd3e; inherited files retain PC1640-ORIGIN.json custody",
+      "changes": "native 48KiB manager interface and no font selection"
+    },
+    {
+      "source": "sim/sidi_manager_lab_test.cpp",
+      "source_sha256": "3be5c1f39fe82d6b37748d34c28aaa076fc99023e730ca118a8ef42f3c58806d",
+      "destination": "sim/pc1640_manager_lab_test.cpp",
+      "license": "MIT",
+      "origin": "owned independent local repository at base42edd3e; inherited files retain PC1640-ORIGIN.json custody",
+      "changes": "full ROS/IGA maps, complete CRC and corruption cases"
+    },
+    {
+      "source": "sim/pc1640_video_stress.asm",
+      "source_sha256": "ce27f7d9d9564915a50ca58229f6a90978d5dedfede57a6dd1d5697919bf65fb",
+      "destination": "sim/pc1640_platform_diagnostic.asm",
+      "license": "MIT",
+      "origin": "owned independent local repository at base42edd3e; inherited files retain PC1640-ORIGIN.json custody",
+      "changes": "authored native platform ROM mapping, RAM boundary and non-DMA FDC diagnostic"
+    },
+    {
+      "source": "sim/pc1640_sdram_lab.sv",
+      "source_sha256": "924609b575f932ecdc36cb48ae75205df0f7633afe3ae71d1e55059f9d5de2dc",
+      "destination": "sim/pc1640_platform_lab.sv",
+      "license": "MIT",
+      "origin": "owned independent local repository at base42edd3e; inherited files retain PC1640-ORIGIN.json custody",
+      "changes": "native service with existing independent command model; observations only"
+    }
+  ],
+  "new_files_license": "MIT; authored native service, integration lab, build/qualification tools"
+}

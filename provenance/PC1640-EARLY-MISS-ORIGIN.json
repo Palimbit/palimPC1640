@@ -1,0 +1,19 @@
+{
+  "schema": "pc1640-early-miss-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "0e2fea62f03948a78dfeb7531d6ebe4a2406846d",
+  "license": "MIT; existing PC1640/PC1512 authorship retained",
+  "implementation": [
+    "Own PC1640 global cache optimization; no external RTL copied this phase.",
+    "Native RAM read-only misses may request backing while synchronous tag lookup is known to miss. No guessing before tag result.",
+    "An accepted lookup request enters WAIT_REPLY directly; if stalled, REQUEST holds the saved bundle until accepted once.",
+    "Cache hits, probes, writes, ROM and EMS keep their original request paths. Actual-data return, response retention and global coherence are unchanged.",
+    "CPU8MHz/service48MHz/SDRAM96MHz/cache4KiB/TV200/VRAM144/AMWC/posted2/code-ahead/native-read-bypass unchanged."
+  ],
+  "source_sha256": {
+    "rtl/system/pc1640_parity_memory.sv": "20275c376c696012ba7ad9bd17fec4ff06f79f7cc58f24c1f64c7d1d8de969b4",
+    "rtl/system/pc1640_code_read_ahead.sv": "98cd16bd73f3b659f2933e2a6ecc503b1e576149f609711253d333034f00f6ba",
+    "tools/pc1640_early_miss_variant.py": "b3318e3c5e291ac05167e2ad1a877082a23b64446ad492fdd7ba7dbeeba94ae4"
+  },
+  "physical_tested": false
+}

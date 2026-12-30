@@ -1,0 +1,39 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-14",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "Common OSD menu on both boards (shared layout, Disk timing Original/Fast, drive sound volumes, video memory speed); palimPCPeripherals 525d455 and palimXT-HDC fdeccb2 with the run-time fast input connected",
+ "commit": "25a80c2d4fa41ebdbc6a84e947c5289e1f8dfa3d",
+ "physical_tested": false,
+ "builds": {
+  "sidi": {
+   "seed": 1,
+   "area": "21,277 LE",
+   "memory": "65 / 66 M9K",
+   "core_setup_excl_SPI_DO": 0.233,
+   "core_hold_excl_SPI_DO": 0.152,
+   "timing_summary_min": {
+    "setup": -1.773,
+    "hold": 0.152
+   },
+   "rbf_sha256": "a99ab75189c1aa571b71bff1d2884f4775ee1031d1bfa2bb4b8ce6d322fe2080",
+   "readme_sha256": "53b4cc164d50585fa71747ee0911c0c980ef3a45624a8975a6a9284cb99690f1",
+   "rbf": "PC1640_menu_20261214.rbf",
+   "note": "setup below zero only on SPI_DO, the accepted SiDi exception"
+  },
+  "mister": {
+   "seed": 3,
+   "area": "23,853 ALM",
+   "memory": "109 / 553 RAM blocks",
+   "core_setup_excl_SPI_DO": 0.407,
+   "core_hold_excl_SPI_DO": 0.014,
+   "timing_summary_min": {
+    "setup": 0.407,
+    "hold": 0.014
+   },
+   "rbf_sha256": "8f35171ae485de7de789a410d6f3a9ee105217de6f8cb64de24b618e5d5cfdb7",
+   "readme_sha256": "3a6a380e293f965473ce3e93145831a04757958c5b860cb5d7d7419d83903f9e",
+   "rbf": "PC1640_menu_20261214.rbf"
+  }
+ }
+}

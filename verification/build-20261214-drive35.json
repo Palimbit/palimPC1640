@@ -1,0 +1,103 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-14",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "palimDriveSound 9b18be6 (packed tables) with the 5.25-inch and 3.5-inch sets; A: plays the 5.25-inch set, B: (720K) the 3.5-inch set; per-drive motor and steps",
+ "baseline": "build-20261214-sounds.json (SiDi seed 1: 21,611 LE, 65 M9K; MiSTer seed 3: 24,191 ALM, 109 RAM blocks)",
+ "drive_sound_player": {
+  "sidi": {
+   "logic_elements": 246,
+   "memory_bits": 15104,
+   "M9K": 3,
+   "before": {
+    "logic_elements": 138,
+    "memory_bits": 8448,
+    "M9K": 3
+   }
+  },
+  "mister": {
+   "ALMs_needed": 95.2
+  }
+ },
+ "sidi": {
+  "device": "EP4CE22F17C8",
+  "seed_in_repository": 1,
+  "seeds": {
+   "1": {
+    "logic_elements": 21223,
+    "M9K": 65,
+    "timing_accepted": true,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.369,
+      "hold": 0.434
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -0.835,
+      "hold": 0.383
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.996,
+      "hold": 0.151
+     }
+    },
+    "worst_setup_other_than_SPI_DO_ns": 0.233,
+    "rbf_sha256": "eee66353c5ef4cbe2360f8f49fef9faec8167ac879e0292e8173f225236b5516"
+   },
+   "3": {
+    "logic_elements": 21216,
+    "M9K": 65,
+    "timing_accepted": true,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.375,
+      "hold": 0.293
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -0.841,
+      "hold": 0.269
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.993,
+      "hold": 0.106
+     }
+    },
+    "worst_setup_other_than_SPI_DO_ns": 0.233,
+    "rbf_sha256": "fb496d1ba62a1fe44881fbcc7aa951b75c2dd182024659c8ba5e40da3035fb52"
+   },
+   "7": {
+    "logic_elements": 21800,
+    "M9K": 65,
+    "timing_accepted": false,
+    "worst_ns": {
+     "8_slow_1200mv_85c": {
+      "setup": -1.765,
+      "hold": -1.233
+     },
+     "8_slow_1200mv_0c": {
+      "setup": -1.193,
+      "hold": -1.126
+     },
+     "MIN_fast_1200mv_0c": {
+      "setup": 0.781,
+      "hold": -0.681
+     }
+    },
+    "worst_setup_other_than_SPI_DO_ns": 0.189,
+    "failing_path": "hold, source_initialized of the SDRAM stream bridge to state_code of the compact execution unit, the placement-dependent path seen on seed 3 of the previous record"
+   }
+  },
+  "spi_do": "Setup on the slow corners is the accepted SPI_DO exception; the worst other setup is listed per seed."
+ },
+ "mister": {
+  "device": "5CSEBA6U23I7",
+  "seed": 3,
+  "ALMs": 23626,
+  "RAM_blocks": 109,
+  "timing_passed": true,
+  "worst_setup_ns": 0.136,
+  "worst_hold_ns": 0.083,
+  "rbf_sha256": "aade3e7430059e5724e11dd3b8c1a88d05d4ce43d4d2cd96d2033068e368456a"
+ },
+ "physical_hardware_validated": false
+}

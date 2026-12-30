@@ -1,0 +1,115 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-11-20",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "manifest_sha256": "431ac163c51af41328e0b8447c5818b06aa0a2d3bb9332062b635416caba9abd",
+ "components": {
+  "palim8086": "18b09227be3a554de836d61b6a48623d28aade1e",
+  "palimEMS": "dd698d738c250d0c34bc19b1df06c6d65654c2e4",
+  "palimPCPeripherals": "8d783d29f3d9e10c5f4d6766efddb1ddb51481df",
+  "palimPEGA1A": "4f45b66dd178f99cc365a1fdf1aca4226057402b",
+  "palimXT-HDC": "a7123ab012e678889c22a41b7ff05c6b33d29784"
+ },
+ "sidi": {
+  "device": "EP4CE22F17C8",
+  "seed": 1,
+  "SDRAM_MHz": 96,
+  "logic_elements": 22154,
+  "logic_elements_available": 22320,
+  "registers": 7083,
+  "memory_bits": 420138,
+  "timing_accepted": true,
+  "every_path_but_SPI_DO_passes": true,
+  "worst_ns_by_corner": {
+   "8_slow_1200mv_85c": {
+    "setup": -1.369,
+    "SPI_DO_setup": -1.369,
+    "hold": 0.413,
+    "recovery": 10.316,
+    "removal": 1.856
+   },
+   "8_slow_1200mv_0c": {
+    "setup": -0.835,
+    "SPI_DO_setup": -0.835,
+    "hold": 0.383,
+    "recovery": 11.148,
+    "removal": 1.589
+   },
+   "MIN_fast_1200mv_0c": {
+    "setup": 0.996,
+    "hold": 0.139,
+    "recovery": 15.13,
+    "removal": 0.786
+   }
+  },
+  "SPI_DO_note": "The setup slack of SPI_DO towards the board microcontroller is negative. It is the known, accepted exception of the SiDi builds; the timing script reports it and accepts the build only if every other path passes.",
+  "rbf_sha256": "cbd994ca4b1bc2818142fb8db7b563b0f62c8ab94f0a0118209994d3ef17d33e",
+  "fit_summary_sha256": "f3e204dfa1cc515b2f26a95d2486f081784625d94d43ce2998bd9143bb7f0b2b",
+  "timing_summary_sha256": "37b026d23caff4156c1e6dffb6ceb4c2690deb32f4b1c7438457b90cce3b9aea",
+  "seed_trials": {
+   "note": "Seeds 5, 1, 2 and 3 were tried on 20 November 2026 with the sources as they were before the shared floppy controller and before the wrappers were removed: seed 5 missed setup by 0.512 ns in CPU paths; seeds 1, 2 and 3 passed with 22,158, 22,146 and 22,104 logic elements. Only seed 1 was built with the final sources."
+  }
+ },
+ "mister": {
+  "device": "5CSEBA6U23I7",
+  "seed": 1,
+  "SDRAM_MHz": 48,
+  "ALMs": 23001,
+  "ALMs_available": 41910,
+  "registers": 25549,
+  "RAM_blocks": 105,
+  "DSP_blocks": 52,
+  "timing_passed": true,
+  "worst_ns_by_corner": {
+   "7_slow_1100mv_100c": {
+    "setup": 0.459,
+    "hold": 0.173,
+    "recovery": 4.132,
+    "removal": 1.077
+   },
+   "7_slow_1100mv_-40c": {
+    "setup": 0.289,
+    "hold": 0.059,
+    "recovery": 4.341,
+    "removal": 1.007
+   },
+   "MIN_fast_1100mv_100c": {
+    "setup": 3.185,
+    "hold": 0.038,
+    "recovery": 5.164,
+    "removal": 0.537
+   },
+   "MIN_fast_1100mv_-40c": {
+    "setup": 3.616,
+    "hold": 0.019,
+    "recovery": 5.432,
+    "removal": 0.452
+   }
+  },
+  "rbf_sha256": "fc57363cac2126661e4fa638f2c32817da6384bc897496f4e2b0a70d54030b5e",
+  "fit_summary_sha256": "f7a8bc3c6ad29b1e87978f4fd318d65130734d4e7ec13b9507db1d0067f70594",
+  "timing_summary_sha256": "7cfa90613e88dd0ba14c6e43d47d3933112c53103c415ef93ad5d3a3c5036ec2"
+ },
+ "previous_record": {
+  "sidi_logic_elements": 22110,
+  "note": "Figure of the earlier tree with its own floppy controller, pass-through wrappers and the earlier CPU revision."
+ },
+ "changes_in_this_tree": [
+  "curated layout: one manifest, the same component files for both boards, no per-board patches",
+  "modules that still carried pc1512_ names renamed to pc1640_",
+  "timer, interrupt, DMA, serial, clock, keyboard and mouse chips instantiated directly from palimPCPeripherals; nine pass-through wrappers removed",
+  "floppy controller taken from palimPCPeripherals (palim_fdc765), which adds READY polling",
+  "palim8086 with its ready_direct input instead of a parameter",
+  "palimPEGA1A font cache in the form that infers block RAM on both FPGA families"
+ ],
+ "not_done": [
+  "No simulation was run for this revision: the benches under sim/ have no runner in this layout yet",
+  "Not loaded on a SiDi or a MiSTer board",
+  "The bitstreams are local files and are not part of the repository"
+ ],
+ "lint": {
+  "record": "lint-20261120.json",
+  "manifest_sha256": "d555659bbf1d91d1b6d74f851659fb0f4190dc24badc417c6ab575f6bbce2662",
+  "note": "The RTL was made lint-clean after this build. Both boards were rebuilt from the new manifest and the bitstreams are byte-identical to the ones recorded here, so the figures above stand."
+ }
+}

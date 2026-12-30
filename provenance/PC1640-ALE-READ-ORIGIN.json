@@ -1,0 +1,18 @@
+{
+  "schema": "pc1640-ale-read-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "7850c24c4013c8952d7ce056d07df53e633716ac",
+  "license": "MIT; existing PC1640/PC1512 bus authorship retained",
+  "implementation": [
+    "Own native CPU RAM read shortcut from real ALE address/status and BHE/A0 pins. No shared CPU,8284/8288 or PC1512 changes.",
+    "Request at first service capture only with no command, queued/inflight writes or older transaction. Otherwise preserve original fenced path.",
+    "Accept once into PROBE_WAIT or hold captured bundle in PROBE_REQ; actual response, lane extraction, command completion and abort draining retained.",
+    "Idle excludes a newly presented ALE request to hold DMA/loader handover.",
+    "Non-native/ROS/IGA/VRAM/EMS/IO paths, cache4KiB, CPU8/service48/SDRAM96, TV200/VRAM144, AMWC/posted2/code-ahead/native-read-bypass unchanged. Early-native-miss remains off in the isolated comparison."
+  ],
+  "source_sha256": {
+    "rtl/system/pc1640_cpu_bus48.sv": "4229d665cb130043263e65ca12e7ddb9fe841d039561387fef019f84678e302a",
+    "tools/pc1640_ale_read_variant.py": "83cab71aca3107711dde77dca8b7daf9d4acae188d617ff54c997e1b06e7349a"
+  },
+  "physical_tested": false
+}

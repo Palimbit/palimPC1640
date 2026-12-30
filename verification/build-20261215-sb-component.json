@@ -1,0 +1,70 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-15",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "The Sound Blaster DSP comes from palimSoundBlaster-dev 0aafc48 (vendor/palimSoundBlaster; sb_card_mcu, sb_card_bridge, sb_mcu_iram, sb_firmware_store) instead of the Pro 2 component; the instance drops the PRO2 parameter and five unused outputs. IRQ 7 default, DMA 1, MPU-401, menu, DSP loader and CRC check unchanged.",
+ "commit": "79ed592",
+ "manifest_sha256": "8ad446338008999cd0142c1fe8f9b930748a9f709500b4c11b6ac6fe5285ee5b",
+ "baseline": "build-20261215-sound.json (MiSTer seed 3, RBF b5281a67)",
+ "physical_tested": false,
+ "component": {
+  "palimSoundBlaster-dev": "0aafc484ce31f608f6e47d49c6978fd72703e785",
+  "files": {
+   "rtl/card/sb_card_mcu.sv": "GPL-3.0-or-later",
+   "rtl/card/sb_card_bridge.sv": "MIT",
+   "rtl/mcu/sb_mcu_iram.sv": "MIT",
+   "rtl/mcu/sb_firmware_store.sv": "MIT"
+  },
+  "not_compiled": "C/MS, OPL, analog chain and MiSTer endpoint of the component"
+ },
+ "builds": {
+  "mister": {
+   "device": "5CSEBA6U23I7",
+   "seed": 3,
+   "ALMs": 26004,
+   "registers": 28476,
+   "RAM_blocks": 113,
+   "block_memory_bits": 822115,
+   "DSP_blocks": 53,
+   "timing_passed": true,
+   "worst_ns_by_corner": {
+    "7_slow_1100mv_100c": {
+     "setup": 0.462,
+     "hold": 0.165
+    },
+    "7_slow_1100mv_-40c": {
+     "setup": 0.155,
+     "hold": 0.156
+    },
+    "MIN_fast_1100mv_100c": {
+     "setup": 3.263,
+     "hold": 0.03
+    },
+    "MIN_fast_1100mv_-40c": {
+     "setup": 3.591,
+     "hold": 0.01
+    }
+   },
+   "rbf": "PC1640_sound_20261215c.rbf",
+   "rbf_sha256": "b5281a675dc63512d5f4eae747f86d37360e2370b4a811ca74443ec9fb0fec39",
+   "readme_sha256": "1be0c07b5bc5fcfc8ed7284a13b63e9baf3164b19ded3a7ae692739e52bb3440",
+   "notes": [
+    "First seed tried.",
+    "The RBF is bit-identical to the build of build-20261215-sound.json (same build date): the component change leaves the synthesized netlist unchanged.",
+    "The DSP microcontroller multicycle constraints apply (exceptions report)."
+   ]
+  }
+ },
+ "sidi": "not rebuilt: of its compiled inputs only boards/mister/pc1640.sdc changes, in comment lines; it is staged for the SiDi but not used by it",
+ "simulations": {
+  "test_mister_sound": "passed, 53 checks; a mutant driving the SB request on DRQ 3 fails it (DMA request outside channel 1)",
+  "test_video_benches": "passed",
+  "prepare_verify_only": "sidi (127 files) and mister (200 files) passed"
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator 5.050 -Wall"
+ },
+ "publication_authorized": false
+}

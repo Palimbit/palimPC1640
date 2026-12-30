@@ -1,0 +1,49 @@
+{
+  "schema": "pc1640-tv-presentation-origin-v1",
+  "license": "MIT",
+  "base_commit": "a805ad56692bc958b8aab9e05b01f44e092d0e80",
+  "scope": "NativeTV200 board presentation with shared OSD; converted350TV and existing framebufferVGA retained. Qualified trial21bb6633 copied toSiDiSD; physical image validation pending.",
+  "inputs": [
+    {
+      "type": "primary-development-reference",
+      "title": "ITU-R BT.470-5 (1998), Tables1-1/1-2 and Fig2",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.470-5-199802-S!!PDF-E.pdf",
+      "use": "Numeric raster/pulse specifications, not copied RTL."
+    },
+    {
+      "type": "primary-development-reference",
+      "title": "EBU Tech3267 (1992), Figs1/2",
+      "url": "https://tech.ebu.ch/docs/tech/tech3267.pdf",
+      "use": "13.5MHz,864/720 samples and sampling reference; visible safe-window coordinates are project choices."
+    },
+    {
+      "type": "primary-development-reference-link-only",
+      "title": "CycloneIV Handbook ch5 / ALTPLL / TimeQuest",
+      "urls": [
+        "https://docs.altera.com/api/khub/documents/DPFO0fGh8sg3IEvmW2XYyQ/content",
+        "https://cdrdv2-public.intel.com/653943/mfug_altpll.pdf",
+        "https://cdrdv2-public.intel.com/774741/ug-683243-774741.pdf"
+      ],
+      "use": "Clock-control resource limits, NORMAL compensation, generated mux clocks and qualified multicycles; numeric/specification guidance, not copied RTL."
+    }
+  ],
+  "changes": [
+    "TV50/60 and safe/full controls on status2/4; old Covox remains removed. IGA preset label distinguishes BIOS switches from output connector.",
+    "Two-stage TV control synchronizers with field-boundary application; only the two first-stage CDC captures are excepted, later stages retain timing.",
+    "Shared mutually exclusive raster counters and horizontal0/1/2-step DDA.",
+    "Equalizing sequences5/6 half-lines; broad sync368/366 samples leaves64/63-sample gaps.",
+    "TV native geometry selection, shared clock-enabled OSD/lineRAM, capture/mailbox drain and fresh-frame qualification after resets.",
+    "VideoPLL40/48; mainPLL unchanged48/96. TV converted9/32 enable; pixel-qualified planner.",
+    "Static/inactive-VGA path definitions and TV-only3-cycle DDA constraints, checked by runtime state monitors and negative mutation.",
+    "Equivalent row-tag/OSD/geometry and counter compaction; steady board diagnosticLED instead of blink counter."
+  ],
+  "fidelity_limits": [
+    "Native IGA raster/registers, CPU8MHz,cache4KiB,SDRAM96MHz and original JTOPL retained.",
+    "Low progressive312/262-line rasters are50.08/60.05Hz, not exact625i/525i; RGB only, no chroma encoder or broadcast compliance claim.",
+    "Safe area downsampling may discard source columns; no pixel-perfect350TV claim.",
+    "NativeTV200 eligibility512..720columns,1..240rows; standard200 modes validated. Source cadences preserved;350 controls do not force native200 to50Hz.",
+    "Internal timing accepted in3corners under existing ownerSPI exception and documented mode/enable conditions. No physical CRT/board success claimed.",
+    "VGA remains framebuffer800x600/60, not a new mode-aware native line doubler."
+  ],
+  "earlier_base_commit": "ccada7bb91c4dcac22f30befec6a46912a2210c7"
+}

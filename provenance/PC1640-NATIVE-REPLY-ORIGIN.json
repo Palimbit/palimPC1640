@@ -1,0 +1,19 @@
+{
+  "schema": "pc1640-native-reply-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "82b8e5d892c4588a04c107f58befe0034286f6ec",
+  "license": "MIT; previous board/memory/PC1512 authorship retained",
+  "implementation": [
+    "Own memory-owner mux optimization: only completed system-native RAM reads may forward the held stream-bridge word at engine_done. No raw DQ or predicted data.",
+    "Consumer stall latches same valid/data in the existing response registers; write/ROS/EMS/IGA/raster/presentation and arbitration priorities unchanged.",
+    "Related-clock stream bridge, pad stage, refresh, DRAM timing, CPU/8284/8288/microcode/IP and4KiB cache unchanged.",
+    "Passive observer processes actual source completion before a same-edge reply; unit verifies old delayed and new same-edge cases and exact negative control.",
+    "Paired control/reply plus a third isolated combination with pre-existing EARLY_NATIVE_MISS; allCPU8/service48/SDRAM96/TV200/VRAM144/AMWC/posted2/codeAhead/nativeRead/ALE fixed."
+  ],
+  "source_sha256": {
+    "rtl/system/pc1640_sdram_output_bus.sv": "84876e8c812566e5a04c339270abab90b2e904013c146b909a31faf872803702",
+    "tools/pc1640_native_reply_variant.py": "4fdf23c75ff790868ee0e2b3c16dcc5dccb7f8e79ad4f0733d7963b5207cce9f",
+    "sim/pc1640_memory_path.hpp": "03f7f1acda4f0dd9b1174d347b2ef442e12b6127a07e36be458f3f28938f303b"
+  },
+  "physical_tested": false
+}

@@ -1,0 +1,19 @@
+{
+  "base_commit": "d9fe942e7d38b20fda478576e08e1c3fda606266",
+  "EU_before_sha256": "64fb34fc561841896c79408992af01802fe037e0a85c8ae2251abad836b4ea43",
+  "EU_after_sha256": "96b9b4b1be2bf7a674b9cc753e8db6065f59e098cb349790c3417bfe8d7de4b2",
+  "source": "Owner-authorized notice and read-only review of the independent PC1512 FPGA investigation. Adapted locally; no shared runtime library or checkout writes.",
+  "source_suggested_EU_sha256": "515a64ad0c994e25103075cdb7605bf2c20a74a2af2e9e3ab73bb51cf42c0104",
+  "license": "MIT original CPU RTL; retained notices",
+  "changes": "New decode_repeat_mode effective value in two string decode decisions only. No FDC, PEGA, board, SDRAM or ARM edits. Existing REP element/restart behavior unchanged.",
+  "sibling_repository_edited": false,
+  "schema": "pc1640-rep-fix-origin-v1",
+  "date": "2026-10-26",
+  "source_test_pattern": {
+    "file": "tools/cpu_eu_stream.py in owner PC1512 investigation",
+    "sha256": "824355f4aa3b1be21a54aa9b26453f858dae81bd795495a73663a5acab378ffa",
+    "license": "GPL-2.0-or-later",
+    "use": "Adjacent REP/string pattern reviewed; own360 then960cases additionally coverDF and actualDOS producerMOVSB/count11 in PC1640."
+  },
+  "validation_scope": "Own CPU regression and real DOS trace witness; hardware result of fixed PC1640 not yet observed. Companion reports20000SST andCoreMach references separately; not counted as own tests."
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "date": "2026-12-27",
+ "source_tree": "78719401f4ea7d902dd7b75f8fb5de8053db8616",
+ "quartus": "21.1.0 Lite",
+ "slack": "worst corner, ns",
+ "sidi": {
+  "seed": 1,
+  "logic_elements": 21705,
+  "of": 22320,
+  "setup": 0.233,
+  "hold": 0.143,
+  "setup_note": "the SPI_DO output to the board controller has its own check",
+  "rbf_sha256": "1e1c4c924f7ef74f3a8586706497f20679815347e423c561aee379845ea71e82"
+ },
+ "mister": {
+  "seed": 2,
+  "alm": 34888,
+  "of": 41910,
+  "setup": 0.416,
+  "hold": 0.05,
+  "rbf_sha256": "43af14ec6f4f2ca341f08d7ae29d9587fdca4c2b62d28d5108d61619167466fb"
+ },
+ "note": "Fit and timing analysis. A test on a board is another thing."
+}

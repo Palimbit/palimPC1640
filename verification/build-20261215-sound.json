@@ -1,0 +1,84 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-15",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "MiSTer sound cards in the expansion slots: Sound card AdLib / None / Sound Blaster on one JTOPL2, Sound Blaster 2.0 DSP (palimSoundBlasterPro2 482bbe5 sb_card_mcu PRO2=0, JT8051 f64dbe2) on IRQ 7 (default; 5 or 3 from the menu) and DMA 1 only, with DSP image load; MPU-401 in UART mode (palimPCPeripherals 7a45412 palim_mpu401_uart) at 330h, IRQ 3, MIDI on the MiSTer UART; pc1640_core PC1640_EXPANSION_BUS (MiSTer only, expansion I/O)",
+ "commit": "d685750",
+ "manifest_sha256": "6fa12252b79431d49a92182914c8b008d3162336632c7aeea1a0ca38f0e3b722",
+ "baseline": "build-20261214-drive35.json (MiSTer seed 3: 23,626 ALM, 109 RAM blocks)",
+ "physical_tested": false,
+ "builds": {
+  "mister": {
+   "device": "5CSEBA6U23I7",
+   "seed": 3,
+   "ALMs": 26004,
+   "registers": 28476,
+   "RAM_blocks": 113,
+   "block_memory_bits": 822115,
+   "DSP_blocks": 53,
+   "timing_passed": true,
+   "worst_ns_by_corner": {
+    "7_slow_1100mv_100c": {
+     "setup": 0.462,
+     "hold": 0.165
+    },
+    "7_slow_1100mv_-40c": {
+     "setup": 0.155,
+     "hold": 0.156
+    },
+    "MIN_fast_1100mv_100c": {
+     "setup": 3.263,
+     "hold": 0.03
+    },
+    "MIN_fast_1100mv_-40c": {
+     "setup": 3.591,
+     "hold": 0.01
+    }
+   },
+   "areas_ALM": {
+    "pc1640_mister_sound": 3441.3,
+    "pc1640_adlib (JTOPL2)": 550.3,
+    "pc1640_mister_sound_blaster": 2794.4,
+    "jt8051": 2164.9,
+    "sb_firmware_store": 62.9,
+    "pc1640_mister_mpu401": 64.4,
+    "pc1640_mister_audio_mix": 15.9,
+    "pc1640_mister_dsp_loader": 33.9
+   },
+   "rbf": "PC1640_sound_20261215b.rbf",
+   "rbf_sha256": "b5281a675dc63512d5f4eae747f86d37360e2370b4a811ca74443ec9fb0fec39",
+   "readme_sha256": "1be0c07b5bc5fcfc8ed7284a13b63e9baf3164b19ded3a7ae692739e52bb3440",
+   "notes": [
+    "First seed tried.",
+    "The core's own AdLib is disabled on MiSTer and pruned; the OPL2 is the one in pc1640_mister_sound.",
+    "The DSP microcontroller multicycle constraints apply (exceptions report: Complete)."
+   ]
+  }
+ },
+ "sidi": "not rebuilt: of its compiled inputs, pc1640_core.sv changes only inside PC1640_EXPANSION_BUS, which the SiDi does not define (its Verilator-preprocessed text is identical to the previous revision), pc1640_about.vh gains a macro the SiDi menu does not use, and pc1640_mister_conf.vh and boards/mister/pc1640.sdc are staged for the SiDi but not used by it; lint passes",
+ "simulations": {
+  "test_mister_sound": "passed, 53 checks, test program not DSP firmware; mutations that move the SB request to channel 3 or remove the channel guard fail the bench",
+  "test_video_benches": "passed",
+  "prepare_verify_only": "sidi and mister passed"
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator 5.050 -Wall"
+ },
+ "publication_authorized": false,
+ "interrupts_and_dma": {
+  "default_map": "HD controller IRQ 5 / DMA 3, Sound Blaster IRQ 7 / DMA 1, MPU-401 IRQ 3: nothing shared",
+  "irq7": "the parallel port drives IRQ 7 only while its control bit 4 is set (rtl/pc1640_parallel.sv:33; reset value 04h at :39); a program that enables it shares IRQ 7 with the Sound Blaster",
+  "status_bit_37": "reserved (was SB DMA)"
+ },
+ "superseded": {
+  "commit": "40e0c93",
+  "seed": 3,
+  "ALMs": 26140,
+  "worst_setup_ns": 0.344,
+  "worst_hold_ns": 0.022,
+  "rbf_sha256": "b1b4ebab0e1b98a32236f90fcd6a0558fd55332de5a0b7445baa4fbec9df6f31",
+  "note": "SB IRQ 5/7/3 with default 5 and DMA 1/3; replaced by the IRQ 7 default and DMA 1 only"
+ }
+}

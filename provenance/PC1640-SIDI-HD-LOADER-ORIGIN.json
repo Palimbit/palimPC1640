@@ -1,0 +1,21 @@
+{
+  "schema": "pc1640-sidi-hd-loader-origin-v1",
+  "date": "2026-10-27",
+  "baseline_pc1640_commit": "701320385ee0ef8977a3c405512d67c73492e970",
+  "reference_project": "independent local PC1512 repository; no edits",
+  "reference_head": "243bd0595fef8059de13aa4de94993300702a27d",
+  "reference_working_snapshot": true,
+  "reference_files_sha256": {
+    "docs/sidi-hd-file-index.md": "36d2f58f51256bc27344627a8eeaea1e7b33af4977b22738202e31f91d76d046",
+    "evidence/sidi-hd-loader-index5-20261027/summary.json": "1d39f469f1ed562a1825cd20463b3bcfb65a18ca67dfd001d8037362242ba8e0",
+    "rtl/system/pc1512_sidi_manager.sv": "650217fbb5ec6fccfe822baf8cd7226256ba7a78c77efc182260fa242deb1ae2"
+  },
+  "reference_observation": "PC1512 physical menu BIOS/A/B/HD/ROM sends HD index5; not a PC1640 capture",
+  "adaptation": "Own full-byte comparator for HD3/5 plus PC1640-only menu reorder BIOS/A/B/HD/ROM; preserves BIOS0/1/2 and all existing size/readback controls. Tests authored locally. No external CPU source consulted.",
+  "reference_code_license": "MIT; full PC1512 loader not copied",
+  "pc1640_physical_index": "unobserved; previous second-position alias2 collision is inferred and reproduced only in simulation",
+  "firmware_binary_identity": "not established",
+  "board_programmed": false,
+  "roms_patched": false,
+  "historical_features_removed": false
+}

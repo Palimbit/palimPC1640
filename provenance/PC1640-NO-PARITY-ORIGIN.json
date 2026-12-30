@@ -1,0 +1,24 @@
+{
+  "schema": "pc1640-source-origin-v1",
+  "date": "2026-10-31",
+  "base_commit": "fb45843195ed95e00e4e84ec96550acc3207933c",
+  "authorship": "Authored MIT optional RAM-parity generation/checking selector and tests, reusing the unchanged cached/backing protocol. No new third-party code imported.",
+  "owner_scope": "Owner explicitly prioritizes measured original CPU/RAM speed and authorizes disabling RAM parity if closer. Preserve parity-on option and4KiB/96MHz/TV200 comparison.",
+  "mode": "RAM_PARITY defaults1 in source; opt-in helper sets wrapper0 and forwards it to both cached/uncached backing. Data/masks/cache coherence retained; separate parity READ/WRITE and RAM parity errors omitted. UART/FDC parity/CRC and other peripherals unaffected.",
+  "clock_changes": false,
+  "CPU_core_changes": false,
+  "tested_negative_control": "Coherence/invalidation mutation must still be rejected in no-parity mode.",
+  "active_fit_metadata_note": "Active fit froze the earlier builder with legacy historical_functions_removed=False. The snapshot RAM_parity receipt explicitly disables it; raw result will be preserved and qualified receipt corrected. Builder now records omission for future runs; no compiled RTL differs.",
+  "source_sha256": {
+    "rtl/system/pc1640_parity_memory.sv": "1e4b0b416b5a22ecbb5679e37de357056b59dd1e0e567e279af4c64f0988c0b6",
+    "tools/pc1640_parity_mode_variant.py": "8d958b19cf6c49941d227c5f79e6d88ca36bf2586a385cf18af91f498d1e2f72",
+    "tools/run_pc1640_topbench.py": "8c765d602ba2faa9f980c3fa75aef1a8a4c87353ad5844ecc689bf3870fd3d33",
+    "tools/build_pc1640_sidi.py": "e860509e066a68cd250b411dc0d07342988782947ee3eed169b5db82863fd2fe",
+    "tools/run_pc1640_platform.py": "a03569723d9e0820c5d0b3867cf80186544f386ca6e39729fae0d26de7d630b9",
+    "tools/check_pc1640_read_cache.py": "a649bf4fb31e96ace9a9fc8412bae19f5f4f7e75574b3c64efc6b2655f83a46a",
+    "sim/pc1640_read_cache_test.cpp": "e40b6092ae675d034af48e2a57a4f30c9f2e0607ac45cf7f6ed6637a4b8ca5de",
+    "tools/compare_pc1640_topbench.py": "9aa3abb3c98533bf40067ea4a94f764dd70c45e7facba7871f1bd1db34883e0c",
+    "tools/analyze_pc1640_memory_path.py": "869f70dc2a1d704edeab96c20c296ca8e3736ff952b62691a52d5f0165d51826",
+    "tools/analyze_pc1640_parity_mode.py": "eb012942f143ddef2df50741b260792d9fe155b7066934a75f383d7869520103"
+  }
+}

@@ -1,0 +1,160 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 rtzor (Palimbit). See LICENSE.
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE22F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY pc1640_sidi_pc_top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY reports
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name SEED 2
+set_global_assignment -name SDC_FILE source/pc1640-output.sdc
+set_global_assignment -name VERILOG_MACRO "SYNTHESIS=1"
+set_global_assignment -name VERILOG_MACRO "PC1640_ALTERA_SPI_CLOCK=1"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA0_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to *
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to SPI_DO
+set_instance_assignment -name CURRENT_STRENGTH_NEW "8MA" -to SPI_DO
+set_global_assignment -name CYCLONEII_OPTIMIZATION_TECHNIQUE AREA
+# The short JTOPL delay lines stay in logic: as shift-register RAM each one
+# takes whole M9K blocks for a few hundred bits.
+set_instance_assignment -name AUTO_SHIFT_REGISTER_RECOGNITION OFF -to "*|jtopl:u_base|jtopl_op:u_op"
+set_instance_assignment -name AUTO_SHIFT_REGISTER_RECOGNITION OFF -to "*|jtopl_eg:u_eg|jtopl_sh_rst:u_egsh"
+set_global_assignment -name AUTO_RESOURCE_SHARING ON
+set_global_assignment -name FITTER_EFFORT "STANDARD FIT"
+set_global_assignment -name GENERATE_RBF_FILE ON
+set_parameter -name FONT_CACHE 1
+set_parameter -name OUTPUT_CONVERTER 1
+set_parameter -name MEMORY96 1
+set_location_assignment PLL_1 -to "pll|altpll_component|auto_generated|pll1"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_A[*]"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_BA[*]"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_nCS"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_nRAS"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_nCAS"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_nWE"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_DQML"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_DQMH"
+set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to "SDRAM_DQ[*]"
+set_instance_assignment -name FAST_OUTPUT_ENABLE_REGISTER ON -to "SDRAM_DQ[*]"
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_queue.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_biu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_eu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_eu_compact.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_minimal.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8288.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_maximum.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8284.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_inputs.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_frontend.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim8086_isolated.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_menu_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_cpu_bus48.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_posted_writes.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_code_read_ahead.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_system_control.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_parallel.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_dma_bus48.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_parity_memory.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pit_channel.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pit8253.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_fdc765.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_dma_rqgt.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_cells.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_device.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_font_cache.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_font_shadow.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_iga.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_mapper.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_planar.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_registers.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_renderer.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pega1a_timing.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_xt_fixed_disk.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_fdc765_step_events.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_drive_sound_pcm.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_drive_sound_floppy.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_ems.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_adlib.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_audio_mix.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl2.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_acc.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_csr.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_div.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_cnt.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_comb.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_ctrl.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_final.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_pure.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_eg_step.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_exprom.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_lfo.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_logsin.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_mmr.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_noise.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_op.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pg.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pg_comb.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pg_inc.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pg_rhy.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pg_sum.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_pm.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_reg.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_reg_ch.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_sh.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_sh_rst.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_single_acc.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_slot_cnt.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/jtopl_timers.v
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_spi_rx_clock.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sidi_manager.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_mist_spi.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_mist_inputs.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_mist_osd.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sidi_service.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_multiport.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_engine.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_stream.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_stream_bridge.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_output_bus.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_capture.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_capture_blocks.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_reader.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_timing.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_line_ram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_osd.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sidi_pc_top.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sidi_pll.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_output_clock.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_sdram_phy.sv
+source source/pc1640-pins.qsf
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to SPI_DO
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to SPI_SS2
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to SPI_SS3
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to CONF_DATA0
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to UART_RXD
+
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name ROUTER_TIMING_OPTIMIZATION_LEVEL MAXIMUM
+
+set_global_assignment -name PLACEMENT_EFFORT_MULTIPLIER 3.0
+
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_pic8259.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_dma8237.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_uart8250.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_uart_clock48.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_amstrad_xt_keyboard.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_amstrad_xt_keyboard_rx.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_amstrad_xt_mouse.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_rtc146818.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_rtc_clock48.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_battery_rtc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_battery_media.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/palim_fdc765_seek_delay.sv
+set_global_assignment -name SYSTEMVERILOG_FILE source/pc1640_monitor_colour.sv

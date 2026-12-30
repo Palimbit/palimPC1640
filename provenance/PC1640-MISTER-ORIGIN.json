@@ -1,0 +1,96 @@
+{
+  "schema": "pc1640-mister-origin-v1",
+  "date": "2026-10-26",
+  "base_commit": "a5e77b54c189b365ff83520e29726a32c6250f6b",
+  "machine": "owned native PC1640 core, unchanged CPU/PEGA/board behavior in this platform session",
+  "framework": {
+    "repository": "https://github.com/MiSTer-devel/Template_MiSTer",
+    "revision": "5dda37366d02b04b8448da7b322235c1831af811",
+    "path": "vendor/mister-framework",
+    "original_files_unchanged": true,
+    "staging_only_addition": "sys/pll_q21.qip is an unchanged copy of sys/pll_q17.qip for the version selector; own core PLL/SDC/top are separate",
+    "license": "per-file notices: GPL-2.0, GPL-2.0-or-later, hps_io GPL-3.0-or-later, Intel/Altera IP notices",
+    "build_manifest_derivation": "Generate a separate QIP omitting only original SDC reference and a separate settings script pointing to it. One ordered composite sources original framework SDC then own native SDC. No original vendor bytes modified."
+  },
+  "copied_transport_helpers": {
+    "path": "vendor/mister-input",
+    "license": "GPL-3.0-or-later",
+    "source": "owned local fpgaMach/rtl/platform, independent file copies, no runtime repository dependency; no CPU or other machine RTL imported"
+  },
+  "adaptations": [
+    {
+      "source": "rtl/system/pc1640_sidi_manager.sv",
+      "source_sha256": "3016be5ca2d53db49d8dbbb83d27a88f7074ed3665723300de1fab95d412ab27",
+      "destination": "rtl/platform/pc1640_mister_loader.sv",
+      "license": "MIT"
+    },
+    {
+      "source": "rtl/system/pc1640_sidi_service.sv",
+      "source_sha256": "ee4c8402c0184dcd66344926d931ffb5c61577ba1423821e8da02bd25a388ef7",
+      "destination": "rtl/platform/pc1640_mister_service.sv",
+      "license": "MIT"
+    },
+    {
+      "source": "sim/pc1640_platform_diagnostic.asm",
+      "source_sha256": "7450196c85ad17dd68ea1b21673fb187ad4cc2e27bae09a411c27c0180b4863f",
+      "destination": "sim/pc1640_mister_diagnostic.asm",
+      "license": "MIT"
+    },
+    {
+      "source": "vendor/pc1512-vdu/sim/sdram_command_model.sv",
+      "source_sha256": "5f7a11c186624d4119c7140dfa132b526c9137eac55356e47ff12799d8301dfe",
+      "destination": "sim/pc1640_mister_sdram_model.sv",
+      "license": "MIT"
+    },
+    {
+      "source": "boards/sidi/pc1640-board.sdc",
+      "source_sha256": "961c37f3c9935e80e687e89314ab58a3c93faeeb68186265701e1a7e547145f0",
+      "destination": "boards/mister/pc1640.sdc",
+      "license": "MIT"
+    },
+    {
+      "source": "vendor/pc1512-board/pc1512_sdram_phy.sv",
+      "source_sha256": "a1f3505176a3269be98efad2148a2eaaafd5c27359031769ca356af0f118c7f3",
+      "destination": "rtl/board/pc1640_mister_sdram_phy.sv",
+      "license": "MIT",
+      "change": "Separate capture clock at180 degrees, forwarded clock184.5 degrees; retain output tristate. Current PHY validated separately from ideal-clock service model."
+    }
+  ],
+  "firmware": "External private48KiB bundle, ROS16KiB plus IGA32KiB; no firmware embedded or patched",
+  "module_policy": "Standard32/64/128MiB MiSTer modules use sparse chip0 subset, preserving all native machine memory; geometry tests do not claim hardware observation",
+  "related_input_notice": "Owner-authorized PC1512 chat notice: SiDi ARM may send manual index2 and its SPI keyboard FIFO can block management. Not imported as hardware evidence for MiSTer. Main F0 explicit index and HPS/input isolation are reviewed separately.",
+  "main_protocol_reference": {
+    "repository": "https://github.com/MiSTer-devel/Main_MiSTer",
+    "revision": "e836aea7a5a6a362016c2c89d2f8fa560c162dca",
+    "menu.cpp_sha256": "2ab463206f23da644e9d6452407ffdc678de2246f1cdacb2d033ce33f95be918",
+    "user_io.cpp_sha256": "8a6262fd3eafa40052c8b1074f957311bbbd7eb2788571d38750fb00e7332b01",
+    "conclusion": "Explicit F0 selects index0, boot.rom default index0. Development source inspection, not observed ARM execution; no Main firmware changed."
+  },
+  "sidi_functional_base": {
+    "RBF_sha256": "9cbcddb9706a4003ae95abcb3b53cfa7a61b5a12970bc17761db55959eed8715",
+    "shared_RTL": {
+      "rtl/system/pc1640_dma_bus48.sv": {
+        "base_sha256": "175fe5f6a087b6f0f4abf37f0c1190a50f5ca2406192519dea9c8a1108e5a1d4",
+        "candidate_sha256": "61ea79361a5a0e77459065ff64dbff1f6e52cd6c865e1677e3577e13d4583f57"
+      },
+      "modules/palimPEGA1A/rtl/video/pega1a_device.sv": {
+        "base_sha256": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+        "candidate_sha256": "ea19221ea14e037362174494a0cc8ae567601d7f97bf0188cbb6d9a1007374ed"
+      },
+      "modules/palimPEGA1A/rtl/video/pega1a_mapper.sv": {
+        "base_sha256": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+        "candidate_sha256": "cca4873ae4fa630914e194b5366f829782c3e041781ce904c2043b8f918991c0"
+      },
+      "modules/palimPEGA1A/rtl/video/pega1a_renderer.sv": {
+        "base_sha256": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+        "candidate_sha256": "9d2d97444cb4d4248a8b91b80d264ab178246cd66500c264ab23b19ec645e90f"
+      },
+      "vendor/palim8086/rtl/cpu/pc1512_8086_eu.sv": {
+        "base_sha256": "720f68bf3c7a81d00649ffae6511280d4ed87aad78699a904da3bf4b7e65405b",
+        "candidate_sha256": "e88ecbd21be00e41c5df8530797c8867da55ed37b4f3b2f12c5ff753a0c7b347"
+      }
+    },
+    "license": "Preserve the original per-file notices and component licenses.",
+    "CPU_GPR_source": "PC2086 register selector adapted and cycle-checked on PC1640, 2026-11-08."
+  }
+}

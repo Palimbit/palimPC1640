@@ -1,0 +1,33 @@
+{
+  "schema": "pc1640-read-cache-origin-v1",
+  "date": "2026-10-30",
+  "scope": "Owner requests using M9K for memory speed, without reclaiming/removing font or video buffers. Experimental snapshots only; no production selection, bitstream installation or historical device removal.",
+  "implementation": "Authored PC1640 system-port cache around its existing parity backend. Synchronous word/tag memories, direct mapping, 256 entries of 32 bits, invalidation on every observed write, clean full-word parity required before RAM allocation.",
+  "references_reviewed": [
+    {
+      "project": "PC1512 independent worktree",
+      "revision_context": "243bd0595fef8059de13aa4de94993300702a27d",
+      "path": "rtl/experimental/pc1512_read_buffer_bram.sv",
+      "sha256": "4b3b9af45ed43b42bcc64e7ef9c768c63af6cbda44120379089a09058bcf892c",
+      "license": "MIT",
+      "use": "Reviewed synchronous M9K tag/data storage and scrub/invalidate design. PC1640 integrates below shared CPU/DMA/loader arbitration, not the PC1512 ALE-side interface. Working file hash identifies exact consulted input; revision context does not claim this file is committed."
+    },
+    {
+      "project": "PC1512 independent worktree",
+      "path": "rtl/system/pc1512_cpu_bus48.sv",
+      "sha256": "369b077b69143948d20b374a792267a233f948f3a9368e541f052d01d8e76ed8",
+      "license": "MIT",
+      "use": "Existing native-word snapshot recipe retains its previous adaptation provenance. No PC1512 VRAM delays, memory map or CPU state copied into PC1640."
+    }
+  ],
+  "source_license": "MIT; existing project and per-file authorship retained. Combined expanded core retains the existing GPL-3.0-or-later distribution terms.",
+  "hardware_fact": false,
+  "clock_changes": false,
+  "requested_additional_M9K": 2,
+  "production_default": "READ_CACHE=0",
+  "limits": [
+    "All logical writes must pass the shared system port; cache coherence does not cover hidden testbench/process mutations of SDRAM behind that port.",
+    "Cold misses retain backing SDRAM and parity latency. This is not an artificial CPU clock or opcode timing adjustment.",
+    "A new full SiDi fit, timing review and TOPBENCH result are required; simulation is not physical qualification."
+  ]
+}

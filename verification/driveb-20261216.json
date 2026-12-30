@@ -1,0 +1,21 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-16",
+ "physical_tested": false,
+ "component": {
+  "palimPCPeripherals-dev": "eceb34185e7081abebd79269aa5ad37bebd8feb4",
+  "branch": "fix/fdc-absent-drive (not merged)",
+  "inputs": "palim_fdc765 no_drive[1:0], b_40_cylinders",
+  "refs": "Palimbit/palimPCPeripherals-dev#89"
+ },
+ "builds": "none: RBFs are to be built from main after the merges (owner decision); area and timing not measured for this change",
+ "change": "Drive B option 720K / 360K / Off on status bits 28:27 (both boards); bit 6, once Drive B On/Off, is reserved and not read. pc1640_menu_board takes the setting at CPU reset: floppy_b_disabled to no_drive[1] and the CMOS equipment byte, floppy_b_40 to b_40_cylinders. drive_b_ready is 1 in all settings: the core holds the one 765 RDY pin high (R171); the main board's RDY wiring for drive B is not legible in the scanned Technical Reference, so the PC1512 rule (TR 1.12.1 item 4) is followed. Drive B takes 737,280- or 368,640-byte images; its medium is present only when the drive is fitted and the image matches its type. Drive sounds: a 360K B plays the 5.25-inch set. MiSTer: Floppy A 360K, Floppy B 720K (H0) / Floppy B 360K (H2) on slot 1. SiDi menu kept at 1,023 bytes by shortening, on both boards: BIOS language -> Language, Floppy B: -> Floppy B, About 'Experimental build' -> 'Experimental'.",
+ "simulations": {
+  "test_menu_board": "new bench (tools/test_menu_board.py), passed, 33 checks: Drive B codes 0-15 with requested[6] toggled map to floppy_b_disabled/floppy_b_40 only at CPU reset, default 720K, other options keep their bits",
+  "negative_controls": "360K decoded from drive_b[0] alone: test_menu_board fails (Drive B code 3)",
+  "test_mister_sound": "passed, 53 checks",
+  "prepare_verify_only": "sidi (127 files) and mister (200 files) passed",
+  "not_covered": "service-level decode (status bits 28:27 to drive_b), disk image size acceptance and the core wiring to palim_fdc765 are checked by lint and inspection only; PC1640 has no manager bench"
+ },
+ "lint": "both boards passed, Verilator 5.050, no open inputs"
+}

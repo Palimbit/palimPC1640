@@ -1,0 +1,99 @@
+{
+ "schema": "palimPC1640-build-record-v1",
+ "date": "2026-12-17",
+ "tool": "Intel Quartus Prime Lite 21.1",
+ "change": "The menu option Analog output (status bits 21:20) is removed on both boards; the analog output follows the framework: on the SiDi the firmware's scandoubler_disable (mist.ini, TV 15 kHz when set), on MiSTer forced_scandoubler (MiSTer.ini, VGA when set). Bits 21:20 are reserved and not read. TV rate and TV framing stay and apply whenever the output is TV 15 kHz. Owner decision 2026-12-17: a saved TV 15 kHz left a VGA monitor without a picture or a way to reach the OSD.",
+ "base_commit": "8635d0c",
+ "manifest_sha256": "595e396ada9634b7c135beaddfb9cc04fe2a955ac29892d2091528be62743330",
+ "baseline": "release builds of 2026-12-16 from 8635d0c, seed 1 on both boards (SiDi 21,336 LE, worst non-SPI setup 0.981 ns fast corner; MiSTer 26,684 ALM, worst setup 0.092 ns, hold 0.009 ns)",
+ "physical_tested": false,
+ "menu": {
+  "sidi_menu_bytes": 977,
+  "sidi_menu_limit": 1023,
+  "previous_sidi_menu_bytes": 1023,
+  "about_page": "unchanged (P5 lines, status bit 31)"
+ },
+ "builds": {
+  "mister": {
+   "device": "5CSEBA6U23I7",
+   "seed": 1,
+   "ALMs": 26125,
+   "registers": 28327,
+   "RAM_blocks": 113,
+   "block_memory_bits": 822115,
+   "DSP_blocks": 53,
+   "timing_passed": true,
+   "worst_ns_by_corner": {
+    "7_slow_1100mv_100c": {
+     "setup": 0.367,
+     "hold": 0.256
+    },
+    "7_slow_1100mv_-40c": {
+     "setup": 0.04,
+     "hold": 0.16
+    },
+    "MIN_fast_1100mv_100c": {
+     "setup": 3.106,
+     "hold": 0.136
+    },
+    "MIN_fast_1100mv_-40c": {
+     "setup": 3.471,
+     "hold": 0.105
+    }
+   },
+   "build_date": "261217",
+   "rbf_sha256": "ae2588ba94cd734602ad2d89b31d3cfcd8742801f8a02f07e4c7aa7470b5cf0c",
+   "readme_sha256": "057ad96c6865292cfe18f6ff08f0f2dc2dd55ea1f4d39466ac4ca94624a1a96d",
+   "notes": [
+    "First seed tried."
+   ]
+  },
+  "sidi": {
+   "device": "EP4CE22F17C8",
+   "seed": 1,
+   "logic_elements": 21372,
+   "registers": 7904,
+   "memory_bits": 443040,
+   "multiplier_9bit": 19,
+   "timing_passed": false,
+   "timing_accepted": true,
+   "worst_ns_by_corner": {
+    "8_slow_1200mv_85c": {
+     "setup": -1.37,
+     "hold": 0.393,
+     "negative_setup_path": "tx_bit -> SPI_DO (accepted exception)"
+    },
+    "8_slow_1200mv_0c": {
+     "setup": -0.836,
+     "hold": 0.371,
+     "negative_setup_path": "tx_bit -> SPI_DO (accepted exception)"
+    },
+    "MIN_fast_1200mv_0c": {
+     "setup": 0.995,
+     "hold": 0.122
+    }
+   },
+   "payload_nets": "2/2 analyses, 45/45 bits",
+   "build_date": "261217",
+   "rbf_sha256": "242b3078c25c31204d18550febda717295cc2c367fd6ab43b226dbd56f1b7201",
+   "readme_sha256": "2e0ffc24b08992983d3b4047432ba412e9db4fed1d23db341547c74c67261c21",
+   "notes": [
+    "First seed tried.",
+    "Only negative setup is the accepted SPI_DO output path; TIMING_ACCEPTED 1."
+   ]
+  }
+ },
+ "simulations": {
+  "test_menu_board": "passed, 33 checks",
+  "test_mister_sound": "passed, 53 checks",
+  "test_video_benches": "passed",
+  "prepare_verify_only": "sidi (127 files) and mister (200 files) passed",
+  "not_covered": "no bench drives the analog output selection (the SiDi manager and the MiSTer top have no bench); the reduction to the ini flag is checked by lint and inspection only"
+ },
+ "lint": {
+  "mister": "passed",
+  "sidi": "passed",
+  "tool": "Verilator 5.050 -Wall"
+ },
+ "publication_authorized": false
+}

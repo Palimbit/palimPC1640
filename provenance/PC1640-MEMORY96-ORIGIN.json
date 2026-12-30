@@ -1,0 +1,38 @@
+{
+  "schema": "pc1640-memory96-origin-v1",
+  "date": "2026-10-31",
+  "license": "MIT; retain original project and per-file authorship",
+  "owner_scope": "More cache without removing historical functions; related SDRAM96MHz as PC1512; CPU remains8MHz. Owner explicitly excludes known external SPI finding from acceptance, raw reports retained.",
+  "reference_project": "PC1512 independent worktree, read-only; no compilation/editing of that project",
+  "reference_artifact": "build/menu-credits-20261030/full-E22-seed6 (qualified8KiB cache,50M9K); not the old rtl/system source or uncompiled next-core folder",
+  "reference_source_context_commit": "243bd0595fef8059de13aa4de94993300702a27d",
+  "exact_reviewed_inputs_sha256": {
+    "pc1512_cpu_bus48.sv": "5afc9ef11c597929b1494d30938ffafe2c581ca6285f4b0d07ab92d8c1e26c81",
+    "pc1512_read_buffer_bram.sv": "c8cf3d3a7942492af1e2485b9bb35ab672f496d288ccfbc74d03381380a54cf9",
+    "pc1512_posted_cpu_bus48.sv": "0d2e6263a520260faf49dd97d211fccc4b0f869c16df7e518ff72f939c751d26",
+    "pc1512_posted_writes.sv": "46d84cb322640365c13ea665031193ab5f74476078775ac613d6dc73caa5e9e0",
+    "pc1512_read_reservation.sv": "5e505e8bab357eaccfbbe99248b484b67760194964f8b5e69ae77486c6816ac5",
+    "pc1512_code_read_ahead.sv": "257df80a0cc37392ce3a671d5961ed870cefe23a49c043338caa2b1d2f2fe68c",
+    "pc1512_sdram_clock_bridge.sv": "9c94fec04c97f85fc04cc09addf0161967a56a8725d665d70cff09a59e132000",
+    "pc1512_sdram_engine.sv": "6a6ba078747133fe304c1763dc806af8b51c89f3a0fe1971c9a07509fcd0b752",
+    "pc1512_sidi_pll.sv": "a0470468e09e9ac609ac230248dff647ea0bc48f6b126c48c7485d2d7f9b856d",
+    "pc1512_sdram_phy.sv": "a1f3505176a3269be98efad2148a2eaaafd5c27359031769ca356af0f118c7f3",
+    "pc1512-board.sdc": "86078714fe963de5b32bf8ec1cd8ef047f8628b7c0bfa22d630f6adb1a76c809",
+    "sdram_pin_model.sv": "62c628bbc1fa8971e2ecae63ca6dff4627e503d2d41ce9cfb0e8145f387fcf92",
+    "memory_clock_pin_tb.sv": "e7cdb49cff7ab76308b3201474ab23c51a581d8d1689bb3c56f805c2a00c3793"
+  },
+  "use": "Reviewed same-PLL held-bundle/toggle reset/pad pattern, PHY phases and existing MIT pin checker. PC1640 stream-prefill/read ownership logic authored for its own open-row five-client bus.",
+  "status": "Complete SiDi4KiB/96MHz integration validated in component, native expanded platform, original DOS/TOPBENCH and full routed fit. Physical qualification and installation pending.",
+  "production_selected": false,
+  "physical_programmed": false,
+  "new_RBF": false,
+  "clock_placement": "Force principal pll|altpll_component|auto_generated|pll1 to PLL_1; same site as reviewed qualified PC1512. Automatic PLL_3 lost DQ setup with the second presentation PLL. No timing constraints relaxed.",
+  "pad_placement": "FAST_OUTPUT_REGISTER on SDRAM address,bank,control,DQM,DQ and FAST_OUTPUT_ENABLE_REGISTER on DQ, as in the reviewed qualified PC1512 QSF. Registered pad stage preserved, not an extra protocol cycle.",
+  "placement_reference_sha256": {
+    "SDRAM-input-setup.rpt": "641098882ee7562295de3c01e2a56a73cd17f5992966e05df462541ab21e96c9",
+    "timing-summary.txt": "8abdda1d9d106df3dfba53be027c185d1e032ded7d0ca50a2217a7b904898232",
+    "physical-clocks.rpt": "a9bd627a0626826a6be1ccdf5fe5ee2569a5cc095485fedb30e65a0e79b5bf8d",
+    "pc1512.qsf": "2db355430750cbe0da0b29d407faff75f930bcaffe36d9f9941a276d8275dfb8"
+  },
+  "pin_checker": "Queued BL2 adaptation of recorded MIT checker. Real vendor PHY, ideal related clocks at fitted quantized6.944/6.076ns, TAC6.6ns/TOH1.8ns, command/write setup1.5ns and hold0.8ns. Wrong-capture negative detects readback failure. Routed FPGA timing is separate."
+}

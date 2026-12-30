@@ -1,0 +1,109 @@
+{
+  "schema": "pc1640-source-origin-v1",
+  "base_commit": "5a2a8316ee699c9459c56d704e71487b7abb6928",
+  "date": "2026-10-31",
+  "AMWC_source": "Unmodified pinned palim8086/pc1512_8288.sv and maximum-mode AD pins; new PC1640 adapter consumes existing AMWC output for native RAM only. No PC1512 checkout consulted or edited.",
+  "CPU_revision": "c8cc71f3067b849f21da8d125c6d726c5b129e4e",
+  "observer_authorship": "Authored passive observer and tests; instruction prefixes/timer-wrapper semantics informed by Jim Leonard TOPBENCH MIT source. Copyright (c) 2024 Jim Leonard; full MIT notice retained in canonical development reference author-LICENSE (below). No original document/firmware/program copied into this repository.",
+  "reference_limit": "Source revision is explanatory, not claimed identical to owner 0.38a executable or physical reference binary. Runtime recognizes five body prefixes and consistent timer calls after the original program unpacks itself.",
+  "references": [
+    {
+      "id": "pc1640-topbench-author-btsuites-pas",
+      "path": "docs/development/topbench-author-ffff934c/author-BTSUITES.PAS",
+      "sha256": "5bf3f1b3ecfc94f4c71bf2549d183fd5c229cb9b2aa4ccfd5f9b6be1383ea2a9",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/BTSUITES.PAS",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-license",
+      "path": "docs/development/topbench-author-ffff934c/author-LICENSE",
+      "sha256": "867626c6ff1423e2f16c64e1de87da137e270e5688bc06881cd58bb0c6d3e4f7",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/LICENSE",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-mblock-inc",
+      "path": "docs/development/topbench-author-ffff934c/author-_MBLOCK.INC",
+      "sha256": "d0e493339dc314672c24a4c270884a2d71fb1f2c9b2bc2d4d13c8d67cb1b11b8",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/_MBLOCK.INC",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-ea-inc",
+      "path": "docs/development/topbench-author-ffff934c/author-_EA.INC",
+      "sha256": "d346debd2d622922e95a104107108f9a113326d4a43d24e1bc3c8a0a4b372e2e",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/_EA.INC",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-opcodes-inc",
+      "path": "docs/development/topbench-author-ffff934c/author-_OPCODES.INC",
+      "sha256": "249a3256b5274677016f141760f21f1e5fdb34acd0babc9aa0a0018808b14a2e",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/_OPCODES.INC",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-vidmem-inc",
+      "path": "docs/development/topbench-author-ffff934c/author-_VIDMEM.INC",
+      "sha256": "bbce3c5b88b494a970f53fefe8aab773f027c34825f79eb07333d6fee25898b8",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/_VIDMEM.INC",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    },
+    {
+      "id": "pc1640-topbench-author-3dgames-inc",
+      "path": "docs/development/topbench-author-ffff934c/author-_3DGAMES.INC",
+      "sha256": "a924d0b024570ec305d49e1b211ac0583ae8ca8c90e9248bf99d691dcd5df110",
+      "source": {
+        "type": "development-reference",
+        "url": "https://raw.githubusercontent.com/MobyGamer/TOPBENCH/ffff934c87f00774aab930f4b5fbc1f91bbc8586/_3DGAMES.INC",
+        "acquired_at": "2026-10-30",
+        "notes": "Original bytes retained. Author sources and MIT license are explanatory references pinned to ffff934c87f00774aab930f4b5fbc1f91bbc8586, not proven identical to the physical-capture binary.",
+        "revision": "ffff934c87f00774aab930f4b5fbc1f91bbc8586",
+        "license": "MIT, see author-LICENSE"
+      }
+    }
+  ],
+  "modified_submodules": false,
+  "historical_board_AMWC_wiring_verified": false,
+  "CPU_or_program_state_injected": false,
+  "CPU_reference_sha256": {
+    "vendor\\palim8086\\rtl\\cpu\\pc1512_8288.sv": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03",
+    "vendor\\palim8086\\rtl\\cpu\\pc1512_8086_maximum.sv": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f"
+  }
+}

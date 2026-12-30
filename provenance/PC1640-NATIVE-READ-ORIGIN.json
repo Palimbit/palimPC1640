@@ -1,0 +1,25 @@
+{
+  "schema": "pc1640-native-read-origin-v1",
+  "date": "2026-11-01",
+  "base_commit": "1e0ecdc3f714a3a5ed24131a5c2a8e498a5171e4",
+  "license": "MIT; existing PC1640 and PC1512 authorship retained",
+  "reference": {
+    "PC1512_revision": "243bd0595fef8059de13aa4de94993300702a27d",
+    "profile": "build/floppy-formats-20261030/profile/pc1512_cpu_bus48.sv",
+    "sha256": "5afc9ef11c597929b1494d30938ffafe2c581ca6285f4b0d07ab92d8c1e26c81",
+    "use": "Read-only comparison of direct native demand/response path; no CPU adapter RTL copied in this phase"
+  },
+  "implementation": [
+    "Own PC1640 global cache retains CPU/DMA/loader coherence and the same4KiB tag/data RAM.",
+    "Only parity-free native RAM demand reads bypass the parity sequencer. Writes, ROM, EMS and cache-only probes keep their original path.",
+    "Native response may forward actual backing data in WAIT_REPLY; client backpressure latches the same data into REPLY. No read READY credit.",
+    "Code-ahead predictor unchanged; genuine code misses still seed one adjacent word; collisions, abort and accepted-response draining preserved.",
+    "CPU8MHz/service48MHz/SDRAM96MHz/TV200/VRAM144/posted2 unchanged."
+  ],
+  "source_sha256": {
+    "rtl/system/pc1640_parity_memory.sv": "26892a3e4762a53c36d1e3a4eec2839cd91ae2924479f7fd38f4bd4142bcdf8e",
+    "rtl/system/pc1640_code_read_ahead.sv": "98cd16bd73f3b659f2933e2a6ecc503b1e576149f609711253d333034f00f6ba",
+    "tools/pc1640_native_read_variant.py": "2cb1df505fff87c158ecb2d52ab045b4255803c1363e0e2b707fa9dcb32d7089"
+  },
+  "physical_tested": false
+}

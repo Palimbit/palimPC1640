@@ -1,0 +1,13 @@
+{
+  "license": "MIT",
+  "authorship": "PC1640 project, 2026-11-01",
+  "base_commit": "b618aea",
+  "external_code_introduced": false,
+  "scope": "Optional actual native RAM write completion bypassing unused parity sequencing; preserves write-through invalidation, all byte masks, DMA/loader ordering, code cancellation and posted FIFO2. Original path remains selectable. CPU8/cache4/SDRAM96 unchanged.",
+  "qualification": "Four cache tests pass, including independent unselected-byte oracle and premature-completion/mask mutants. Full CPU/platform/TOPBENCH and fit pending.",
+  "source_sha256": {
+    "rtl/system/pc1640_parity_memory.sv": "227d3586ee2dbc298367778360702954ee08af4c26e3ed364829ed1df3f3152a",
+    "tools/pc1640_native_write_variant.py": "0dad7915e996375abd78fd7f3e15680158e45932dded83d102622568e1b13f1f",
+    "sim/pc1640_read_cache_test.cpp": "6fb88fb5019521c8325940848e3ce96fd53ad03b09a3c7ec3bd715141f3a36f7"
+  }
+}
